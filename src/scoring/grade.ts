@@ -233,7 +233,7 @@ export function chordVoiceCents(
 
 /** Bump when grading SEMANTICS change in a way the knobs below can't express
  *  (new formula, new credit curve) — it feeds the hash, so old stamps segment out. */
-export const GRADER_VERSION = 2;
+export const GRADER_VERSION = 3;
 
 /**
  * Version + content-hash of the EFFECTIVE grader config: every knob that shaped

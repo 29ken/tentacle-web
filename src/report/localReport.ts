@@ -32,6 +32,8 @@ import type {
   ReportAnalysis,
 } from "../api/client.ts";
 import { isMasked } from "../live/chordReader.ts";
+import { justIntervalCents } from "../scoring/grade.ts";
+import { isHeard, meanStrictCredit, weakestUnit } from "../scoring/pitchUnits.ts";
 import { liveNoteResults } from "../live/liveReport.ts";
 import { countInBeatsFor, type PlayTimeline, type TimelineNote } from "../live/timeline.ts";
 import type { LiveNoteState, LiveTone, ScoreParts } from "../live/useLiveScore.ts";
@@ -42,7 +44,6 @@ const TENDENCY_FLAG_CENTS = 7;
 const STEADY_FLAG_CENTS = 20;
 const TIMING_LEAN_MS = 30;
 const MIN_TIMED_NOTES = 4;
-const ZERO_CREDIT_CENTS = 60;
 const WEAK_MEASURE_SCORE = 85;
 const VIBRATO_MIN_MS = 350;
 const VIBRATO_MIN_RATE_HZ = 3;
@@ -289,6 +290,16 @@ function chordNotes(n: LiveNoteState, tl: TimelineNote, a4: number): PitchResult
   if (!targets || targets.length < 2 || !n.voices || n.voices.length !== targets.length) return undefined;
   const names = tl.display.split("+");
   const at = targets.map((hz) => hz * (a4 / 440));
+  // An upper voice's cents are its interval error against the JUST size above the
+  // lower voice as it actually sounded (chordVoiceCents), so that — not the equal-
+  // tempered target — is what the reading has to be laid over to recover the pitch.
+  const anchorCents = n.voices[0].cents;
+  const anchorHz = anchorCents != null ? at[0] * Math.pow(2, anchorCents / 1200) : null;
+  const referenceHz = (i: number): number => {
+    if (i === 0 || anchorHz == null) return at[i];
+    const semis = Math.round((1200 * Math.log2(at[i] / at[0])) / 100);
+    return anchorHz * Math.pow(2, justIntervalCents(semis) / 1200);
+  };
   return n.voices.map((v, i): PitchResult => {
     const target = round(at[i]);
     const name = names[i] ?? `voice ${i + 1}`;
@@ -298,7 +309,7 @@ function chordNotes(n: LiveNoteState, tl: TimelineNote, a4: number): PitchResult
       return {
         pitch_name: name,
         target_hz: target,
-        detected_hz: round(at[i] * Math.pow(2, v.cents / 1200)),
+        detected_hz: round(referenceHz(i) * Math.pow(2, v.cents / 1200)),
         cents_off: Math.round(v.cents),
         grade,
       };
@@ -435,7 +446,8 @@ export function buildLocalReport(input: LocalReportInput): PerformanceReport | n
   });
 
   const real = notes.filter((r) => r.pitch_name !== "rest");
-  const heard = real.filter((r) => r.cents_off != null);
+  // Heard = at least one of its pitches was measured (either voice of a double stop).
+  const heard = real.filter(isHeard);
 
   // ---- intonation tendency (single notes + chord components) -------------------
   const centsVals: number[] = [];
@@ -489,17 +501,31 @@ export function buildLocalReport(input: LocalReportInput): PerformanceReport | n
   if (louds.length >= 5) analysis.dynamic_range_db = round(percentile(louds, 90) - percentile(louds, 10));
 
   // ---- weakest notes ------------------------------------------------------------
+  // Ranked, and labelled, by the pitch that makes each note weak: for a double stop
+  // that is its worst voice, so a red double stop is listed with the red voice's cents
+  // rather than the in-tune one's.
   const rank: Record<string, number> = { red: 0, missing: 1, yellow: 2, green: 3 };
+  const weakCents = new Map(
+    real.map((r) => {
+      const u = weakestUnit(r);
+      return [r.index, u ? u.cents : r.cents_off] as const; // null = that pitch was not found
+    }),
+  );
   analysis.weakest_notes = [...real]
     .sort(
       (x, y) =>
         (rank[x.grade] ?? 4) - (rank[y.grade] ?? 4) ||
-        Math.abs(y.cents_off ?? 0) - Math.abs(x.cents_off ?? 0) ||
+        Math.abs(weakCents.get(y.index) ?? 0) - Math.abs(weakCents.get(x.index) ?? 0) ||
         x.index - y.index,
     )
     .filter((r) => r.grade !== "green")
     .slice(0, 5)
-    .map((r) => ({ index: r.index, pitch_name: r.pitch_name, grade: r.grade, cents_off: r.cents_off }));
+    .map((r) => ({
+      index: r.index,
+      pitch_name: r.pitch_name,
+      grade: r.grade,
+      cents_off: weakCents.get(r.index) ?? null,
+    }));
 
   // ---- weakest measures (drives the practice plan and the heatmap) --------------
   const byMeasure = new Map<number, NoteResult[]>();
@@ -510,14 +536,12 @@ export function buildLocalReport(input: LocalReportInput): PerformanceReport | n
     byMeasure.set(r.measure, list);
   }
   const measureScores = [...byMeasure.entries()].map(([measure, rs]) => {
-    const credits = rs.map((r) =>
-      r.cents_off != null
-        ? Math.max(0, 100 * (1 - Math.min(Math.abs(r.cents_off), ZERO_CREDIT_CENTS) / ZERO_CREDIT_CENTS))
-        : 0,
-    );
+    // Mean credit over PITCH UNITS — both voices of a double stop count, a pitch that
+    // was not found scores 0, and a voice no microphone could separate is left out.
+    // The heatmap uses the same function, so a bar reads the same in both.
     return {
       measure,
-      score: round(credits.reduce((s, c) => s + c, 0) / credits.length),
+      score: round(meanStrictCredit(rs) ?? 0),
       note_count: rs.length,
       beat_start: round(Math.min(...rs.map((r) => r.beat_start ?? 0)), 3),
       beat_end: round(Math.max(...rs.map((r) => (r.beat_start ?? 0) + (r.duration_beats ?? 0))), 3),

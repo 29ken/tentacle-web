@@ -8,9 +8,9 @@
    "server": 442
   },
   "liveScores": {
-   "overall": 84.4,
-   "pitch": 80.2,
-   "rhythm": 88.6
+   "overall": 85,
+   "pitch": 80,
+   "rhythm": 90
   },
   "sections": {
    "click": {
@@ -32,33 +32,33 @@
      "server": 167
     },
     "cents": {
-     "meanDiff": 0.5502994011976045,
+     "meanDiff": 0.7179640718562867,
      "medianAbsDiff": 5.9,
-     "within5": 73,
+     "within5": 78,
      "within10": 120,
-     "within15": 140,
+     "within15": 138,
      "n": 167,
-     "correlation": 0.31953252682830957
+     "correlation": 0.328628250770883
     },
     "grades": {
-     "same": 123,
-     "opposite": 7,
+     "same": 122,
+     "opposite": 5,
      "paired": 167,
      "matrix": {
       "green": {
-       "green": 108,
+       "green": 107,
        "yellow": 11,
        "red": 0,
        "missing": 0
       },
       "yellow": {
-       "green": 23,
+       "green": 26,
        "yellow": 14,
        "red": 1,
        "missing": 0
       },
       "red": {
-       "green": 7,
+       "green": 5,
        "yellow": 2,
        "red": 1,
        "missing": 0
@@ -72,60 +72,60 @@
      }
     },
     "timing": {
-     "n": 155,
-     "liveTimed": 160,
+     "n": 156,
+     "liveTimed": 161,
      "serverTimed": 161,
-     "liveMean": -62.303225806451614,
-     "serverMean": -43.28645161290322,
-     "meanDiff": -19.01677419354839,
-     "medianAbsDiff": 29.299999999999997,
-     "correlation": 0.4638296968452109,
+     "liveMean": -56.77564102564103,
+     "serverMean": -43.17115384615384,
+     "meanDiff": -13.604487179487178,
+     "medianAbsDiff": 24.299999999999997,
+     "correlation": 0.4371526006390229,
      "onBeat": {
-      "n": 103,
-      "live": -66.01941747572816,
-      "server": -43.29902912621358
+      "n": 104,
+      "live": -61.10576923076923,
+      "server": -43.125961538461524
      },
      "offBeat": {
       "n": 52,
-      "live": -54.94230769230769,
+      "live": -48.11538461538461,
       "server": -43.26153846153846
      }
     },
     "analysis": {
      "tendency": [
-      8,
+      8.2,
       7.5
      ],
      "sharp": [
-      38,
+      39,
       28
      ],
      "flat": [
-      9,
+      10,
       0
      ],
      "timingTendency": [
-      -61.3,
+      -55.9,
       -42.8
      ],
      "steadiness": [
-      4.8,
+      4.7,
       0.8
      ],
      "vibratoRate": [
-      4.8,
+      4.88,
       5.4
      ],
      "vibratoExtent": [
-      19.3,
+      20.1,
       19.5
      ],
      "vibratoCoverage": [
-      0.43,
+      0.45,
       0.44
      ],
      "dynamicRange": [
-      13,
+      13.1,
       20.2
      ],
      "weakestMeasures": [
@@ -157,7 +157,7 @@
       "index": 0,
       "measure": 1,
       "note": "G4",
-      "live_cents": -12,
+      "live_cents": -11,
       "server_cents": 16.6,
       "live_grade": "green",
       "server_grade": "yellow",
@@ -167,19 +167,9 @@
       "index": 26,
       "measure": 7,
       "note": "C5",
-      "live_cents": 221,
+      "live_cents": 213,
       "server_cents": 2.5,
       "live_grade": "red",
-      "server_grade": "green",
-      "server_octave_off": 0
-     },
-     {
-      "index": 30,
-      "measure": 7,
-      "note": "C5",
-      "live_cents": -29,
-      "server_cents": -3.6,
-      "live_grade": "yellow",
       "server_grade": "green",
       "server_octave_off": 0
      },
@@ -204,20 +194,10 @@
       "server_octave_off": 0
      },
      {
-      "index": 69,
-      "measure": 17,
-      "note": "A4",
-      "live_cents": 36,
-      "server_cents": 0.7,
-      "live_grade": "red",
-      "server_grade": "green",
-      "server_octave_off": 0
-     },
-     {
       "index": 88,
       "measure": 21,
       "note": "F#5",
-      "live_cents": 45,
+      "live_cents": 39,
       "server_cents": 8.6,
       "live_grade": "red",
       "server_grade": "green",
@@ -227,7 +207,7 @@
       "index": 161,
       "measure": 39,
       "note": "A4",
-      "live_cents": -27,
+      "live_cents": -29,
       "server_cents": 2.3,
       "live_grade": "yellow",
       "server_grade": "green",
@@ -265,33 +245,33 @@
      "server": 167
     },
     "cents": {
-     "meanDiff": 0.5502994011976045,
+     "meanDiff": 0.7179640718562867,
      "medianAbsDiff": 5.9,
-     "within5": 73,
+     "within5": 78,
      "within10": 120,
-     "within15": 140,
+     "within15": 138,
      "n": 167,
-     "correlation": 0.31953252682830957
+     "correlation": 0.328628250770883
     },
     "grades": {
-     "same": 123,
-     "opposite": 7,
+     "same": 122,
+     "opposite": 5,
      "paired": 167,
      "matrix": {
       "green": {
-       "green": 108,
+       "green": 107,
        "yellow": 11,
        "red": 0,
        "missing": 0
       },
       "yellow": {
-       "green": 23,
+       "green": 26,
        "yellow": 14,
        "red": 1,
        "missing": 0
       },
       "red": {
-       "green": 7,
+       "green": 5,
        "yellow": 2,
        "red": 1,
        "missing": 0
@@ -305,60 +285,60 @@
      }
     },
     "timing": {
-     "n": 155,
-     "liveTimed": 160,
+     "n": 156,
+     "liveTimed": 161,
      "serverTimed": 161,
-     "liveMean": -62.303225806451614,
-     "serverMean": 29.56451612903226,
-     "meanDiff": -91.86774193548388,
-     "medianAbsDiff": 87.4,
-     "correlation": 0.19763034653937636,
+     "liveMean": -56.77564102564103,
+     "serverMean": 29.636538461538457,
+     "meanDiff": -86.4121794871795,
+     "medianAbsDiff": 79.15,
+     "correlation": 0.19544665455166568,
      "onBeat": {
-      "n": 103,
-      "live": -66.01941747572816,
-      "server": 29.899029126213595
+      "n": 104,
+      "live": -61.10576923076923,
+      "server": 30.003846153846155
      },
      "offBeat": {
       "n": 52,
-      "live": -54.94230769230769,
+      "live": -48.11538461538461,
       "server": 28.901923076923076
      }
     },
     "analysis": {
      "tendency": [
-      8,
+      8.2,
       7.5
      ],
      "sharp": [
-      38,
+      39,
       28
      ],
      "flat": [
-      9,
+      10,
       0
      ],
      "timingTendency": [
-      -61.3,
+      -55.9,
       29.7
      ],
      "steadiness": [
-      4.8,
+      4.7,
       0.8
      ],
      "vibratoRate": [
-      4.8,
+      4.88,
       5.4
      ],
      "vibratoExtent": [
-      19.3,
+      20.1,
       19.5
      ],
      "vibratoCoverage": [
-      0.43,
+      0.45,
       0.44
      ],
      "dynamicRange": [
-      13,
+      13.1,
       20.2
      ],
      "weakestMeasures": [
@@ -390,7 +370,7 @@
       "index": 0,
       "measure": 1,
       "note": "G4",
-      "live_cents": -12,
+      "live_cents": -11,
       "server_cents": 16.6,
       "live_grade": "green",
       "server_grade": "yellow",
@@ -400,19 +380,9 @@
       "index": 26,
       "measure": 7,
       "note": "C5",
-      "live_cents": 221,
+      "live_cents": 213,
       "server_cents": 2.5,
       "live_grade": "red",
-      "server_grade": "green",
-      "server_octave_off": 0
-     },
-     {
-      "index": 30,
-      "measure": 7,
-      "note": "C5",
-      "live_cents": -29,
-      "server_cents": -3.6,
-      "live_grade": "yellow",
       "server_grade": "green",
       "server_octave_off": 0
      },
@@ -437,20 +407,10 @@
       "server_octave_off": 0
      },
      {
-      "index": 69,
-      "measure": 17,
-      "note": "A4",
-      "live_cents": 36,
-      "server_cents": 0.7,
-      "live_grade": "red",
-      "server_grade": "green",
-      "server_octave_off": 0
-     },
-     {
       "index": 88,
       "measure": 21,
       "note": "F#5",
-      "live_cents": 45,
+      "live_cents": 39,
       "server_cents": 8.6,
       "live_grade": "red",
       "server_grade": "green",
@@ -460,7 +420,7 @@
       "index": 161,
       "measure": 39,
       "note": "A4",
-      "live_cents": -27,
+      "live_cents": -29,
       "server_cents": 2.3,
       "live_grade": "yellow",
       "server_grade": "green",
@@ -490,9 +450,9 @@
    "server": 442
   },
   "liveScores": {
-   "overall": 87.1,
-   "pitch": 80.1,
-   "rhythm": 94
+   "overall": 86.6,
+   "pitch": 80,
+   "rhythm": 93.1
   },
   "sections": {
    "click": {
@@ -514,33 +474,33 @@
      "server": 167
     },
     "cents": {
-     "meanDiff": 0.18502994011976084,
-     "medianAbsDiff": 6.9,
-     "within5": 75,
+     "meanDiff": 0.8257485029940117,
+     "medianAbsDiff": 6,
+     "within5": 74,
      "within10": 118,
-     "within15": 139,
+     "within15": 140,
      "n": 167,
-     "correlation": 0.36536122947322336
+     "correlation": 0.31192261881707617
     },
     "grades": {
-     "same": 122,
-     "opposite": 5,
+     "same": 119,
+     "opposite": 6,
      "paired": 167,
      "matrix": {
       "green": {
-       "green": 108,
-       "yellow": 12,
-       "red": 1,
-       "missing": 0
-      },
-      "yellow": {
-       "green": 26,
-       "yellow": 13,
+       "green": 104,
+       "yellow": 11,
        "red": 0,
        "missing": 0
       },
+      "yellow": {
+       "green": 28,
+       "yellow": 14,
+       "red": 1,
+       "missing": 0
+      },
       "red": {
-       "green": 4,
+       "green": 6,
        "yellow": 2,
        "red": 1,
        "missing": 0
@@ -554,60 +514,60 @@
      }
     },
     "timing": {
-     "n": 156,
-     "liveTimed": 161,
+     "n": 154,
+     "liveTimed": 159,
      "serverTimed": 161,
-     "liveMean": -41.09615384615385,
-     "serverMean": -43.17115384615384,
-     "meanDiff": 2.0749999999999997,
-     "medianAbsDiff": 24.3,
-     "correlation": 0.47130362148526667,
+     "liveMean": -46.116883116883116,
+     "serverMean": -43.46818181818181,
+     "meanDiff": -2.6487012987013006,
+     "medianAbsDiff": 25.15,
+     "correlation": 0.4569829022751058,
      "onBeat": {
-      "n": 104,
-      "live": -45.23076923076923,
-      "server": -43.125961538461524
+      "n": 103,
+      "live": -49.54368932038835,
+      "server": -43.29902912621358
      },
      "offBeat": {
-      "n": 52,
-      "live": -32.82692307692308,
-      "server": -43.26153846153846
+      "n": 51,
+      "live": -39.19607843137255,
+      "server": -43.80980392156863
      }
     },
     "analysis": {
      "tendency": [
-      7.7,
+      8.3,
       7.5
      ],
      "sharp": [
-      36,
+      41,
       28
      ],
      "flat": [
-      10,
+      9,
       0
      ],
      "timingTendency": [
-      -40.2,
+      -45.2,
       -42.8
      ],
      "steadiness": [
-      4.5,
+      4.7,
       0.8
      ],
      "vibratoRate": [
-      4.9,
+      4.77,
       5.4
      ],
      "vibratoExtent": [
-      20.1,
+      19.1,
       19.5
      ],
      "vibratoCoverage": [
-      0.47,
+      0.42,
       0.44
      ],
      "dynamicRange": [
-      13.3,
+      13.1,
       20.2
      ],
      "weakestMeasures": [
@@ -639,7 +599,7 @@
       "index": 0,
       "measure": 1,
       "note": "G4",
-      "live_cents": -12,
+      "live_cents": -13,
       "server_cents": 16.6,
       "live_grade": "green",
       "server_grade": "yellow",
@@ -649,9 +609,19 @@
       "index": 26,
       "measure": 7,
       "note": "C5",
-      "live_cents": 180,
+      "live_cents": 217,
       "server_cents": 2.5,
       "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 30,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": -29,
+      "server_cents": -3.6,
+      "live_grade": "yellow",
       "server_grade": "green",
       "server_octave_off": 0
      },
@@ -659,7 +629,7 @@
       "index": 56,
       "measure": 14,
       "note": "C5",
-      "live_cents": 55,
+      "live_cents": 69,
       "server_cents": 5,
       "live_grade": "red",
       "server_grade": "green",
@@ -676,10 +646,20 @@
       "server_octave_off": 0
      },
      {
+      "index": 69,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": 36,
+      "server_cents": 0.7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
       "index": 88,
       "measure": 21,
       "note": "F#5",
-      "live_cents": 45,
+      "live_cents": 40,
       "server_cents": 8.6,
       "live_grade": "red",
       "server_grade": "green",
@@ -727,33 +707,33 @@
      "server": 167
     },
     "cents": {
-     "meanDiff": 0.18502994011976084,
-     "medianAbsDiff": 6.9,
-     "within5": 75,
+     "meanDiff": 0.8257485029940117,
+     "medianAbsDiff": 6,
+     "within5": 74,
      "within10": 118,
-     "within15": 139,
+     "within15": 140,
      "n": 167,
-     "correlation": 0.36536122947322336
+     "correlation": 0.31192261881707617
     },
     "grades": {
-     "same": 122,
-     "opposite": 5,
+     "same": 119,
+     "opposite": 6,
      "paired": 167,
      "matrix": {
       "green": {
-       "green": 108,
-       "yellow": 12,
-       "red": 1,
-       "missing": 0
-      },
-      "yellow": {
-       "green": 26,
-       "yellow": 13,
+       "green": 104,
+       "yellow": 11,
        "red": 0,
        "missing": 0
       },
+      "yellow": {
+       "green": 28,
+       "yellow": 14,
+       "red": 1,
+       "missing": 0
+      },
       "red": {
-       "green": 4,
+       "green": 6,
        "yellow": 2,
        "red": 1,
        "missing": 0
@@ -767,60 +747,60 @@
      }
     },
     "timing": {
-     "n": 156,
-     "liveTimed": 161,
+     "n": 154,
+     "liveTimed": 159,
      "serverTimed": 161,
-     "liveMean": -41.09615384615385,
-     "serverMean": 29.636538461538457,
-     "meanDiff": -70.73269230769232,
-     "medianAbsDiff": 63.8,
-     "correlation": 0.25624937172719653,
+     "liveMean": -46.116883116883116,
+     "serverMean": 29.787012987012986,
+     "meanDiff": -75.9038961038961,
+     "medianAbsDiff": 71.45,
+     "correlation": 0.21407166700471295,
      "onBeat": {
-      "n": 104,
-      "live": -45.23076923076923,
-      "server": 30.003846153846155
+      "n": 103,
+      "live": -49.54368932038835,
+      "server": 29.899029126213595
      },
      "offBeat": {
-      "n": 52,
-      "live": -32.82692307692308,
-      "server": 28.901923076923076
+      "n": 51,
+      "live": -39.19607843137255,
+      "server": 29.560784313725488
      }
     },
     "analysis": {
      "tendency": [
-      7.7,
+      8.3,
       7.5
      ],
      "sharp": [
-      36,
+      41,
       28
      ],
      "flat": [
-      10,
+      9,
       0
      ],
      "timingTendency": [
-      -40.2,
+      -45.2,
       29.7
      ],
      "steadiness": [
-      4.5,
+      4.7,
       0.8
      ],
      "vibratoRate": [
-      4.9,
+      4.77,
       5.4
      ],
      "vibratoExtent": [
-      20.1,
+      19.1,
       19.5
      ],
      "vibratoCoverage": [
-      0.47,
+      0.42,
       0.44
      ],
      "dynamicRange": [
-      13.3,
+      13.1,
       20.2
      ],
      "weakestMeasures": [
@@ -852,7 +832,7 @@
       "index": 0,
       "measure": 1,
       "note": "G4",
-      "live_cents": -12,
+      "live_cents": -13,
       "server_cents": 16.6,
       "live_grade": "green",
       "server_grade": "yellow",
@@ -862,9 +842,19 @@
       "index": 26,
       "measure": 7,
       "note": "C5",
-      "live_cents": 180,
+      "live_cents": 217,
       "server_cents": 2.5,
       "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 30,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": -29,
+      "server_cents": -3.6,
+      "live_grade": "yellow",
       "server_grade": "green",
       "server_octave_off": 0
      },
@@ -872,7 +862,7 @@
       "index": 56,
       "measure": 14,
       "note": "C5",
-      "live_cents": 55,
+      "live_cents": 69,
       "server_cents": 5,
       "live_grade": "red",
       "server_grade": "green",
@@ -889,10 +879,20 @@
       "server_octave_off": 0
      },
      {
+      "index": 69,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": 36,
+      "server_cents": 0.7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
       "index": 88,
       "measure": 21,
       "note": "F#5",
-      "live_cents": 45,
+      "live_cents": 40,
       "server_cents": 8.6,
       "live_grade": "red",
       "server_grade": "green",
@@ -932,9 +932,9 @@
    "server": 442
   },
   "liveScores": {
-   "overall": 75.8,
-   "pitch": 81.8,
-   "rhythm": 69.8
+   "overall": 77.6,
+   "pitch": 82.1,
+   "rhythm": 73
   },
   "sections": {
    "click": {
@@ -956,34 +956,34 @@
      "server": 167
     },
     "cents": {
-     "meanDiff": 0.029341317365269473,
+     "meanDiff": 0.047305389221556964,
      "medianAbsDiff": 4.9,
-     "within5": 88,
+     "within5": 87,
      "within10": 132,
      "within15": 149,
      "n": 167,
-     "correlation": 0.35185353154779986
+     "correlation": 0.4047409043537805
     },
     "grades": {
      "same": 127,
-     "opposite": 3,
+     "opposite": 4,
      "paired": 167,
      "matrix": {
       "green": {
-       "green": 111,
+       "green": 112,
        "yellow": 12,
-       "red": 0,
+       "red": 1,
        "missing": 0
       },
       "yellow": {
-       "green": 24,
-       "yellow": 15,
-       "red": 1,
+       "green": 23,
+       "yellow": 14,
+       "red": 0,
        "missing": 0
       },
       "red": {
        "green": 3,
-       "yellow": 0,
+       "yellow": 1,
        "red": 1,
        "missing": 0
       },
@@ -999,19 +999,19 @@
      "n": 156,
      "liveTimed": 161,
      "serverTimed": 161,
-     "liveMean": -109.90384615384616,
+     "liveMean": -102.2051282051282,
      "serverMean": -43.17115384615384,
-     "meanDiff": -66.7326923076923,
-     "medianAbsDiff": 65.85,
-     "correlation": 0.4465401603653752,
+     "meanDiff": -59.03397435897437,
+     "medianAbsDiff": 55,
+     "correlation": 0.44093201684313615,
      "onBeat": {
       "n": 104,
-      "live": -115.14423076923077,
+      "live": -107.22115384615384,
       "server": -43.125961538461524
      },
      "offBeat": {
       "n": 52,
-      "live": -99.42307692307692,
+      "live": -92.17307692307692,
       "server": -43.26153846153846
      }
     },
@@ -1021,41 +1021,41 @@
       7.5
      ],
      "sharp": [
-      34,
+      32,
       28
      ],
      "flat": [
-      6,
+      5,
       0
      ],
      "timingTendency": [
-      -109,
+      -101.4,
       -42.8
      ],
      "steadiness": [
-      5.1,
+      5.2,
       0.8
      ],
      "vibratoRate": [
-      4.74,
+      5.04,
       5.4
      ],
      "vibratoExtent": [
-      19.4,
+      18,
       19.5
      ],
      "vibratoCoverage": [
-      0.4,
+      0.33,
       0.44
      ],
      "dynamicRange": [
-      15.9,
+      16.6,
       20.2
      ],
      "weakestMeasures": [
       [
        7,
-       14,
+       21,
        19
       ],
       [
@@ -1091,7 +1091,7 @@
       "index": 26,
       "measure": 7,
       "note": "C5",
-      "live_cents": 200,
+      "live_cents": 178,
       "server_cents": 2.5,
       "live_grade": "red",
       "server_grade": "green",
@@ -1101,7 +1101,7 @@
       "index": 56,
       "measure": 14,
       "note": "C5",
-      "live_cents": 62,
+      "live_cents": 41,
       "server_cents": 5,
       "live_grade": "red",
       "server_grade": "green",
@@ -1121,20 +1121,10 @@
       "index": 88,
       "measure": 21,
       "note": "F#5",
-      "live_cents": 40,
+      "live_cents": 38,
       "server_cents": 8.6,
       "live_grade": "red",
       "server_grade": "green",
-      "server_octave_off": 0
-     },
-     {
-      "index": 162,
-      "measure": 39,
-      "note": "B4",
-      "live_cents": -23,
-      "server_cents": 21.8,
-      "live_grade": "yellow",
-      "server_grade": "yellow",
       "server_octave_off": 0
      }
     ],
@@ -1159,34 +1149,34 @@
      "server": 167
     },
     "cents": {
-     "meanDiff": 0.029341317365269473,
+     "meanDiff": 0.047305389221556964,
      "medianAbsDiff": 4.9,
-     "within5": 88,
+     "within5": 87,
      "within10": 132,
      "within15": 149,
      "n": 167,
-     "correlation": 0.35185353154779986
+     "correlation": 0.4047409043537805
     },
     "grades": {
      "same": 127,
-     "opposite": 3,
+     "opposite": 4,
      "paired": 167,
      "matrix": {
       "green": {
-       "green": 111,
+       "green": 112,
        "yellow": 12,
-       "red": 0,
+       "red": 1,
        "missing": 0
       },
       "yellow": {
-       "green": 24,
-       "yellow": 15,
-       "red": 1,
+       "green": 23,
+       "yellow": 14,
+       "red": 0,
        "missing": 0
       },
       "red": {
        "green": 3,
-       "yellow": 0,
+       "yellow": 1,
        "red": 1,
        "missing": 0
       },
@@ -1202,19 +1192,19 @@
      "n": 156,
      "liveTimed": 161,
      "serverTimed": 161,
-     "liveMean": -109.90384615384616,
+     "liveMean": -102.2051282051282,
      "serverMean": 29.636538461538457,
-     "meanDiff": -139.5403846153846,
-     "medianAbsDiff": 134.64999999999998,
-     "correlation": 0.1728758435166282,
+     "meanDiff": -131.84166666666664,
+     "medianAbsDiff": 126.8,
+     "correlation": 0.22796059536802377,
      "onBeat": {
       "n": 104,
-      "live": -115.14423076923077,
+      "live": -107.22115384615384,
       "server": 30.003846153846155
      },
      "offBeat": {
       "n": 52,
-      "live": -99.42307692307692,
+      "live": -92.17307692307692,
       "server": 28.901923076923076
      }
     },
@@ -1224,41 +1214,41 @@
       7.5
      ],
      "sharp": [
-      34,
+      32,
       28
      ],
      "flat": [
-      6,
+      5,
       0
      ],
      "timingTendency": [
-      -109,
+      -101.4,
       29.7
      ],
      "steadiness": [
-      5.1,
+      5.2,
       0.8
      ],
      "vibratoRate": [
-      4.74,
+      5.04,
       5.4
      ],
      "vibratoExtent": [
-      19.4,
+      18,
       19.5
      ],
      "vibratoCoverage": [
-      0.4,
+      0.33,
       0.44
      ],
      "dynamicRange": [
-      15.9,
+      16.6,
       20.2
      ],
      "weakestMeasures": [
       [
        7,
-       14,
+       21,
        19
       ],
       [
@@ -1294,7 +1284,7 @@
       "index": 26,
       "measure": 7,
       "note": "C5",
-      "live_cents": 200,
+      "live_cents": 178,
       "server_cents": 2.5,
       "live_grade": "red",
       "server_grade": "green",
@@ -1304,7 +1294,7 @@
       "index": 56,
       "measure": 14,
       "note": "C5",
-      "live_cents": 62,
+      "live_cents": 41,
       "server_cents": 5,
       "live_grade": "red",
       "server_grade": "green",
@@ -1324,20 +1314,10 @@
       "index": 88,
       "measure": 21,
       "note": "F#5",
-      "live_cents": 40,
+      "live_cents": 38,
       "server_cents": 8.6,
       "live_grade": "red",
       "server_grade": "green",
-      "server_octave_off": 0
-     },
-     {
-      "index": 162,
-      "measure": 39,
-      "note": "B4",
-      "live_cents": -23,
-      "server_cents": 21.8,
-      "live_grade": "yellow",
-      "server_grade": "yellow",
       "server_octave_off": 0
      }
     ],
@@ -1354,9 +1334,9 @@
    "server": 442
   },
   "liveScores": {
-   "overall": 86.9,
-   "pitch": 77.7,
-   "rhythm": 97.2
+   "overall": 86.2,
+   "pitch": 78.3,
+   "rhythm": 96.2
   },
   "sections": {
    "click": {
@@ -1371,114 +1351,114 @@
      "live": 167,
      "server": 167,
      "paired": 167,
-     "bothHeard": 166
+     "bothHeard": 165
     },
     "heard": {
-     "live": 166,
+     "live": 165,
      "server": 167
     },
     "cents": {
-     "meanDiff": -0.21265060240963837,
-     "medianAbsDiff": 7.25,
-     "within5": 68,
-     "within10": 108,
-     "within15": 123,
-     "n": 166,
-     "correlation": 0.276096501646123
+     "meanDiff": -0.4581818181818186,
+     "medianAbsDiff": 6.1,
+     "within5": 74,
+     "within10": 106,
+     "within15": 126,
+     "n": 165,
+     "correlation": 0.31025933893337104
     },
     "grades": {
-     "same": 110,
-     "opposite": 10,
+     "same": 114,
+     "opposite": 9,
      "paired": 167,
      "matrix": {
       "green": {
-       "green": 97,
-       "yellow": 12,
-       "red": 1,
-       "missing": 0
-      },
-      "yellow": {
-       "green": 32,
+       "green": 100,
        "yellow": 12,
        "red": 0,
        "missing": 0
       },
+      "yellow": {
+       "green": 29,
+       "yellow": 13,
+       "red": 1,
+       "missing": 0
+      },
       "red": {
        "green": 9,
-       "yellow": 2,
+       "yellow": 0,
        "red": 1,
        "missing": 0
       },
       "missing": {
        "green": 0,
-       "yellow": 1,
+       "yellow": 2,
        "red": 0,
        "missing": 0
       }
      }
     },
     "timing": {
-     "n": 154,
-     "liveTimed": 159,
+     "n": 153,
+     "liveTimed": 158,
      "serverTimed": 161,
-     "liveMean": -18.5,
-     "serverMean": -43.541558441558436,
-     "meanDiff": 25.041558441558436,
-     "medianAbsDiff": 30.799999999999997,
-     "correlation": 0.4567499691891658,
+     "liveMean": -22.522875816993466,
+     "serverMean": -43.40784313725489,
+     "meanDiff": 20.884967320261435,
+     "medianAbsDiff": 29,
+     "correlation": 0.4352184445463401,
      "onBeat": {
-      "n": 103,
-      "live": -22.92233009708738,
-      "server": -43.29902912621358
+      "n": 102,
+      "live": -27.54901960784314,
+      "server": -43.09607843137254
      },
      "offBeat": {
       "n": 51,
-      "live": -9.568627450980392,
+      "live": -12.470588235294118,
       "server": -44.03137254901961
      }
     },
     "analysis": {
      "tendency": [
-      7.2,
+      6.9,
       7.5
      ],
      "sharp": [
-      41,
+      39,
       28
      ],
      "flat": [
-      13,
+      12,
       0
      ],
      "timingTendency": [
-      -17.6,
+      -21.6,
       -42.8
      ],
      "steadiness": [
-      4.5,
+      4.7,
       0.8
      ],
      "vibratoRate": [
-      5.39,
+      5.43,
       5.4
      ],
      "vibratoExtent": [
-      19.2,
+      19.6,
       19.5
      ],
      "vibratoCoverage": [
-      0.5,
+      0.47,
       0.44
      ],
      "dynamicRange": [
-      11,
+      10.9,
       20.2
      ],
      "weakestMeasures": [
       [
        39,
        7,
-       14
+       15
       ],
       [
        7,
@@ -1510,33 +1490,13 @@
       "server_octave_off": 0
      },
      {
-      "index": 6,
-      "measure": 2,
-      "note": "G5",
-      "live_cents": -34,
-      "server_cents": -0.1,
-      "live_grade": "yellow",
-      "server_grade": "green",
-      "server_octave_off": 0
-     },
-     {
       "index": 26,
       "measure": 7,
       "note": "C5",
-      "live_cents": 220,
+      "live_cents": 180,
       "server_cents": 2.5,
       "live_grade": "red",
       "server_grade": "green",
-      "server_octave_off": 0
-     },
-     {
-      "index": 27,
-      "measure": 7,
-      "note": "D5",
-      "live_cents": -2,
-      "server_cents": 37.4,
-      "live_grade": "green",
-      "server_grade": "red",
       "server_octave_off": 0
      },
      {
@@ -1553,7 +1513,7 @@
       "index": 56,
       "measure": 14,
       "note": "C5",
-      "live_cents": 77,
+      "live_cents": 63,
       "server_cents": 5,
       "live_grade": "red",
       "server_grade": "green",
@@ -1573,7 +1533,7 @@
       "index": 61,
       "measure": 15,
       "note": "B4",
-      "live_cents": -26,
+      "live_cents": -28,
       "server_cents": 13.3,
       "live_grade": "yellow",
       "server_grade": "green",
@@ -1593,20 +1553,10 @@
       "index": 88,
       "measure": 21,
       "note": "F#5",
-      "live_cents": 45,
+      "live_cents": 44,
       "server_cents": 8.6,
       "live_grade": "red",
       "server_grade": "green",
-      "server_octave_off": 0
-     },
-     {
-      "index": 94,
-      "measure": 23,
-      "note": "G5",
-      "live_cents": -9,
-      "server_cents": 17.9,
-      "live_grade": "green",
-      "server_grade": "yellow",
       "server_octave_off": 0
      },
      {
@@ -1617,6 +1567,16 @@
       "server_cents": 23.6,
       "live_grade": "green",
       "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 105,
+      "measure": 25,
+      "note": "E5",
+      "live_cents": 41,
+      "server_cents": 2.6,
+      "live_grade": "red",
+      "server_grade": "green",
       "server_octave_off": 0
      },
      {
@@ -1633,7 +1593,7 @@
       "index": 163,
       "measure": 39,
       "note": "C5",
-      "live_cents": -91,
+      "live_cents": -88,
       "server_cents": 10,
       "live_grade": "red",
       "server_grade": "green",
@@ -1654,114 +1614,114 @@
      "live": 167,
      "server": 167,
      "paired": 167,
-     "bothHeard": 166
+     "bothHeard": 165
     },
     "heard": {
-     "live": 166,
+     "live": 165,
      "server": 167
     },
     "cents": {
-     "meanDiff": -0.21265060240963837,
-     "medianAbsDiff": 7.25,
-     "within5": 68,
-     "within10": 108,
-     "within15": 123,
-     "n": 166,
-     "correlation": 0.276096501646123
+     "meanDiff": -0.4581818181818186,
+     "medianAbsDiff": 6.1,
+     "within5": 74,
+     "within10": 106,
+     "within15": 126,
+     "n": 165,
+     "correlation": 0.31025933893337104
     },
     "grades": {
-     "same": 110,
-     "opposite": 10,
+     "same": 114,
+     "opposite": 9,
      "paired": 167,
      "matrix": {
       "green": {
-       "green": 97,
-       "yellow": 12,
-       "red": 1,
-       "missing": 0
-      },
-      "yellow": {
-       "green": 32,
+       "green": 100,
        "yellow": 12,
        "red": 0,
        "missing": 0
       },
+      "yellow": {
+       "green": 29,
+       "yellow": 13,
+       "red": 1,
+       "missing": 0
+      },
       "red": {
        "green": 9,
-       "yellow": 2,
+       "yellow": 0,
        "red": 1,
        "missing": 0
       },
       "missing": {
        "green": 0,
-       "yellow": 1,
+       "yellow": 2,
        "red": 0,
        "missing": 0
       }
      }
     },
     "timing": {
-     "n": 154,
-     "liveTimed": 159,
+     "n": 153,
+     "liveTimed": 158,
      "serverTimed": 161,
-     "liveMean": -18.5,
-     "serverMean": 28.85649350649351,
-     "meanDiff": -47.35649350649351,
-     "medianAbsDiff": 49.25,
-     "correlation": 0.19413983734222512,
+     "liveMean": -22.522875816993466,
+     "serverMean": 29.007189542483662,
+     "meanDiff": -51.53006535947713,
+     "medianAbsDiff": 50.6,
+     "correlation": 0.19194950658192284,
      "onBeat": {
-      "n": 103,
-      "live": -22.92233009708738,
-      "server": 29.899029126213595
+      "n": 102,
+      "live": -27.54901960784314,
+      "server": 30.13529411764706
      },
      "offBeat": {
       "n": 51,
-      "live": -9.568627450980392,
+      "live": -12.470588235294118,
       "server": 26.750980392156862
      }
     },
     "analysis": {
      "tendency": [
-      7.2,
+      6.9,
       7.5
      ],
      "sharp": [
-      41,
+      39,
       28
      ],
      "flat": [
-      13,
+      12,
       0
      ],
      "timingTendency": [
-      -17.6,
+      -21.6,
       29.7
      ],
      "steadiness": [
-      4.5,
+      4.7,
       0.8
      ],
      "vibratoRate": [
-      5.39,
+      5.43,
       5.4
      ],
      "vibratoExtent": [
-      19.2,
+      19.6,
       19.5
      ],
      "vibratoCoverage": [
-      0.5,
+      0.47,
       0.44
      ],
      "dynamicRange": [
-      11,
+      10.9,
       20.2
      ],
      "weakestMeasures": [
       [
        39,
        7,
-       14
+       15
       ],
       [
        7,
@@ -1793,33 +1753,13 @@
       "server_octave_off": 0
      },
      {
-      "index": 6,
-      "measure": 2,
-      "note": "G5",
-      "live_cents": -34,
-      "server_cents": -0.1,
-      "live_grade": "yellow",
-      "server_grade": "green",
-      "server_octave_off": 0
-     },
-     {
       "index": 26,
       "measure": 7,
       "note": "C5",
-      "live_cents": 220,
+      "live_cents": 180,
       "server_cents": 2.5,
       "live_grade": "red",
       "server_grade": "green",
-      "server_octave_off": 0
-     },
-     {
-      "index": 27,
-      "measure": 7,
-      "note": "D5",
-      "live_cents": -2,
-      "server_cents": 37.4,
-      "live_grade": "green",
-      "server_grade": "red",
       "server_octave_off": 0
      },
      {
@@ -1836,7 +1776,7 @@
       "index": 56,
       "measure": 14,
       "note": "C5",
-      "live_cents": 77,
+      "live_cents": 63,
       "server_cents": 5,
       "live_grade": "red",
       "server_grade": "green",
@@ -1856,7 +1796,7 @@
       "index": 61,
       "measure": 15,
       "note": "B4",
-      "live_cents": -26,
+      "live_cents": -28,
       "server_cents": 13.3,
       "live_grade": "yellow",
       "server_grade": "green",
@@ -1876,20 +1816,10 @@
       "index": 88,
       "measure": 21,
       "note": "F#5",
-      "live_cents": 45,
+      "live_cents": 44,
       "server_cents": 8.6,
       "live_grade": "red",
       "server_grade": "green",
-      "server_octave_off": 0
-     },
-     {
-      "index": 94,
-      "measure": 23,
-      "note": "G5",
-      "live_cents": -9,
-      "server_cents": 17.9,
-      "live_grade": "green",
-      "server_grade": "yellow",
       "server_octave_off": 0
      },
      {
@@ -1900,6 +1830,16 @@
       "server_cents": 23.6,
       "live_grade": "green",
       "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 105,
+      "measure": 25,
+      "note": "E5",
+      "live_cents": 41,
+      "server_cents": 2.6,
+      "live_grade": "red",
+      "server_grade": "green",
       "server_octave_off": 0
      },
      {
@@ -1916,7 +1856,7 @@
       "index": 163,
       "measure": 39,
       "note": "C5",
-      "live_cents": -91,
+      "live_cents": -88,
       "server_cents": 10,
       "live_grade": "red",
       "server_grade": "green",
@@ -1936,9 +1876,9 @@
    "server": 442
   },
   "liveScores": {
-   "overall": 84.5,
-   "pitch": 75,
-   "rhythm": 96.1
+   "overall": 83.1,
+   "pitch": 73.6,
+   "rhythm": 94.7
   },
   "sections": {
    "click": {
@@ -1960,34 +1900,34 @@
      "server": 167
     },
     "cents": {
-     "meanDiff": -1.7799999999999996,
-     "medianAbsDiff": 8.3,
-     "within5": 59,
-     "within10": 98,
-     "within15": 116,
+     "meanDiff": -0.8224242424242425,
+     "medianAbsDiff": 8.5,
+     "within5": 56,
+     "within10": 95,
+     "within15": 111,
      "n": 165,
-     "correlation": 0.296519286946028
+     "correlation": 0.2925339964129174
     },
     "grades": {
-     "same": 101,
-     "opposite": 12,
+     "same": 97,
+     "opposite": 14,
      "paired": 167,
      "matrix": {
       "green": {
-       "green": 89,
+       "green": 87,
        "yellow": 11,
        "red": 0,
        "missing": 0
       },
       "yellow": {
        "green": 37,
-       "yellow": 11,
+       "yellow": 9,
        "red": 1,
        "missing": 0
       },
       "red": {
-       "green": 12,
-       "yellow": 3,
+       "green": 14,
+       "yellow": 5,
        "red": 1,
        "missing": 0
       },
@@ -2000,67 +1940,67 @@
      }
     },
     "timing": {
-     "n": 154,
-     "liveTimed": 159,
+     "n": 153,
+     "liveTimed": 158,
      "serverTimed": 161,
-     "liveMean": 10.577922077922079,
-     "serverMean": -43.70584415584415,
-     "meanDiff": 54.28376623376624,
-     "medianAbsDiff": 60.85,
-     "correlation": 0.4044712939944159,
+     "liveMean": 21.431372549019606,
+     "serverMean": -43.82614379084966,
+     "meanDiff": 65.25751633986928,
+     "medianAbsDiff": 74.7,
+     "correlation": 0.37155679846367456,
      "onBeat": {
-      "n": 104,
-      "live": 4.461538461538462,
-      "server": -43.125961538461524
+      "n": 103,
+      "live": 15.368932038834952,
+      "server": -43.29902912621358
      },
      "offBeat": {
       "n": 50,
-      "live": 23.3,
+      "live": 33.92,
       "server": -44.912
      }
     },
     "analysis": {
      "tendency": [
-      5.5,
+      6.5,
       7.5
      ],
      "sharp": [
-      43,
+      47,
       28
      ],
      "flat": [
-      21,
+      20,
       0
      ],
      "timingTendency": [
-      11.5,
+      22.8,
       -42.8
      ],
      "steadiness": [
-      4.8,
+      4.7,
       0.8
      ],
      "vibratoRate": [
-      5.05,
+      5.02,
       5.4
      ],
      "vibratoExtent": [
-      18.8,
+      18.5,
       19.5
      ],
      "vibratoCoverage": [
-      0.44,
+      0.52,
       0.44
      ],
      "dynamicRange": [
-      9.9,
+      9.8,
       20.2
      ],
      "weakestMeasures": [
       [
-       39,
        15,
-       21
+       17,
+       39
       ],
       [
        7,
@@ -2092,10 +2032,20 @@
       "server_octave_off": 0
      },
      {
+      "index": 5,
+      "measure": 1,
+      "note": "F#5",
+      "live_cents": 33,
+      "server_cents": 5.1,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
       "index": 14,
       "measure": 3,
       "note": "F#5",
-      "live_cents": -32,
+      "live_cents": -31,
       "server_cents": 2.6,
       "live_grade": "yellow",
       "server_grade": "green",
@@ -2105,7 +2055,7 @@
       "index": 30,
       "measure": 7,
       "note": "C5",
-      "live_cents": -31,
+      "live_cents": -30,
       "server_cents": -3.6,
       "live_grade": "yellow",
       "server_grade": "green",
@@ -2125,7 +2075,7 @@
       "index": 51,
       "measure": 13,
       "note": "D5",
-      "live_cents": 60,
+      "live_cents": 56,
       "server_cents": 13.9,
       "live_grade": "red",
       "server_grade": "green",
@@ -2135,7 +2085,7 @@
       "index": 56,
       "measure": 14,
       "note": "C5",
-      "live_cents": 88,
+      "live_cents": 89,
       "server_cents": 5,
       "live_grade": "red",
       "server_grade": "green",
@@ -2145,7 +2095,7 @@
       "index": 60,
       "measure": 15,
       "note": "A4",
-      "live_cents": -68,
+      "live_cents": -64,
       "server_cents": 2.8,
       "live_grade": "red",
       "server_grade": "green",
@@ -2155,8 +2105,18 @@
       "index": 61,
       "measure": 15,
       "note": "B4",
-      "live_cents": -80,
+      "live_cents": -78,
       "server_cents": 13.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 62,
+      "measure": 15,
+      "note": "C5",
+      "live_cents": -49,
+      "server_cents": -14.8,
       "live_grade": "red",
       "server_grade": "green",
       "server_octave_off": 0
@@ -2175,8 +2135,18 @@
       "index": 69,
       "measure": 17,
       "note": "A4",
-      "live_cents": 57,
+      "live_cents": 60,
       "server_cents": 0.7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 70,
+      "measure": 17,
+      "note": "G4",
+      "live_cents": 47,
+      "server_cents": 7,
       "live_grade": "red",
       "server_grade": "green",
       "server_octave_off": 0
@@ -2185,7 +2155,7 @@
       "index": 72,
       "measure": 18,
       "note": "G4",
-      "live_cents": -16,
+      "live_cents": -17,
       "server_cents": 10,
       "live_grade": "yellow",
       "server_grade": "green",
@@ -2195,9 +2165,9 @@
       "index": 85,
       "measure": 21,
       "note": "F#5",
-      "live_cents": 41,
+      "live_cents": 34,
       "server_cents": 7.8,
-      "live_grade": "red",
+      "live_grade": "yellow",
       "server_grade": "green",
       "server_octave_off": 0
      },
@@ -2215,7 +2185,7 @@
       "index": 87,
       "measure": 21,
       "note": "G5",
-      "live_cents": -22,
+      "live_cents": -21,
       "server_cents": 9.4,
       "live_grade": "yellow",
       "server_grade": "green",
@@ -2225,7 +2195,7 @@
       "index": 88,
       "measure": 21,
       "note": "F#5",
-      "live_cents": 45,
+      "live_cents": 47,
       "server_cents": 8.6,
       "live_grade": "red",
       "server_grade": "green",
@@ -2235,28 +2205,48 @@
       "index": 94,
       "measure": 23,
       "note": "G5",
-      "live_cents": -33,
+      "live_cents": -45,
       "server_cents": 17.9,
-      "live_grade": "yellow",
+      "live_grade": "red",
       "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 109,
+      "measure": 26,
+      "note": "D5",
+      "live_cents": 35,
+      "server_cents": 5.3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 118,
+      "measure": 28,
+      "note": "E4",
+      "live_cents": 57,
+      "server_cents": 14.5,
+      "live_grade": "red",
+      "server_grade": "green",
       "server_octave_off": 0
      },
      {
       "index": 119,
       "measure": 28,
       "note": "F#4",
-      "live_cents": -3,
+      "live_cents": -5,
       "server_cents": 30,
       "live_grade": "green",
       "server_grade": "yellow",
       "server_octave_off": 0
      },
      {
-      "index": 129,
+      "index": 131,
       "measure": 31,
       "note": "C5",
-      "live_cents": 31,
-      "server_cents": 3,
+      "live_cents": -21,
+      "server_cents": 6.1,
       "live_grade": "yellow",
       "server_grade": "green",
       "server_octave_off": 0
@@ -2265,18 +2255,18 @@
       "index": 134,
       "measure": 33,
       "note": "B4",
-      "live_cents": -33,
+      "live_cents": -29,
       "server_cents": 11.4,
       "live_grade": "yellow",
       "server_grade": "green",
       "server_octave_off": 0
      },
      {
-      "index": 161,
-      "measure": 39,
-      "note": "A4",
-      "live_cents": -47,
-      "server_cents": 2.3,
+      "index": 157,
+      "measure": 38,
+      "note": "C5",
+      "live_cents": 39,
+      "server_cents": 8.1,
       "live_grade": "red",
       "server_grade": "green",
       "server_octave_off": 0
@@ -2285,7 +2275,7 @@
       "index": 163,
       "measure": 39,
       "note": "C5",
-      "live_cents": -122,
+      "live_cents": -126,
       "server_cents": 10,
       "live_grade": "red",
       "server_grade": "green",
@@ -2313,34 +2303,34 @@
      "server": 167
     },
     "cents": {
-     "meanDiff": -1.7799999999999996,
-     "medianAbsDiff": 8.3,
-     "within5": 59,
-     "within10": 98,
-     "within15": 116,
+     "meanDiff": -0.8224242424242425,
+     "medianAbsDiff": 8.5,
+     "within5": 56,
+     "within10": 95,
+     "within15": 111,
      "n": 165,
-     "correlation": 0.296519286946028
+     "correlation": 0.2925339964129174
     },
     "grades": {
-     "same": 101,
-     "opposite": 12,
+     "same": 97,
+     "opposite": 14,
      "paired": 167,
      "matrix": {
       "green": {
-       "green": 89,
+       "green": 87,
        "yellow": 11,
        "red": 0,
        "missing": 0
       },
       "yellow": {
        "green": 37,
-       "yellow": 11,
+       "yellow": 9,
        "red": 1,
        "missing": 0
       },
       "red": {
-       "green": 12,
-       "yellow": 3,
+       "green": 14,
+       "yellow": 5,
        "red": 1,
        "missing": 0
       },
@@ -2353,67 +2343,67 @@
      }
     },
     "timing": {
-     "n": 154,
-     "liveTimed": 159,
+     "n": 153,
+     "liveTimed": 158,
      "serverTimed": 161,
-     "liveMean": 10.577922077922079,
-     "serverMean": 28.581818181818186,
-     "meanDiff": -18.003896103896096,
-     "medianAbsDiff": 43.05,
-     "correlation": 0.2126597206807415,
+     "liveMean": 21.431372549019606,
+     "serverMean": 28.501960784313727,
+     "meanDiff": -7.070588235294116,
+     "medianAbsDiff": 37.4,
+     "correlation": 0.27716365252711983,
      "onBeat": {
-      "n": 104,
-      "live": 4.461538461538462,
-      "server": 30.003846153846155
+      "n": 103,
+      "live": 15.368932038834952,
+      "server": 29.899029126213595
      },
      "offBeat": {
       "n": 50,
-      "live": 23.3,
+      "live": 33.92,
       "server": 25.623999999999995
      }
     },
     "analysis": {
      "tendency": [
-      5.5,
+      6.5,
       7.5
      ],
      "sharp": [
-      43,
+      47,
       28
      ],
      "flat": [
-      21,
+      20,
       0
      ],
      "timingTendency": [
-      11.5,
+      22.8,
       29.7
      ],
      "steadiness": [
-      4.8,
+      4.7,
       0.8
      ],
      "vibratoRate": [
-      5.05,
+      5.02,
       5.4
      ],
      "vibratoExtent": [
-      18.8,
+      18.5,
       19.5
      ],
      "vibratoCoverage": [
-      0.44,
+      0.52,
       0.44
      ],
      "dynamicRange": [
-      9.9,
+      9.8,
       20.2
      ],
      "weakestMeasures": [
       [
-       39,
        15,
-       21
+       17,
+       39
       ],
       [
        7,
@@ -2445,10 +2435,20 @@
       "server_octave_off": 0
      },
      {
+      "index": 5,
+      "measure": 1,
+      "note": "F#5",
+      "live_cents": 33,
+      "server_cents": 5.1,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
       "index": 14,
       "measure": 3,
       "note": "F#5",
-      "live_cents": -32,
+      "live_cents": -31,
       "server_cents": 2.6,
       "live_grade": "yellow",
       "server_grade": "green",
@@ -2458,7 +2458,7 @@
       "index": 30,
       "measure": 7,
       "note": "C5",
-      "live_cents": -31,
+      "live_cents": -30,
       "server_cents": -3.6,
       "live_grade": "yellow",
       "server_grade": "green",
@@ -2478,7 +2478,7 @@
       "index": 51,
       "measure": 13,
       "note": "D5",
-      "live_cents": 60,
+      "live_cents": 56,
       "server_cents": 13.9,
       "live_grade": "red",
       "server_grade": "green",
@@ -2488,7 +2488,7 @@
       "index": 56,
       "measure": 14,
       "note": "C5",
-      "live_cents": 88,
+      "live_cents": 89,
       "server_cents": 5,
       "live_grade": "red",
       "server_grade": "green",
@@ -2498,7 +2498,7 @@
       "index": 60,
       "measure": 15,
       "note": "A4",
-      "live_cents": -68,
+      "live_cents": -64,
       "server_cents": 2.8,
       "live_grade": "red",
       "server_grade": "green",
@@ -2508,8 +2508,18 @@
       "index": 61,
       "measure": 15,
       "note": "B4",
-      "live_cents": -80,
+      "live_cents": -78,
       "server_cents": 13.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 62,
+      "measure": 15,
+      "note": "C5",
+      "live_cents": -49,
+      "server_cents": -14.8,
       "live_grade": "red",
       "server_grade": "green",
       "server_octave_off": 0
@@ -2528,8 +2538,1571 @@
       "index": 69,
       "measure": 17,
       "note": "A4",
-      "live_cents": 57,
+      "live_cents": 60,
       "server_cents": 0.7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 70,
+      "measure": 17,
+      "note": "G4",
+      "live_cents": 47,
+      "server_cents": 7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 72,
+      "measure": 18,
+      "note": "G4",
+      "live_cents": -17,
+      "server_cents": 10,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 85,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 34,
+      "server_cents": 7.8,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 86,
+      "measure": 21,
+      "note": "E5",
+      "live_cents": 32,
+      "server_cents": 4.8,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 87,
+      "measure": 21,
+      "note": "G5",
+      "live_cents": -21,
+      "server_cents": 9.4,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 47,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 94,
+      "measure": 23,
+      "note": "G5",
+      "live_cents": -45,
+      "server_cents": 17.9,
+      "live_grade": "red",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 109,
+      "measure": 26,
+      "note": "D5",
+      "live_cents": 35,
+      "server_cents": 5.3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 118,
+      "measure": 28,
+      "note": "E4",
+      "live_cents": 57,
+      "server_cents": 14.5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 119,
+      "measure": 28,
+      "note": "F#4",
+      "live_cents": -5,
+      "server_cents": 30,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 131,
+      "measure": 31,
+      "note": "C5",
+      "live_cents": -21,
+      "server_cents": 6.1,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 134,
+      "measure": 33,
+      "note": "B4",
+      "live_cents": -29,
+      "server_cents": 11.4,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 157,
+      "measure": 38,
+      "note": "C5",
+      "live_cents": 39,
+      "server_cents": 8.1,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 163,
+      "measure": 39,
+      "note": "C5",
+      "live_cents": -126,
+      "server_cents": 10,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   }
+  }
+ },
+ {
+  "run": "minuet-centred-40",
+  "server": "minuet-a442",
+  "label": "Minuet — 40 ms early of the take's own centre",
+  "a4": {
+   "live": 442,
+   "server": 442
+  },
+  "liveScores": {
+   "overall": 85.4,
+   "pitch": 79.3,
+   "rhythm": 92.5
+  },
+  "sections": {
+   "click": {
+    "serverScores": {
+     "overall": 90.3,
+     "pitch": 85.1,
+     "rhythm": 95.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 166
+    },
+    "heard": {
+     "live": 166,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": -0.050602409638554446,
+     "medianAbsDiff": 6.1,
+     "within5": 75,
+     "within10": 113,
+     "within15": 131,
+     "n": 166,
+     "correlation": 0.25576879061455216
+    },
+    "grades": {
+     "same": 118,
+     "opposite": 8,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 105,
+       "yellow": 12,
+       "red": 1,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 26,
+       "yellow": 12,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 7,
+       "yellow": 2,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 1,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 154,
+     "liveTimed": 159,
+     "serverTimed": 161,
+     "liveMean": -46.357142857142854,
+     "serverMean": -43.15194805194805,
+     "meanDiff": -3.205194805194806,
+     "medianAbsDiff": 23.85,
+     "correlation": 0.41610448473218553,
+     "onBeat": {
+      "n": 102,
+      "live": -51.57843137254902,
+      "server": -43.09607843137254
+     },
+     "offBeat": {
+      "n": 52,
+      "live": -36.11538461538461,
+      "server": -43.26153846153846
+     }
+    },
+    "analysis": {
+     "tendency": [
+      7.4,
+      7.5
+     ],
+     "sharp": [
+      36,
+      28
+     ],
+     "flat": [
+      9,
+      0
+     ],
+     "timingTendency": [
+      -45.4,
+      -42.8
+     ],
+     "steadiness": [
+      4.6,
+      0.8
+     ],
+     "vibratoRate": [
+      5.3,
+      5.4
+     ],
+     "vibratoExtent": [
+      20.9,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.45,
+      0.44
+     ],
+     "dynamicRange": [
+      12.1,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       39,
+       7,
+       21
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -12,
+      "server_cents": 16.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 26,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": 211,
+      "server_cents": 2.5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 27,
+      "measure": 7,
+      "note": "D5",
+      "live_cents": -2,
+      "server_cents": 37.4,
+      "live_grade": "green",
+      "server_grade": "red",
+      "server_octave_off": 0
+     },
+     {
+      "index": 51,
+      "measure": 13,
+      "note": "D5",
+      "live_cents": 39,
+      "server_cents": 13.9,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 63,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -40,
+      "server_cents": 2.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 69,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": 34,
+      "server_cents": 0.7,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 43,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 95,
+      "measure": 23,
+      "note": "A5",
+      "live_cents": -9,
+      "server_cents": 23.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 161,
+      "measure": 39,
+      "note": "A4",
+      "live_cents": -43,
+      "server_cents": 2.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 162,
+      "measure": 39,
+      "note": "B4",
+      "live_cents": -73,
+      "server_cents": 21.8,
+      "live_grade": "red",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 163,
+      "measure": 39,
+      "note": "C5",
+      "live_cents": -17,
+      "server_cents": 10,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   },
+   "auto": {
+    "serverScores": {
+     "overall": 89.3,
+     "pitch": 85.1,
+     "rhythm": 93.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120.3
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 166
+    },
+    "heard": {
+     "live": 166,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": -0.050602409638554446,
+     "medianAbsDiff": 6.1,
+     "within5": 75,
+     "within10": 113,
+     "within15": 131,
+     "n": 166,
+     "correlation": 0.25576879061455216
+    },
+    "grades": {
+     "same": 118,
+     "opposite": 8,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 105,
+       "yellow": 12,
+       "red": 1,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 26,
+       "yellow": 12,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 7,
+       "yellow": 2,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 1,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 154,
+     "liveTimed": 159,
+     "serverTimed": 161,
+     "liveMean": -46.357142857142854,
+     "serverMean": 29.71883116883117,
+     "meanDiff": -76.07597402597402,
+     "medianAbsDiff": 66.85,
+     "correlation": 0.15915762466143044,
+     "onBeat": {
+      "n": 102,
+      "live": -51.57843137254902,
+      "server": 30.13529411764706
+     },
+     "offBeat": {
+      "n": 52,
+      "live": -36.11538461538461,
+      "server": 28.901923076923076
+     }
+    },
+    "analysis": {
+     "tendency": [
+      7.4,
+      7.5
+     ],
+     "sharp": [
+      36,
+      28
+     ],
+     "flat": [
+      9,
+      0
+     ],
+     "timingTendency": [
+      -45.4,
+      29.7
+     ],
+     "steadiness": [
+      4.6,
+      0.8
+     ],
+     "vibratoRate": [
+      5.3,
+      5.4
+     ],
+     "vibratoExtent": [
+      20.9,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.45,
+      0.44
+     ],
+     "dynamicRange": [
+      12.1,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       39,
+       7,
+       21
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -12,
+      "server_cents": 16.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 26,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": 211,
+      "server_cents": 2.5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 27,
+      "measure": 7,
+      "note": "D5",
+      "live_cents": -2,
+      "server_cents": 37.4,
+      "live_grade": "green",
+      "server_grade": "red",
+      "server_octave_off": 0
+     },
+     {
+      "index": 51,
+      "measure": 13,
+      "note": "D5",
+      "live_cents": 39,
+      "server_cents": 13.9,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 63,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -40,
+      "server_cents": 2.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 69,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": 34,
+      "server_cents": 0.7,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 43,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 95,
+      "measure": 23,
+      "note": "A5",
+      "live_cents": -9,
+      "server_cents": 23.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 161,
+      "measure": 39,
+      "note": "A4",
+      "live_cents": -43,
+      "server_cents": 2.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 162,
+      "measure": 39,
+      "note": "B4",
+      "live_cents": -73,
+      "server_cents": 21.8,
+      "live_grade": "red",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 163,
+      "measure": 39,
+      "note": "C5",
+      "live_cents": -17,
+      "server_cents": 10,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   }
+  }
+ },
+ {
+  "run": "minuet-centred",
+  "server": "minuet-a442",
+  "label": "Minuet — on the take's own centre (engine's median reading on the click)",
+  "a4": {
+   "live": 442,
+   "server": 442
+  },
+  "liveScores": {
+   "overall": 86.5,
+   "pitch": 77.4,
+   "rhythm": 96.7
+  },
+  "sections": {
+   "click": {
+    "serverScores": {
+     "overall": 90.3,
+     "pitch": 85.1,
+     "rhythm": 95.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 166
+    },
+    "heard": {
+     "live": 166,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": -1.5680722891566266,
+     "medianAbsDiff": 6.949999999999999,
+     "within5": 68,
+     "within10": 107,
+     "within15": 122,
+     "n": 166,
+     "correlation": 0.37598215182682154
+    },
+    "grades": {
+     "same": 109,
+     "opposite": 9,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 96,
+       "yellow": 11,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 33,
+       "yellow": 12,
+       "red": 1,
+       "missing": 0
+      },
+      "red": {
+       "green": 9,
+       "yellow": 3,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 1,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 155,
+     "liveTimed": 160,
+     "serverTimed": 161,
+     "liveMean": -11.006451612903225,
+     "serverMean": -43.42387096774193,
+     "meanDiff": 32.4174193548387,
+     "medianAbsDiff": 40.7,
+     "correlation": 0.4035465949067748,
+     "onBeat": {
+      "n": 104,
+      "live": -16.423076923076923,
+      "server": -43.125961538461524
+     },
+     "offBeat": {
+      "n": 51,
+      "live": 0.0392156862745098,
+      "server": -44.03137254901961
+     }
+    },
+    "analysis": {
+     "tendency": [
+      5.8,
+      7.5
+     ],
+     "sharp": [
+      42,
+      28
+     ],
+     "flat": [
+      17,
+      0
+     ],
+     "timingTendency": [
+      -10.2,
+      -42.8
+     ],
+     "steadiness": [
+      4.7,
+      0.8
+     ],
+     "vibratoRate": [
+      5.28,
+      5.4
+     ],
+     "vibratoExtent": [
+      19.4,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.47,
+      0.44
+     ],
+     "dynamicRange": [
+      10.5,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       39,
+       15,
+       21
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -12,
+      "server_cents": 16.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 88,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -40,
+      "server_cents": 2.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 61,
+      "measure": 15,
+      "note": "B4",
+      "live_cents": -27,
+      "server_cents": 13.3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 67,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": -26,
+      "server_cents": 1.3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 69,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": 37,
+      "server_cents": 0.7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 44,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 94,
+      "measure": 23,
+      "note": "G5",
+      "live_cents": -16,
+      "server_cents": 17.9,
+      "live_grade": "yellow",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 95,
+      "measure": 23,
+      "note": "A5",
+      "live_cents": -56,
+      "server_cents": 23.6,
+      "live_grade": "red",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 109,
+      "measure": 26,
+      "note": "D5",
+      "live_cents": 35,
+      "server_cents": 5.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 161,
+      "measure": 39,
+      "note": "A4",
+      "live_cents": -45,
+      "server_cents": 2.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 163,
+      "measure": 39,
+      "note": "C5",
+      "live_cents": -96,
+      "server_cents": 10,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   },
+   "auto": {
+    "serverScores": {
+     "overall": 89.3,
+     "pitch": 85.1,
+     "rhythm": 93.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120.3
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 166
+    },
+    "heard": {
+     "live": 166,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": -1.5680722891566266,
+     "medianAbsDiff": 6.949999999999999,
+     "within5": 68,
+     "within10": 107,
+     "within15": 122,
+     "n": 166,
+     "correlation": 0.37598215182682154
+    },
+    "grades": {
+     "same": 109,
+     "opposite": 9,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 96,
+       "yellow": 11,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 33,
+       "yellow": 12,
+       "red": 1,
+       "missing": 0
+      },
+      "red": {
+       "green": 9,
+       "yellow": 3,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 1,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 155,
+     "liveTimed": 160,
+     "serverTimed": 161,
+     "liveMean": -11.006451612903225,
+     "serverMean": 28.933548387096774,
+     "meanDiff": -39.94,
+     "medianAbsDiff": 46.5,
+     "correlation": 0.2203746559749514,
+     "onBeat": {
+      "n": 104,
+      "live": -16.423076923076923,
+      "server": 30.003846153846155
+     },
+     "offBeat": {
+      "n": 51,
+      "live": 0.0392156862745098,
+      "server": 26.750980392156862
+     }
+    },
+    "analysis": {
+     "tendency": [
+      5.8,
+      7.5
+     ],
+     "sharp": [
+      42,
+      28
+     ],
+     "flat": [
+      17,
+      0
+     ],
+     "timingTendency": [
+      -10.2,
+      29.7
+     ],
+     "steadiness": [
+      4.7,
+      0.8
+     ],
+     "vibratoRate": [
+      5.28,
+      5.4
+     ],
+     "vibratoExtent": [
+      19.4,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.47,
+      0.44
+     ],
+     "dynamicRange": [
+      10.5,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       39,
+       15,
+       21
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -12,
+      "server_cents": 16.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 88,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -40,
+      "server_cents": 2.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 61,
+      "measure": 15,
+      "note": "B4",
+      "live_cents": -27,
+      "server_cents": 13.3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 67,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": -26,
+      "server_cents": 1.3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 69,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": 37,
+      "server_cents": 0.7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 44,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 94,
+      "measure": 23,
+      "note": "G5",
+      "live_cents": -16,
+      "server_cents": 17.9,
+      "live_grade": "yellow",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 95,
+      "measure": 23,
+      "note": "A5",
+      "live_cents": -56,
+      "server_cents": 23.6,
+      "live_grade": "red",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 109,
+      "measure": 26,
+      "note": "D5",
+      "live_cents": 35,
+      "server_cents": 5.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 161,
+      "measure": 39,
+      "note": "A4",
+      "live_cents": -45,
+      "server_cents": 2.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 163,
+      "measure": 39,
+      "note": "C5",
+      "live_cents": -96,
+      "server_cents": 10,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   }
+  }
+ },
+ {
+  "run": "minuet-centred+40",
+  "server": "minuet-a442",
+  "label": "Minuet — 40 ms late of the take's own centre",
+  "a4": {
+   "live": 442,
+   "server": 442
+  },
+  "liveScores": {
+   "overall": 81,
+   "pitch": 71.5,
+   "rhythm": 93.5
+  },
+  "sections": {
+   "click": {
+    "serverScores": {
+     "overall": 90.3,
+     "pitch": 85.1,
+     "rhythm": 95.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 164
+    },
+    "heard": {
+     "live": 164,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": -1.154878048780488,
+     "medianAbsDiff": 8.649999999999999,
+     "within5": 56,
+     "within10": 89,
+     "within15": 103,
+     "n": 164,
+     "correlation": 0.27871149643809556
+    },
+    "grades": {
+     "same": 94,
+     "opposite": 25,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 85,
+       "yellow": 12,
+       "red": 1,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 28,
+       "yellow": 8,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 24,
+       "yellow": 5,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 1,
+       "yellow": 2,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 153,
+     "liveTimed": 158,
+     "serverTimed": 161,
+     "liveMean": 31.627450980392158,
+     "serverMean": -43.75620915032679,
+     "meanDiff": 75.38366013071897,
+     "medianAbsDiff": 82,
+     "correlation": 0.4142031291062874,
+     "onBeat": {
+      "n": 104,
+      "live": 24.778846153846153,
+      "server": -43.125961538461524
+     },
+     "offBeat": {
+      "n": 49,
+      "live": 46.16326530612245,
+      "server": -45.093877551020405
+     }
+    },
+    "analysis": {
+     "tendency": [
+      6.1,
+      7.5
+     ],
+     "sharp": [
+      44,
+      28
+     ],
+     "flat": [
+      21,
+      0
+     ],
+     "timingTendency": [
+      32.6,
+      -42.8
+     ],
+     "steadiness": [
+      4.7,
+      0.8
+     ],
+     "vibratoRate": [
+      4.86,
+      5.4
+     ],
+     "vibratoExtent": [
+      18.7,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.5,
+      0.44
+     ],
+     "dynamicRange": [
+      9.7,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       39,
+       15,
+       21
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -17,
+      "server_cents": 16.6,
+      "live_grade": "yellow",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 11,
+      "measure": 3,
+      "note": "D5",
+      "live_cents": -16,
+      "server_cents": 14.9,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 13,
+      "measure": 3,
+      "note": "A4",
+      "live_cents": 44,
+      "server_cents": 1.5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 14,
+      "measure": 3,
+      "note": "F#5",
+      "live_cents": -31,
+      "server_cents": 2.6,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 28,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": 51,
+      "server_cents": 11.4,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 30,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": -30,
+      "server_cents": -3.6,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 33,
+      "measure": 9,
+      "note": "B4",
+      "live_cents": -50,
+      "server_cents": -0.2,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 34,
+      "measure": 9,
+      "note": "D5",
+      "live_cents": -22,
+      "server_cents": 10.7,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 36,
+      "measure": 9,
+      "note": "A4",
+      "live_cents": 54,
+      "server_cents": 0.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 51,
+      "measure": 13,
+      "note": "D5",
+      "live_cents": 60,
+      "server_cents": 13.9,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 54,
+      "measure": 13,
+      "note": "A4",
+      "live_cents": 37,
+      "server_cents": 0.2,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 106,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 57,
+      "measure": 14,
+      "note": "B4",
+      "live_cents": 61,
+      "server_cents": 6.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -65,
+      "server_cents": 2.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 62,
+      "measure": 15,
+      "note": "C5",
+      "live_cents": -91,
+      "server_cents": -14.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 67,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": -48,
+      "server_cents": 1.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 69,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": 59,
+      "server_cents": 0.7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 70,
+      "measure": 17,
+      "note": "G4",
+      "live_cents": 45,
+      "server_cents": 7,
       "live_grade": "red",
       "server_grade": "green",
       "server_octave_off": 0
@@ -2548,7 +4121,7 @@
       "index": 85,
       "measure": 21,
       "note": "F#5",
-      "live_cents": 41,
+      "live_cents": 36,
       "server_cents": 7.8,
       "live_grade": "red",
       "server_grade": "green",
@@ -2558,9 +4131,9 @@
       "index": 86,
       "measure": 21,
       "note": "E5",
-      "live_cents": 32,
+      "live_cents": 45,
       "server_cents": 4.8,
-      "live_grade": "yellow",
+      "live_grade": "red",
       "server_grade": "green",
       "server_octave_off": 0
      },
@@ -2568,7 +4141,7 @@
       "index": 87,
       "measure": 21,
       "note": "G5",
-      "live_cents": -22,
+      "live_cents": -23,
       "server_cents": 9.4,
       "live_grade": "yellow",
       "server_grade": "green",
@@ -2578,20 +4151,50 @@
       "index": 88,
       "measure": 21,
       "note": "F#5",
-      "live_cents": 45,
+      "live_cents": 38,
       "server_cents": 8.6,
       "live_grade": "red",
       "server_grade": "green",
       "server_octave_off": 0
      },
      {
-      "index": 94,
-      "measure": 23,
-      "note": "G5",
-      "live_cents": -33,
-      "server_cents": 17.9,
-      "live_grade": "yellow",
-      "server_grade": "yellow",
+      "index": 89,
+      "measure": 21,
+      "note": "E5",
+      "live_cents": 49,
+      "server_cents": 3.2,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 109,
+      "measure": 26,
+      "note": "D5",
+      "live_cents": 35,
+      "server_cents": 5.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 115,
+      "measure": 27,
+      "note": "A4",
+      "live_cents": 41,
+      "server_cents": 0.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 118,
+      "measure": 28,
+      "note": "E4",
+      "live_cents": 55,
+      "server_cents": 14.5,
+      "live_grade": "red",
+      "server_grade": "green",
       "server_octave_off": 0
      },
      {
@@ -2605,11 +4208,11 @@
       "server_octave_off": 0
      },
      {
-      "index": 129,
+      "index": 131,
       "measure": 31,
       "note": "C5",
-      "live_cents": 31,
-      "server_cents": 3,
+      "live_cents": -23,
+      "server_cents": 6.1,
       "live_grade": "yellow",
       "server_grade": "green",
       "server_octave_off": 0
@@ -2618,9 +4221,39 @@
       "index": 134,
       "measure": 33,
       "note": "B4",
-      "live_cents": -33,
+      "live_cents": -28,
       "server_cents": 11.4,
       "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 135,
+      "measure": 33,
+      "note": "D5",
+      "live_cents": -7,
+      "server_cents": 22.8,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 152,
+      "measure": 37,
+      "note": "D5",
+      "live_cents": 53,
+      "server_cents": 16.1,
+      "live_grade": "red",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 157,
+      "measure": 38,
+      "note": "C5",
+      "live_cents": 41,
+      "server_cents": 8.1,
+      "live_grade": "red",
       "server_grade": "green",
       "server_octave_off": 0
      },
@@ -2628,7 +4261,7 @@
       "index": 161,
       "measure": 39,
       "note": "A4",
-      "live_cents": -47,
+      "live_cents": -72,
       "server_cents": 2.3,
       "live_grade": "red",
       "server_grade": "green",
@@ -2638,7 +4271,500 @@
       "index": 163,
       "measure": 39,
       "note": "C5",
-      "live_cents": -122,
+      "live_cents": -173,
+      "server_cents": 10,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   },
+   "auto": {
+    "serverScores": {
+     "overall": 89.3,
+     "pitch": 85.1,
+     "rhythm": 93.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120.3
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 164
+    },
+    "heard": {
+     "live": 164,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": -1.154878048780488,
+     "medianAbsDiff": 8.649999999999999,
+     "within5": 56,
+     "within10": 89,
+     "within15": 103,
+     "n": 164,
+     "correlation": 0.27871149643809556
+    },
+    "grades": {
+     "same": 94,
+     "opposite": 25,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 85,
+       "yellow": 12,
+       "red": 1,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 28,
+       "yellow": 8,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 24,
+       "yellow": 5,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 1,
+       "yellow": 2,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 153,
+     "liveTimed": 158,
+     "serverTimed": 161,
+     "liveMean": 31.627450980392158,
+     "serverMean": 28.658823529411766,
+     "meanDiff": 2.96862745098038,
+     "medianAbsDiff": 42.9,
+     "correlation": 0.23045172458150226,
+     "onBeat": {
+      "n": 104,
+      "live": 24.778846153846153,
+      "server": 30.003846153846155
+     },
+     "offBeat": {
+      "n": 49,
+      "live": 46.16326530612245,
+      "server": 25.80408163265306
+     }
+    },
+    "analysis": {
+     "tendency": [
+      6.1,
+      7.5
+     ],
+     "sharp": [
+      44,
+      28
+     ],
+     "flat": [
+      21,
+      0
+     ],
+     "timingTendency": [
+      32.6,
+      29.7
+     ],
+     "steadiness": [
+      4.7,
+      0.8
+     ],
+     "vibratoRate": [
+      4.86,
+      5.4
+     ],
+     "vibratoExtent": [
+      18.7,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.5,
+      0.44
+     ],
+     "dynamicRange": [
+      9.7,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       39,
+       15,
+       21
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -17,
+      "server_cents": 16.6,
+      "live_grade": "yellow",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 11,
+      "measure": 3,
+      "note": "D5",
+      "live_cents": -16,
+      "server_cents": 14.9,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 13,
+      "measure": 3,
+      "note": "A4",
+      "live_cents": 44,
+      "server_cents": 1.5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 14,
+      "measure": 3,
+      "note": "F#5",
+      "live_cents": -31,
+      "server_cents": 2.6,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 28,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": 51,
+      "server_cents": 11.4,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 30,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": -30,
+      "server_cents": -3.6,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 33,
+      "measure": 9,
+      "note": "B4",
+      "live_cents": -50,
+      "server_cents": -0.2,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 34,
+      "measure": 9,
+      "note": "D5",
+      "live_cents": -22,
+      "server_cents": 10.7,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 36,
+      "measure": 9,
+      "note": "A4",
+      "live_cents": 54,
+      "server_cents": 0.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 51,
+      "measure": 13,
+      "note": "D5",
+      "live_cents": 60,
+      "server_cents": 13.9,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 54,
+      "measure": 13,
+      "note": "A4",
+      "live_cents": 37,
+      "server_cents": 0.2,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 106,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 57,
+      "measure": 14,
+      "note": "B4",
+      "live_cents": 61,
+      "server_cents": 6.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -65,
+      "server_cents": 2.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 62,
+      "measure": 15,
+      "note": "C5",
+      "live_cents": -91,
+      "server_cents": -14.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 67,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": -48,
+      "server_cents": 1.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 69,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": 59,
+      "server_cents": 0.7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 70,
+      "measure": 17,
+      "note": "G4",
+      "live_cents": 45,
+      "server_cents": 7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 72,
+      "measure": 18,
+      "note": "G4",
+      "live_cents": -16,
+      "server_cents": 10,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 85,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 36,
+      "server_cents": 7.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 86,
+      "measure": 21,
+      "note": "E5",
+      "live_cents": 45,
+      "server_cents": 4.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 87,
+      "measure": 21,
+      "note": "G5",
+      "live_cents": -23,
+      "server_cents": 9.4,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 38,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 89,
+      "measure": 21,
+      "note": "E5",
+      "live_cents": 49,
+      "server_cents": 3.2,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 109,
+      "measure": 26,
+      "note": "D5",
+      "live_cents": 35,
+      "server_cents": 5.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 115,
+      "measure": 27,
+      "note": "A4",
+      "live_cents": 41,
+      "server_cents": 0.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 118,
+      "measure": 28,
+      "note": "E4",
+      "live_cents": 55,
+      "server_cents": 14.5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 119,
+      "measure": 28,
+      "note": "F#4",
+      "live_cents": -3,
+      "server_cents": 30,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 131,
+      "measure": 31,
+      "note": "C5",
+      "live_cents": -23,
+      "server_cents": 6.1,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 134,
+      "measure": 33,
+      "note": "B4",
+      "live_cents": -28,
+      "server_cents": 11.4,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 135,
+      "measure": 33,
+      "note": "D5",
+      "live_cents": -7,
+      "server_cents": 22.8,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 152,
+      "measure": 37,
+      "note": "D5",
+      "live_cents": 53,
+      "server_cents": 16.1,
+      "live_grade": "red",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 157,
+      "measure": 38,
+      "note": "C5",
+      "live_cents": 41,
+      "server_cents": 8.1,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 161,
+      "measure": 39,
+      "note": "A4",
+      "live_cents": -72,
+      "server_cents": 2.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 163,
+      "measure": 39,
+      "note": "C5",
+      "live_cents": -173,
       "server_cents": 10,
       "live_grade": "red",
       "server_grade": "green",
@@ -2659,9 +4785,9 @@
    "server": 442
   },
   "liveScores": {
-   "overall": 80,
+   "overall": 80.1,
    "pitch": 92.8,
-   "rhythm": 67.2
+   "rhythm": 67.4
   },
   "sections": {
    "click": {
@@ -2683,13 +4809,13 @@
      "server": 16
     },
     "cents": {
-     "meanDiff": -0.58,
-     "medianAbsDiff": 0.8000000000000007,
+     "meanDiff": -0.44666666666666666,
+     "medianAbsDiff": 0.6000000000000001,
      "within5": 15,
      "within10": 15,
      "within15": 15,
      "n": 15,
-     "correlation": 0.9671115878841207
+     "correlation": 0.9674360955482157
     },
     "grades": {
      "same": 15,
@@ -2726,14 +4852,14 @@
      "n": 14,
      "liveTimed": 15,
      "serverTimed": 14,
-     "liveMean": 112.64285714285714,
+     "liveMean": 112.42857142857143,
      "serverMean": 104.00714285714285,
-     "meanDiff": 8.635714285714288,
-     "medianAbsDiff": 16,
-     "correlation": 0.8969595301604508,
+     "meanDiff": 8.421428571428573,
+     "medianAbsDiff": 16.5,
+     "correlation": 0.8986456463019412,
      "onBeat": {
       "n": 14,
-      "live": 112.64285714285714,
+      "live": 112.42857142857143,
       "server": 104.00714285714285
      },
      "offBeat": {
@@ -2744,7 +4870,7 @@
     },
     "analysis": {
      "tendency": [
-      1.2,
+      1.3,
       1.8
      ],
      "sharp": [
@@ -2756,7 +4882,7 @@
       0
      ],
      "timingTendency": [
-      113.8,
+      113.5,
       104
      ],
      "steadiness": [
@@ -2776,7 +4902,7 @@
       0.07
      ],
      "dynamicRange": [
-      11.4,
+      11.3,
       11.4
      ],
      "weakestMeasures": [
@@ -2814,13 +4940,13 @@
      "server": 16
     },
     "cents": {
-     "meanDiff": -0.58,
-     "medianAbsDiff": 0.8000000000000007,
+     "meanDiff": -0.44666666666666666,
+     "medianAbsDiff": 0.6000000000000001,
      "within5": 15,
      "within10": 15,
      "within15": 15,
      "n": 15,
-     "correlation": 0.9671115878841207
+     "correlation": 0.9674360955482157
     },
     "grades": {
      "same": 15,
@@ -2857,14 +4983,14 @@
      "n": 14,
      "liveTimed": 15,
      "serverTimed": 14,
-     "liveMean": 112.64285714285714,
+     "liveMean": 112.42857142857143,
      "serverMean": 115.15714285714283,
-     "meanDiff": -2.5142857142857165,
+     "meanDiff": -2.728571428571431,
      "medianAbsDiff": 14.950000000000003,
-     "correlation": 0.8937604027251016,
+     "correlation": 0.896027165585516,
      "onBeat": {
       "n": 14,
-      "live": 112.64285714285714,
+      "live": 112.42857142857143,
       "server": 115.15714285714283
      },
      "offBeat": {
@@ -2875,7 +5001,7 @@
     },
     "analysis": {
      "tendency": [
-      1.2,
+      1.3,
       1.8
      ],
      "sharp": [
@@ -2887,7 +5013,7 @@
       0
      ],
      "timingTendency": [
-      113.8,
+      113.5,
       115.2
      ],
      "steadiness": [
@@ -2907,7 +5033,7 @@
       0.07
      ],
      "dynamicRange": [
-      11.4,
+      11.3,
       11.4
      ],
      "weakestMeasures": [
@@ -2938,9 +5064,9 @@
    "server": 442
   },
   "liveScores": {
-   "overall": 88.5,
-   "pitch": 79.4,
-   "rhythm": 97.5
+   "overall": 87.9,
+   "pitch": 79.2,
+   "rhythm": 96.6
   },
   "sections": {
    "click": {
@@ -2962,13 +5088,13 @@
      "server": 16
     },
     "cents": {
-     "meanDiff": 3.0533333333333337,
+     "meanDiff": 3.186666666666667,
      "medianAbsDiff": 1.2999999999999998,
      "within5": 12,
-     "within10": 14,
+     "within10": 13,
      "within15": 14,
      "n": 15,
-     "correlation": 0.9197904673183669
+     "correlation": 0.9175783570047913
     },
     "grades": {
      "same": 14,
@@ -3005,14 +5131,14 @@
      "n": 13,
      "liveTimed": 15,
      "serverTimed": 13,
-     "liveMean": 5.384615384615385,
+     "liveMean": 11.23076923076923,
      "serverMean": -39.8,
-     "meanDiff": 45.184615384615384,
-     "medianAbsDiff": 38,
-     "correlation": 0.5883430612154972,
+     "meanDiff": 51.03076923076923,
+     "medianAbsDiff": 50.7,
+     "correlation": 0.6652587940950574,
      "onBeat": {
       "n": 13,
-      "live": 5.384615384615385,
+      "live": 11.23076923076923,
       "server": -39.8
      },
      "offBeat": {
@@ -3023,7 +5149,7 @@
     },
     "analysis": {
      "tendency": [
-      7.1,
+      7.3,
       4.1
      ],
      "sharp": [
@@ -3035,7 +5161,7 @@
       2
      ],
      "timingTendency": [
-      10.1,
+      18,
       -39.8
      ],
      "steadiness": [
@@ -3112,13 +5238,13 @@
      "server": 16
     },
     "cents": {
-     "meanDiff": 3.0533333333333337,
+     "meanDiff": 3.186666666666667,
      "medianAbsDiff": 1.2999999999999998,
      "within5": 12,
-     "within10": 14,
+     "within10": 13,
      "within15": 14,
      "n": 15,
-     "correlation": 0.9197904673183669
+     "correlation": 0.9175783570047913
     },
     "grades": {
      "same": 14,
@@ -3155,14 +5281,14 @@
      "n": 13,
      "liveTimed": 15,
      "serverTimed": 13,
-     "liveMean": 5.384615384615385,
+     "liveMean": 11.23076923076923,
      "serverMean": -28.27692307692307,
-     "meanDiff": 33.661538461538456,
-     "medianAbsDiff": 29.4,
-     "correlation": 0.6222221669295892,
+     "meanDiff": 39.5076923076923,
+     "medianAbsDiff": 39,
+     "correlation": 0.6902894729864243,
      "onBeat": {
       "n": 13,
-      "live": 5.384615384615385,
+      "live": 11.23076923076923,
       "server": -28.27692307692307
      },
      "offBeat": {
@@ -3173,7 +5299,7 @@
     },
     "analysis": {
      "tendency": [
-      7.1,
+      7.3,
       4.1
      ],
      "sharp": [
@@ -3185,7 +5311,7 @@
       2
      ],
      "timingTendency": [
-      10.1,
+      18,
       -28.3
      ],
      "steadiness": [
@@ -3255,9 +5381,9 @@
    "server": 442
   },
   "liveScores": {
-   "overall": 81.9,
-   "pitch": 84.3,
-   "rhythm": 79.4
+   "overall": 86.5,
+   "pitch": 84.2,
+   "rhythm": 88.7
   },
   "sections": {
    "click": {
@@ -3279,13 +5405,13 @@
      "server": 14
     },
     "cents": {
-     "meanDiff": -0.02142857142857229,
-     "medianAbsDiff": 0.5499999999999998,
+     "meanDiff": 0.04999999999999911,
+     "medianAbsDiff": 0.4500000000000002,
      "within5": 14,
      "within10": 14,
      "within15": 14,
      "n": 14,
-     "correlation": 0.9998749447266394
+     "correlation": 0.9999302251919743
     },
     "grades": {
      "same": 14,
@@ -3322,14 +5448,14 @@
      "n": 10,
      "liveTimed": 10,
      "serverTimed": 14,
-     "liveMean": 49.6,
+     "liveMean": 41.4,
      "serverMean": -68.79,
-     "meanDiff": 118.39000000000001,
-     "medianAbsDiff": 94.80000000000001,
-     "correlation": 0.07238073610009153,
+     "meanDiff": 110.19000000000001,
+     "medianAbsDiff": 103,
+     "correlation": 0.4328607645987408,
      "onBeat": {
       "n": 10,
-      "live": 49.6,
+      "live": 41.4,
       "server": -68.79
      },
      "offBeat": {
@@ -3340,7 +5466,7 @@
     },
     "analysis": {
      "tendency": [
-      18.5,
+      18.6,
       18.5
      ],
      "sharp": [
@@ -3352,11 +5478,11 @@
       0
      ],
      "timingTendency": [
-      49.6,
+      41.4,
       -53.8
      ],
      "steadiness": [
-      0.9,
+      1,
       0.6
      ],
      "vibratoRate": [
@@ -3372,7 +5498,7 @@
       0
      ],
      "dynamicRange": [
-      7.7,
+      7.6,
       8.5
      ],
      "weakestMeasures": [
@@ -3416,13 +5542,13 @@
      "server": 14
     },
     "cents": {
-     "meanDiff": -0.02142857142857229,
-     "medianAbsDiff": 0.5499999999999998,
+     "meanDiff": 0.04999999999999911,
+     "medianAbsDiff": 0.4500000000000002,
      "within5": 14,
      "within10": 14,
      "within15": 14,
      "n": 14,
-     "correlation": 0.9998749447266394
+     "correlation": 0.9999302251919743
     },
     "grades": {
      "same": 14,
@@ -3459,14 +5585,14 @@
      "n": 10,
      "liveTimed": 10,
      "serverTimed": 14,
-     "liveMean": 49.6,
+     "liveMean": 41.4,
      "serverMean": -55.33,
-     "meanDiff": 104.92999999999999,
-     "medianAbsDiff": 79.35,
-     "correlation": 0.1019815545083471,
+     "meanDiff": 96.72999999999999,
+     "medianAbsDiff": 85.35,
+     "correlation": 0.43929813005280427,
      "onBeat": {
       "n": 10,
-      "live": 49.6,
+      "live": 41.4,
       "server": -55.33
      },
      "offBeat": {
@@ -3477,7 +5603,7 @@
     },
     "analysis": {
      "tendency": [
-      18.5,
+      18.6,
       18.5
      ],
      "sharp": [
@@ -3489,11 +5615,11 @@
       0
      ],
      "timingTendency": [
-      49.6,
+      41.4,
       -40.7
      ],
      "steadiness": [
-      0.9,
+      1,
       0.6
      ],
      "vibratoRate": [
@@ -3509,7 +5635,7 @@
       0
      ],
      "dynamicRange": [
-      7.7,
+      7.6,
       8.5
      ],
      "weakestMeasures": [
@@ -3546,9 +5672,9 @@
    "server": 442
   },
   "liveScores": {
-   "overall": 82.1,
+   "overall": 82,
    "pitch": 90.5,
-   "rhythm": 73.6
+   "rhythm": 73.5
   },
   "sections": {
    "click": {
@@ -3570,13 +5696,13 @@
      "server": 14
     },
     "cents": {
-     "meanDiff": 0.05000000000000003,
-     "medianAbsDiff": 0.6499999999999998,
+     "meanDiff": 0.2642857142857143,
+     "medianAbsDiff": 0.5999999999999996,
      "within5": 14,
      "within10": 14,
      "within15": 14,
      "n": 14,
-     "correlation": 0.9768054251989113
+     "correlation": 0.9667963213070794
     },
     "grades": {
      "same": 14,
@@ -3613,14 +5739,14 @@
      "n": 10,
      "liveTimed": 11,
      "serverTimed": 13,
-     "liveMean": 64.8,
+     "liveMean": 66.9,
      "serverMean": -32.739999999999995,
-     "meanDiff": 97.54,
-     "medianAbsDiff": 47.65,
-     "correlation": 0.21720476733940075,
+     "meanDiff": 99.64000000000001,
+     "medianAbsDiff": 43.5,
+     "correlation": 0.2602127451809228,
      "onBeat": {
       "n": 10,
-      "live": 64.8,
+      "live": 66.9,
       "server": -32.739999999999995
      },
      "offBeat": {
@@ -3631,7 +5757,7 @@
     },
     "analysis": {
      "tendency": [
-      -2,
+      -1.8,
       -2
      ],
      "sharp": [
@@ -3643,7 +5769,7 @@
       0
      ],
      "timingTendency": [
-      79.8,
+      80.4,
       -38.6
      ],
      "steadiness": [
@@ -3703,13 +5829,13 @@
      "server": 14
     },
     "cents": {
-     "meanDiff": 0.05000000000000003,
-     "medianAbsDiff": 0.6499999999999998,
+     "meanDiff": 0.2642857142857143,
+     "medianAbsDiff": 0.5999999999999996,
      "within5": 14,
      "within10": 14,
      "within15": 14,
      "n": 14,
-     "correlation": 0.9768054251989113
+     "correlation": 0.9667963213070794
     },
     "grades": {
      "same": 14,
@@ -3746,14 +5872,14 @@
      "n": 10,
      "liveTimed": 11,
      "serverTimed": 13,
-     "liveMean": 64.8,
+     "liveMean": 66.9,
      "serverMean": 18.67,
-     "meanDiff": 46.129999999999995,
-     "medianAbsDiff": 32.8,
-     "correlation": 0.3037790400776432,
+     "meanDiff": 48.23,
+     "medianAbsDiff": 44.05,
+     "correlation": 0.3398625636605825,
      "onBeat": {
       "n": 10,
-      "live": 64.8,
+      "live": 66.9,
       "server": 18.67
      },
      "offBeat": {
@@ -3764,7 +5890,7 @@
     },
     "analysis": {
      "tendency": [
-      -2,
+      -1.8,
       -2
      ],
      "sharp": [
@@ -3776,7 +5902,7 @@
       0
      ],
      "timingTendency": [
-      79.8,
+      80.4,
       9.5
      ],
      "steadiness": [
@@ -3829,9 +5955,9 @@
    "server": 442
   },
   "liveScores": {
-   "overall": 68,
-   "pitch": 99,
-   "rhythm": 37
+   "overall": 67.3,
+   "pitch": 98.1,
+   "rhythm": 36.5
   },
   "sections": {
    "click": {
@@ -3896,14 +6022,14 @@
      "n": 2,
      "liveTimed": 4,
      "serverTimed": 2,
-     "liveMean": 90,
+     "liveMean": 93,
      "serverMean": 32,
-     "meanDiff": 58,
-     "medianAbsDiff": 58,
+     "meanDiff": 61,
+     "medianAbsDiff": 61,
      "correlation": null,
      "onBeat": {
       "n": 2,
-      "live": 90,
+      "live": 93,
       "server": 32
      },
      "offBeat": {
@@ -3914,7 +6040,7 @@
     },
     "analysis": {
      "tendency": [
-      0.6,
+      0.8,
       1.2
      ],
      "sharp": [
@@ -3926,7 +6052,7 @@
       0
      ],
      "timingTendency": [
-      337.3,
+      340,
       null
      ],
      "steadiness": [
@@ -4068,7 +6194,7 @@
        },
        {
         "note": "E5",
-        "cents": 1,
+        "cents": 2,
         "grade": "green",
         "assumed": false
        }
@@ -4152,14 +6278,14 @@
      "n": 2,
      "liveTimed": 4,
      "serverTimed": 2,
-     "liveMean": 90,
+     "liveMean": 93,
      "serverMean": -8.4,
-     "meanDiff": 98.4,
-     "medianAbsDiff": 98.4,
+     "meanDiff": 101.4,
+     "medianAbsDiff": 101.4,
      "correlation": null,
      "onBeat": {
       "n": 2,
-      "live": 90,
+      "live": 93,
       "server": -8.4
      },
      "offBeat": {
@@ -4170,7 +6296,7 @@
     },
     "analysis": {
      "tendency": [
-      0.6,
+      0.8,
       1.2
      ],
      "sharp": [
@@ -4182,7 +6308,7 @@
       0
      ],
      "timingTendency": [
-      337.3,
+      340,
       null
      ],
      "steadiness": [
@@ -4324,7 +6450,7 @@
        },
        {
         "note": "E5",
-        "cents": 1,
+        "cents": 2,
         "grade": "green",
         "assumed": false
        }
@@ -4358,8 +6484,8 @@
    "server": 442
   },
   "liveScores": {
-   "overall": 99.2,
-   "pitch": 98.4,
+   "overall": 82.9,
+   "pitch": 65.8,
    "rhythm": 100
   },
   "sections": {
@@ -4425,14 +6551,14 @@
      "n": 1,
      "liveTimed": 1,
      "serverTimed": 2,
-     "liveMean": 29,
+     "liveMean": 28,
      "serverMean": 0,
-     "meanDiff": 29,
-     "medianAbsDiff": 29,
+     "meanDiff": 28,
+     "medianAbsDiff": 28,
      "correlation": null,
      "onBeat": {
       "n": 1,
-      "live": 29,
+      "live": 28,
       "server": 0
      },
      "offBeat": {
@@ -4459,7 +6585,7 @@
       null
      ],
      "steadiness": [
-      1.3,
+      1.6,
       11.5
      ],
      "vibratoRate": [
@@ -4479,7 +6605,10 @@
       3.6
      ],
      "weakestMeasures": [
-      [],
+      [
+       2,
+       1
+      ],
       []
      ],
      "gestures": [
@@ -4619,14 +6748,14 @@
      "n": 1,
      "liveTimed": 1,
      "serverTimed": 2,
-     "liveMean": 29,
+     "liveMean": 28,
      "serverMean": 0,
-     "meanDiff": 29,
-     "medianAbsDiff": 29,
+     "meanDiff": 28,
+     "medianAbsDiff": 28,
      "correlation": null,
      "onBeat": {
       "n": 1,
-      "live": 29,
+      "live": 28,
       "server": 0
      },
      "offBeat": {
@@ -4653,7 +6782,7 @@
       null
      ],
      "steadiness": [
-      1.3,
+      1.6,
       11.5
      ],
      "vibratoRate": [
@@ -4673,7 +6802,10 @@
       3.6
      ],
      "weakestMeasures": [
-      [],
+      [
+       2,
+       1
+      ],
       []
      ],
      "gestures": [
@@ -4763,9 +6895,9 @@
    "server": 442
   },
   "liveScores": {
-   "overall": 79.3,
-   "pitch": 81,
-   "rhythm": 77.5
+   "overall": 79.6,
+   "pitch": 81.2,
+   "rhythm": 78
   },
   "sections": {
    "click": {
@@ -4830,14 +6962,14 @@
      "n": 2,
      "liveTimed": 2,
      "serverTimed": 2,
-     "liveMean": 84.5,
+     "liveMean": 83,
      "serverMean": -63.99999999999999,
-     "meanDiff": 148.5,
-     "medianAbsDiff": 162.2,
+     "meanDiff": 147,
+     "medianAbsDiff": 161.7,
      "correlation": null,
      "onBeat": {
       "n": 2,
-      "live": 84.5,
+      "live": 83,
       "server": -63.99999999999999
      },
      "offBeat": {
@@ -4967,14 +7099,14 @@
      "n": 2,
      "liveTimed": 2,
      "serverTimed": 2,
-     "liveMean": 84.5,
+     "liveMean": 83,
      "serverMean": -63.99999999999999,
-     "meanDiff": 148.5,
-     "medianAbsDiff": 162.2,
+     "meanDiff": 147,
+     "medianAbsDiff": 161.7,
      "correlation": null,
      "onBeat": {
       "n": 2,
-      "live": 84.5,
+      "live": 83,
       "server": -63.99999999999999
      },
      "offBeat": {

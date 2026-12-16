@@ -11,32 +11,38 @@ Neither is ground truth. Where the takes have a known intended error (the `val_*
 
 | Take | A4 | Live overall / pitch / rhythm | Server (click) | Server (auto) | Server fitted tempo |
 |---|---|---|---|---|---|
-| Minuet — speakers (click audible to the mic) | 442 / 442 | 84.4 / 80.2 / 88.6 | 90.3 / 85.1 / 95.5 | 89.3 / 85.1 / 93.5 | 120.3 |
-| Minuet — headphones (mic hears only the violin) | 442 / 442 | 87.1 / 80.1 / 94.0 | 90.3 / 85.1 / 95.5 | 89.3 / 85.1 / 93.5 | 120.3 |
-| Minuet — player enters 40 ms early | 442 / 442 | 75.8 / 81.8 / 69.8 | 90.3 / 85.1 / 95.5 | 89.3 / 85.1 / 93.5 | 120.3 |
-| Minuet — player enters 40 ms late | 442 / 442 | 86.9 / 77.7 / 97.2 | 90.3 / 85.1 / 95.5 | 89.3 / 85.1 / 93.5 | 120.3 |
-| Minuet — player enters 80 ms late | 442 / 442 | 84.5 / 75.0 / 96.1 | 90.3 / 85.1 / 95.5 | 89.3 / 85.1 / 93.5 | 120.3 |
-| D major scale, in tune | 442 / 442 | 80.0 / 92.8 / 67.2 | 80.9 / 92.3 / 69.6 | 78.4 / 92.3 / 64.4 | 60.1 |
-| D major scale, F♯ sharp | 442 / 442 | 88.5 / 79.4 / 97.5 | 86.0 / 77.9 / 94.1 | 87.1 / 77.9 / 96.2 | 60.1 |
-| Twinkle, one wrong note | 442 / 442 | 81.9 / 84.3 / 79.4 | 86.8 / 83.8 / 89.8 | 88.4 / 83.8 / 92.9 | 80.2 |
-| Twinkle, one octave slip | 442 / 442 | 82.1 / 90.5 / 73.6 | 90.1 / 90.9 / 89.2 | 92.8 / 90.9 / 94.7 | 80.7 |
-| Open-string fifths | 442 / 442 | 68.0 / 99.0 / 37.0 | 97.0 / 97.4 / 96.5 | 98.7 / 97.4 / 100.0 | 59.4 |
-| Sixth with a sharp B | 442 / 442 | 99.2 / 98.4 / 100.0 | 81.7 / 64.1 / 99.2 | 81.7 / 64.1 / 99.2 | 60.0 |
-| Two long notes, normal vibrato | 442 / 442 | 79.3 / 81.0 / 77.5 | 73.8 / 77.8 / 69.8 | 73.8 / 77.8 / 69.8 | 60.0 |
+| Minuet — speakers (click audible to the mic) | 442 / 442 | 85.0 / 80.0 / 90.0 | 90.3 / 85.1 / 95.5 | 89.3 / 85.1 / 93.5 | 120.3 |
+| Minuet — headphones (mic hears only the violin) | 442 / 442 | 86.6 / 80.0 / 93.1 | 90.3 / 85.1 / 95.5 | 89.3 / 85.1 / 93.5 | 120.3 |
+| Minuet — player enters 40 ms early | 442 / 442 | 77.6 / 82.1 / 73.0 | 90.3 / 85.1 / 95.5 | 89.3 / 85.1 / 93.5 | 120.3 |
+| Minuet — player enters 40 ms late | 442 / 442 | 86.2 / 78.3 / 96.2 | 90.3 / 85.1 / 95.5 | 89.3 / 85.1 / 93.5 | 120.3 |
+| Minuet — player enters 80 ms late | 442 / 442 | 83.1 / 73.6 / 94.7 | 90.3 / 85.1 / 95.5 | 89.3 / 85.1 / 93.5 | 120.3 |
+| Minuet — 40 ms early of the take's own centre | 442 / 442 | 85.4 / 79.3 / 92.5 | 90.3 / 85.1 / 95.5 | 89.3 / 85.1 / 93.5 | 120.3 |
+| Minuet — on the take's own centre (engine's median reading on the click) | 442 / 442 | 86.5 / 77.4 / 96.7 | 90.3 / 85.1 / 95.5 | 89.3 / 85.1 / 93.5 | 120.3 |
+| Minuet — 40 ms late of the take's own centre | 442 / 442 | 81.0 / 71.5 / 93.5 | 90.3 / 85.1 / 95.5 | 89.3 / 85.1 / 93.5 | 120.3 |
+| D major scale, in tune | 442 / 442 | 80.1 / 92.8 / 67.4 | 80.9 / 92.3 / 69.6 | 78.4 / 92.3 / 64.4 | 60.1 |
+| D major scale, F♯ sharp | 442 / 442 | 87.9 / 79.2 / 96.6 | 86.0 / 77.9 / 94.1 | 87.1 / 77.9 / 96.2 | 60.1 |
+| Twinkle, one wrong note | 442 / 442 | 86.5 / 84.2 / 88.7 | 86.8 / 83.8 / 89.8 | 88.4 / 83.8 / 92.9 | 80.2 |
+| Twinkle, one octave slip | 442 / 442 | 82.0 / 90.5 / 73.5 | 90.1 / 90.9 / 89.2 | 92.8 / 90.9 / 94.7 | 80.7 |
+| Open-string fifths | 442 / 442 | 67.3 / 98.1 / 36.5 | 97.0 / 97.4 / 96.5 | 98.7 / 97.4 / 100.0 | 59.4 |
+| Sixth with a sharp B | 442 / 442 | 82.9 / 65.8 / 100.0 | 81.7 / 64.1 / 99.2 | 81.7 / 64.1 / 99.2 | 60.0 |
+| Two long notes, normal vibrato | 442 / 442 | 79.6 / 81.2 / 78.0 | 73.8 / 77.8 / 69.8 | 73.8 / 77.8 / 69.8 | 60.0 |
 
 ## Intonation, note by note (live − server, cents)
 
 | Take | Notes paired | Heard live / server | Mean diff | Median abs diff | Within ±5¢ | ±10¢ | ±15¢ | Correlation | Same grade | Green↔red flips |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Minuet — speakers (click audible to the mic) | 167 | 167 / 167 | 0.6 | 5.9 | 44% | 72% | 84% | 0.32 | 123/167 (74%) | 7 |
-| Minuet — headphones (mic hears only the violin) | 167 | 167 / 167 | 0.2 | 6.9 | 45% | 71% | 83% | 0.37 | 122/167 (73%) | 5 |
-| Minuet — player enters 40 ms early | 167 | 167 / 167 | 0.0 | 4.9 | 53% | 79% | 89% | 0.35 | 127/167 (76%) | 3 |
-| Minuet — player enters 40 ms late | 167 | 166 / 167 | -0.2 | 7.3 | 41% | 65% | 74% | 0.28 | 110/167 (66%) | 10 |
-| Minuet — player enters 80 ms late | 167 | 165 / 167 | -1.8 | 8.3 | 36% | 59% | 70% | 0.30 | 101/167 (60%) | 12 |
-| D major scale, in tune | 16 | 15 / 16 | -0.6 | 0.8 | 100% | 100% | 100% | 0.97 | 15/16 (94%) | 0 |
-| D major scale, F♯ sharp | 16 | 15 / 16 | 3.1 | 1.3 | 80% | 93% | 93% | 0.92 | 14/16 (88%) | 1 |
+| Minuet — speakers (click audible to the mic) | 167 | 167 / 167 | 0.7 | 5.9 | 47% | 72% | 83% | 0.33 | 122/167 (73%) | 5 |
+| Minuet — headphones (mic hears only the violin) | 167 | 167 / 167 | 0.8 | 6.0 | 44% | 71% | 84% | 0.31 | 119/167 (71%) | 6 |
+| Minuet — player enters 40 ms early | 167 | 167 / 167 | 0.0 | 4.9 | 52% | 79% | 89% | 0.40 | 127/167 (76%) | 4 |
+| Minuet — player enters 40 ms late | 167 | 165 / 167 | -0.5 | 6.1 | 45% | 64% | 76% | 0.31 | 114/167 (68%) | 9 |
+| Minuet — player enters 80 ms late | 167 | 165 / 167 | -0.8 | 8.5 | 34% | 58% | 67% | 0.29 | 97/167 (58%) | 14 |
+| Minuet — 40 ms early of the take's own centre | 167 | 166 / 167 | -0.1 | 6.1 | 45% | 68% | 79% | 0.26 | 118/167 (71%) | 8 |
+| Minuet — on the take's own centre (engine's median reading on the click) | 167 | 166 / 167 | -1.6 | 7.0 | 41% | 64% | 73% | 0.38 | 109/167 (65%) | 9 |
+| Minuet — 40 ms late of the take's own centre | 167 | 164 / 167 | -1.2 | 8.6 | 34% | 54% | 63% | 0.28 | 94/167 (56%) | 25 |
+| D major scale, in tune | 16 | 15 / 16 | -0.4 | 0.6 | 100% | 100% | 100% | 0.97 | 15/16 (94%) | 0 |
+| D major scale, F♯ sharp | 16 | 15 / 16 | 3.2 | 1.3 | 80% | 87% | 93% | 0.92 | 14/16 (88%) | 1 |
 | Twinkle, one wrong note | 14 | 14 / 14 | 0.0 | 0.5 | 100% | 100% | 100% | 1.00 | 14/14 (100%) | 0 |
-| Twinkle, one octave slip | 14 | 14 / 14 | 0.1 | 0.6 | 100% | 100% | 100% | 0.98 | 14/14 (100%) | 0 |
+| Twinkle, one octave slip | 14 | 14 / 14 | 0.3 | 0.6 | 100% | 100% | 100% | 0.97 | 14/14 (100%) | 0 |
 | Open-string fifths | 4 | 4 / 4 | -0.1 | 0.8 | 100% | 100% | 100% | 0.89 | 4/4 (100%) | 0 |
 | Sixth with a sharp B | 2 | 2 / 2 | -0.3 | 1.3 | 100% | 100% | 100% | — | 2/2 (100%) | 0 |
 | Two long notes, normal vibrato | 2 | 2 / 2 | -1.8 | 2.2 | 100% | 100% | 100% | — | 2/2 (100%) | 0 |
@@ -45,34 +51,40 @@ Neither is ground truth. Where the takes have a known intended error (the `val_*
 
 | Take | Notes timed live / server | Live mean | Server mean (click) | Mean diff | Median abs diff | Correlation | On-beat notes live / server | Off-beat notes live / server |
 |---|---|---|---|---|---|---|---|---|
-| Minuet — speakers (click audible to the mic) | 160 / 161 | -62.3 | -43.3 | -19.0 | 29.3 | 0.46 | -66.0 / -43.3 (n=103) | -54.9 / -43.3 (n=52) |
-| Minuet — headphones (mic hears only the violin) | 161 / 161 | -41.1 | -43.2 | 2.1 | 24.3 | 0.47 | -45.2 / -43.1 (n=104) | -32.8 / -43.3 (n=52) |
-| Minuet — player enters 40 ms early | 161 / 161 | -109.9 | -43.2 | -66.7 | 65.9 | 0.45 | -115.1 / -43.1 (n=104) | -99.4 / -43.3 (n=52) |
-| Minuet — player enters 40 ms late | 159 / 161 | -18.5 | -43.5 | 25.0 | 30.8 | 0.46 | -22.9 / -43.3 (n=103) | -9.6 / -44.0 (n=51) |
-| Minuet — player enters 80 ms late | 159 / 161 | 10.6 | -43.7 | 54.3 | 60.9 | 0.40 | 4.5 / -43.1 (n=104) | 23.3 / -44.9 (n=50) |
-| D major scale, in tune | 15 / 14 | 112.6 | 104.0 | 8.6 | 16.0 | 0.90 | 112.6 / 104.0 (n=14) | — / — (n=0) |
-| D major scale, F♯ sharp | 15 / 13 | 5.4 | -39.8 | 45.2 | 38.0 | 0.59 | 5.4 / -39.8 (n=13) | — / — (n=0) |
-| Twinkle, one wrong note | 10 / 14 | 49.6 | -68.8 | 118.4 | 94.8 | 0.07 | 49.6 / -68.8 (n=10) | — / — (n=0) |
-| Twinkle, one octave slip | 11 / 13 | 64.8 | -32.7 | 97.5 | 47.7 | 0.22 | 64.8 / -32.7 (n=10) | — / — (n=0) |
-| Open-string fifths | 4 / 2 | 90.0 | 32.0 | 58.0 | 58.0 | — | 90.0 / 32.0 (n=2) | — / — (n=0) |
-| Sixth with a sharp B | 1 / 2 | 29.0 | 0.0 | 29.0 | 29.0 | — | 29.0 / 0.0 (n=1) | — / — (n=0) |
-| Two long notes, normal vibrato | 2 / 2 | 84.5 | -64.0 | 148.5 | 162.2 | — | 84.5 / -64.0 (n=2) | — / — (n=0) |
+| Minuet — speakers (click audible to the mic) | 161 / 161 | -56.8 | -43.2 | -13.6 | 24.3 | 0.44 | -61.1 / -43.1 (n=104) | -48.1 / -43.3 (n=52) |
+| Minuet — headphones (mic hears only the violin) | 159 / 161 | -46.1 | -43.5 | -2.6 | 25.2 | 0.46 | -49.5 / -43.3 (n=103) | -39.2 / -43.8 (n=51) |
+| Minuet — player enters 40 ms early | 161 / 161 | -102.2 | -43.2 | -59.0 | 55.0 | 0.44 | -107.2 / -43.1 (n=104) | -92.2 / -43.3 (n=52) |
+| Minuet — player enters 40 ms late | 158 / 161 | -22.5 | -43.4 | 20.9 | 29.0 | 0.44 | -27.5 / -43.1 (n=102) | -12.5 / -44.0 (n=51) |
+| Minuet — player enters 80 ms late | 158 / 161 | 21.4 | -43.8 | 65.3 | 74.7 | 0.37 | 15.4 / -43.3 (n=103) | 33.9 / -44.9 (n=50) |
+| Minuet — 40 ms early of the take's own centre | 159 / 161 | -46.4 | -43.2 | -3.2 | 23.9 | 0.42 | -51.6 / -43.1 (n=102) | -36.1 / -43.3 (n=52) |
+| Minuet — on the take's own centre (engine's median reading on the click) | 160 / 161 | -11.0 | -43.4 | 32.4 | 40.7 | 0.40 | -16.4 / -43.1 (n=104) | 0.0 / -44.0 (n=51) |
+| Minuet — 40 ms late of the take's own centre | 158 / 161 | 31.6 | -43.8 | 75.4 | 82.0 | 0.41 | 24.8 / -43.1 (n=104) | 46.2 / -45.1 (n=49) |
+| D major scale, in tune | 15 / 14 | 112.4 | 104.0 | 8.4 | 16.5 | 0.90 | 112.4 / 104.0 (n=14) | — / — (n=0) |
+| D major scale, F♯ sharp | 15 / 13 | 11.2 | -39.8 | 51.0 | 50.7 | 0.67 | 11.2 / -39.8 (n=13) | — / — (n=0) |
+| Twinkle, one wrong note | 10 / 14 | 41.4 | -68.8 | 110.2 | 103.0 | 0.43 | 41.4 / -68.8 (n=10) | — / — (n=0) |
+| Twinkle, one octave slip | 11 / 13 | 66.9 | -32.7 | 99.6 | 43.5 | 0.26 | 66.9 / -32.7 (n=10) | — / — (n=0) |
+| Open-string fifths | 4 / 2 | 93.0 | 32.0 | 61.0 | 61.0 | — | 93.0 / 32.0 (n=2) | — / — (n=0) |
+| Sixth with a sharp B | 1 / 2 | 28.0 | 0.0 | 28.0 | 28.0 | — | 28.0 / 0.0 (n=1) | — / — (n=0) |
+| Two long notes, normal vibrato | 2 / 2 | 83.0 | -64.0 | 147.0 | 161.7 | — | 83.0 / -64.0 (n=2) | — / — (n=0) |
 
 ## Derived measurements (live / server)
 
 | Take | Tendency ¢ | Sharp notes | Flat notes | Steadiness ¢ | Vibrato Hz | Vibrato width ¢ | Vibrato coverage | Dynamic range dB | Weakest measures | Slides (server only) | Octave errors (server only) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Minuet — speakers (click audible to the mic) | 8.0 / 7.5 | 38 / 28 | 9 / 0 | 4.8 / 0.8 | 4.80 / 5.40 | 19.3 / 19.5 | 0.43 / 0.44 | 13.0 / 20.2 | 7, 14, 21 / 7, 39, 28 | scoop_down 21, scoop_up 1 | 0 |
-| Minuet — headphones (mic hears only the violin) | 7.7 / 7.5 | 36 / 28 | 10 / 0 | 4.5 / 0.8 | 4.90 / 5.40 | 20.1 / 19.5 | 0.47 / 0.44 | 13.3 / 20.2 | 7, 14, 21 / 7, 39, 28 | scoop_down 21, scoop_up 1 | 0 |
-| Minuet — player enters 40 ms early | 7.5 / 7.5 | 34 / 28 | 6 / 0 | 5.1 / 0.8 | 4.74 / 5.40 | 19.4 / 19.5 | 0.40 / 0.44 | 15.9 / 20.2 | 7, 14, 19 / 7, 39, 28 | scoop_down 21, scoop_up 1 | 0 |
-| Minuet — player enters 40 ms late | 7.2 / 7.5 | 41 / 28 | 13 / 0 | 4.5 / 0.8 | 5.39 / 5.40 | 19.2 / 19.5 | 0.50 / 0.44 | 11.0 / 20.2 | 39, 7, 14 / 7, 39, 28 | scoop_down 21, scoop_up 1 | 0 |
-| Minuet — player enters 80 ms late | 5.5 / 7.5 | 43 / 28 | 21 / 0 | 4.8 / 0.8 | 5.05 / 5.40 | 18.8 / 19.5 | 0.44 / 0.44 | 9.9 / 20.2 | 39, 15, 21 / 7, 39, 28 | scoop_down 21, scoop_up 1 | 0 |
-| D major scale, in tune | 1.2 / 1.8 | 0 / 0 | 0 / 0 | 1.9 / 0.8 | — / 6.54 | — / 9.1 | 0.07 / 0.07 | 11.4 / 11.4 | — / — | — | 0 |
-| D major scale, F♯ sharp | 7.1 / 4.1 | 4 / 4 | 1 / 2 | 1.7 / 0.9 | — / — | — / — | 0.00 / 0.00 | 9.4 / 8.5 | 4, 1 / 1, 4 | scoop_down 1 | 0 |
-| Twinkle, one wrong note | 18.5 / 18.5 | 2 / 2 | 0 / 0 | 0.9 / 0.6 | — / — | — / — | 0.00 / 0.00 | 7.7 / 8.5 | 2, 3 / 2, 3 | — | 0 |
-| Twinkle, one octave slip | -2.0 / -2.0 | 0 / 0 | 0 / 0 | 0.8 / 0.5 | — / — | — / — | 0.00 / 0.00 | 8.0 / 8.4 | 3 / — | — | 1 |
-| Open-string fifths | 0.6 / 1.2 | 0 / 0 | 0 / 0 | 1.7 / 0.8 | — / — | — / — | 0.00 / 0.00 | — / 2.9 | — / — | — | 0 |
-| Sixth with a sharp B | 19.8 / 21.0 | 2 / 2 | 0 / 0 | 1.3 / 11.5 | — / — | — / — | — / 0.00 | — / 3.6 | — / — | — | 0 |
+| Minuet — speakers (click audible to the mic) | 8.2 / 7.5 | 39 / 28 | 10 / 0 | 4.7 / 0.8 | 4.88 / 5.40 | 20.1 / 19.5 | 0.45 / 0.44 | 13.1 / 20.2 | 7, 14, 21 / 7, 39, 28 | scoop_down 21, scoop_up 1 | 0 |
+| Minuet — headphones (mic hears only the violin) | 8.3 / 7.5 | 41 / 28 | 9 / 0 | 4.7 / 0.8 | 4.77 / 5.40 | 19.1 / 19.5 | 0.42 / 0.44 | 13.1 / 20.2 | 7, 14, 21 / 7, 39, 28 | scoop_down 21, scoop_up 1 | 0 |
+| Minuet — player enters 40 ms early | 7.5 / 7.5 | 32 / 28 | 5 / 0 | 5.2 / 0.8 | 5.04 / 5.40 | 18.0 / 19.5 | 0.33 / 0.44 | 16.6 / 20.2 | 7, 21, 19 / 7, 39, 28 | scoop_down 21, scoop_up 1 | 0 |
+| Minuet — player enters 40 ms late | 6.9 / 7.5 | 39 / 28 | 12 / 0 | 4.7 / 0.8 | 5.43 / 5.40 | 19.6 / 19.5 | 0.47 / 0.44 | 10.9 / 20.2 | 39, 7, 15 / 7, 39, 28 | scoop_down 21, scoop_up 1 | 0 |
+| Minuet — player enters 80 ms late | 6.5 / 7.5 | 47 / 28 | 20 / 0 | 4.7 / 0.8 | 5.02 / 5.40 | 18.5 / 19.5 | 0.52 / 0.44 | 9.8 / 20.2 | 15, 17, 39 / 7, 39, 28 | scoop_down 21, scoop_up 1 | 0 |
+| Minuet — 40 ms early of the take's own centre | 7.4 / 7.5 | 36 / 28 | 9 / 0 | 4.6 / 0.8 | 5.30 / 5.40 | 20.9 / 19.5 | 0.45 / 0.44 | 12.1 / 20.2 | 39, 7, 21 / 7, 39, 28 | scoop_down 21, scoop_up 1 | 0 |
+| Minuet — on the take's own centre (engine's median reading on the click) | 5.8 / 7.5 | 42 / 28 | 17 / 0 | 4.7 / 0.8 | 5.28 / 5.40 | 19.4 / 19.5 | 0.47 / 0.44 | 10.5 / 20.2 | 39, 15, 21 / 7, 39, 28 | scoop_down 21, scoop_up 1 | 0 |
+| Minuet — 40 ms late of the take's own centre | 6.1 / 7.5 | 44 / 28 | 21 / 0 | 4.7 / 0.8 | 4.86 / 5.40 | 18.7 / 19.5 | 0.50 / 0.44 | 9.7 / 20.2 | 39, 15, 21 / 7, 39, 28 | scoop_down 21, scoop_up 1 | 0 |
+| D major scale, in tune | 1.3 / 1.8 | 0 / 0 | 0 / 0 | 1.9 / 0.8 | — / 6.54 | — / 9.1 | 0.07 / 0.07 | 11.3 / 11.4 | — / — | — | 0 |
+| D major scale, F♯ sharp | 7.3 / 4.1 | 4 / 4 | 1 / 2 | 1.7 / 0.9 | — / — | — / — | 0.00 / 0.00 | 9.4 / 8.5 | 4, 1 / 1, 4 | scoop_down 1 | 0 |
+| Twinkle, one wrong note | 18.6 / 18.5 | 2 / 2 | 0 / 0 | 1.0 / 0.6 | — / — | — / — | 0.00 / 0.00 | 7.6 / 8.5 | 2, 3 / 2, 3 | — | 0 |
+| Twinkle, one octave slip | -1.8 / -2.0 | 0 / 0 | 0 / 0 | 0.8 / 0.5 | — / — | — / — | 0.00 / 0.00 | 8.0 / 8.4 | 3 / — | — | 1 |
+| Open-string fifths | 0.8 / 1.2 | 0 / 0 | 0 / 0 | 1.7 / 0.8 | — / — | — / — | 0.00 / 0.00 | — / 2.9 | — / — | — | 0 |
+| Sixth with a sharp B | 19.8 / 21.0 | 2 / 2 | 0 / 0 | 1.6 / 11.5 | — / — | — / — | — / 0.00 | — / 3.6 | 2, 1 / — | — | 0 |
 | Two long notes, normal vibrato | 11.5 / 13.3 | 0 / 0 | 0 / 0 | 8.3 / 3.5 | — / 4.66 | — / 33.5 | — / 1.00 | — / 0.2 | 2, 1 / 1, 2 | — | 0 |
 
 ## Notes where the two engines differ by more than 25¢
@@ -81,25 +93,25 @@ Neither is ground truth. Where the takes have a known intended error (the `val_*
 
 | # | Measure | Note | Live ¢ (grade) | Server ¢ (grade) | Server octave flag |
 |---|---|---|---|---|---|
-| 0 | 1 | G4 | -12 (green) | 16.6 (yellow) |  |
-| 26 | 7 | C5 | 221 (red) | 2.5 (green) |  |
-| 30 | 7 | C5 | -29 (yellow) | -3.6 (green) |  |
+| 0 | 1 | G4 | -11 (green) | 16.6 (yellow) |  |
+| 26 | 7 | C5 | 213 (red) | 2.5 (green) |  |
 | 56 | 14 | C5 | 54 (red) | 5 (green) |  |
 | 60 | 15 | A4 | -40 (red) | 2.8 (green) |  |
-| 69 | 17 | A4 | 36 (red) | 0.7 (green) |  |
-| 88 | 21 | F#5 | 45 (red) | 8.6 (green) |  |
-| 161 | 39 | A4 | -27 (yellow) | 2.3 (green) |  |
+| 88 | 21 | F#5 | 39 (red) | 8.6 (green) |  |
+| 161 | 39 | A4 | -29 (yellow) | 2.3 (green) |  |
 | 162 | 39 | B4 | -23 (yellow) | 21.8 (yellow) |  |
 
 **Minuet — headphones (mic hears only the violin)** — 
 
 | # | Measure | Note | Live ¢ (grade) | Server ¢ (grade) | Server octave flag |
 |---|---|---|---|---|---|
-| 0 | 1 | G4 | -12 (green) | 16.6 (yellow) |  |
-| 26 | 7 | C5 | 180 (red) | 2.5 (green) |  |
-| 56 | 14 | C5 | 55 (red) | 5 (green) |  |
+| 0 | 1 | G4 | -13 (green) | 16.6 (yellow) |  |
+| 26 | 7 | C5 | 217 (red) | 2.5 (green) |  |
+| 30 | 7 | C5 | -29 (yellow) | -3.6 (green) |  |
+| 56 | 14 | C5 | 69 (red) | 5 (green) |  |
 | 60 | 15 | A4 | -40 (red) | 2.8 (green) |  |
-| 88 | 21 | F#5 | 45 (red) | 8.6 (green) |  |
+| 69 | 17 | A4 | 36 (red) | 0.7 (green) |  |
+| 88 | 21 | F#5 | 40 (red) | 8.6 (green) |  |
 | 161 | 39 | A4 | -29 (yellow) | 2.3 (green) |  |
 | 162 | 39 | B4 | -23 (yellow) | 21.8 (yellow) |  |
 
@@ -108,56 +120,132 @@ Neither is ground truth. Where the takes have a known intended error (the `val_*
 | # | Measure | Note | Live ¢ (grade) | Server ¢ (grade) | Server octave flag |
 |---|---|---|---|---|---|
 | 0 | 1 | G4 | -12 (green) | 16.6 (yellow) |  |
-| 26 | 7 | C5 | 200 (red) | 2.5 (green) |  |
-| 56 | 14 | C5 | 62 (red) | 5 (green) |  |
+| 26 | 7 | C5 | 178 (red) | 2.5 (green) |  |
+| 56 | 14 | C5 | 41 (red) | 5 (green) |  |
 | 60 | 15 | A4 | -26 (yellow) | 2.8 (green) |  |
-| 88 | 21 | F#5 | 40 (red) | 8.6 (green) |  |
-| 162 | 39 | B4 | -23 (yellow) | 21.8 (yellow) |  |
+| 88 | 21 | F#5 | 38 (red) | 8.6 (green) |  |
 
 **Minuet — player enters 40 ms late** — 
 
 | # | Measure | Note | Live ¢ (grade) | Server ¢ (grade) | Server octave flag |
 |---|---|---|---|---|---|
 | 0 | 1 | G4 | -12 (green) | 16.6 (yellow) |  |
-| 6 | 2 | G5 | -34 (yellow) | -0.1 (green) |  |
-| 26 | 7 | C5 | 220 (red) | 2.5 (green) |  |
-| 27 | 7 | D5 | -2 (green) | 37.4 (red) |  |
+| 26 | 7 | C5 | 180 (red) | 2.5 (green) |  |
 | 51 | 13 | D5 | 39 (red) | 13.9 (green) |  |
-| 56 | 14 | C5 | 77 (red) | 5 (green) |  |
+| 56 | 14 | C5 | 63 (red) | 5 (green) |  |
 | 60 | 15 | A4 | -41 (red) | 2.8 (green) |  |
-| 61 | 15 | B4 | -26 (yellow) | 13.3 (green) |  |
+| 61 | 15 | B4 | -28 (yellow) | 13.3 (green) |  |
 | 69 | 17 | A4 | 36 (red) | 0.7 (green) |  |
-| 88 | 21 | F#5 | 45 (red) | 8.6 (green) |  |
-| 94 | 23 | G5 | -9 (green) | 17.9 (yellow) |  |
+| 88 | 21 | F#5 | 44 (red) | 8.6 (green) |  |
 | 95 | 23 | A5 | -9 (green) | 23.6 (yellow) |  |
+| 105 | 25 | E5 | 41 (red) | 2.6 (green) |  |
 | 161 | 39 | A4 | -43 (red) | 2.3 (green) |  |
-| 163 | 39 | C5 | -91 (red) | 10 (green) |  |
+| 163 | 39 | C5 | -88 (red) | 10 (green) |  |
 
 **Minuet — player enters 80 ms late** — 
 
 | # | Measure | Note | Live ¢ (grade) | Server ¢ (grade) | Server octave flag |
 |---|---|---|---|---|---|
 | 0 | 1 | G4 | -16 (yellow) | 16.6 (yellow) |  |
-| 14 | 3 | F#5 | -32 (yellow) | 2.6 (green) |  |
-| 30 | 7 | C5 | -31 (yellow) | -3.6 (green) |  |
+| 5 | 1 | F#5 | 33 (yellow) | 5.1 (green) |  |
+| 14 | 3 | F#5 | -31 (yellow) | 2.6 (green) |  |
+| 30 | 7 | C5 | -30 (yellow) | -3.6 (green) |  |
 | 36 | 9 | A4 | 50 (red) | 0.3 (green) |  |
-| 51 | 13 | D5 | 60 (red) | 13.9 (green) |  |
-| 56 | 14 | C5 | 88 (red) | 5 (green) |  |
-| 60 | 15 | A4 | -68 (red) | 2.8 (green) |  |
-| 61 | 15 | B4 | -80 (red) | 13.3 (green) |  |
+| 51 | 13 | D5 | 56 (red) | 13.9 (green) |  |
+| 56 | 14 | C5 | 89 (red) | 5 (green) |  |
+| 60 | 15 | A4 | -64 (red) | 2.8 (green) |  |
+| 61 | 15 | B4 | -78 (red) | 13.3 (green) |  |
+| 62 | 15 | C5 | -49 (red) | -14.8 (green) |  |
 | 67 | 17 | A4 | -26 (yellow) | 1.3 (green) |  |
-| 69 | 17 | A4 | 57 (red) | 0.7 (green) |  |
-| 72 | 18 | G4 | -16 (yellow) | 10 (green) |  |
-| 85 | 21 | F#5 | 41 (red) | 7.8 (green) |  |
+| 69 | 17 | A4 | 60 (red) | 0.7 (green) |  |
+| 70 | 17 | G4 | 47 (red) | 7 (green) |  |
+| 72 | 18 | G4 | -17 (yellow) | 10 (green) |  |
+| 85 | 21 | F#5 | 34 (yellow) | 7.8 (green) |  |
 | 86 | 21 | E5 | 32 (yellow) | 4.8 (green) |  |
-| 87 | 21 | G5 | -22 (yellow) | 9.4 (green) |  |
-| 88 | 21 | F#5 | 45 (red) | 8.6 (green) |  |
-| 94 | 23 | G5 | -33 (yellow) | 17.9 (yellow) |  |
+| 87 | 21 | G5 | -21 (yellow) | 9.4 (green) |  |
+| 88 | 21 | F#5 | 47 (red) | 8.6 (green) |  |
+| 94 | 23 | G5 | -45 (red) | 17.9 (yellow) |  |
+| 109 | 26 | D5 | 35 (yellow) | 5.3 (green) |  |
+| 118 | 28 | E4 | 57 (red) | 14.5 (green) |  |
+| 119 | 28 | F#4 | -5 (green) | 30 (yellow) |  |
+| 131 | 31 | C5 | -21 (yellow) | 6.1 (green) |  |
+| 134 | 33 | B4 | -29 (yellow) | 11.4 (green) |  |
+| 157 | 38 | C5 | 39 (red) | 8.1 (green) |  |
+| 163 | 39 | C5 | -126 (red) | 10 (green) |  |
+
+**Minuet — 40 ms early of the take's own centre** — 
+
+| # | Measure | Note | Live ¢ (grade) | Server ¢ (grade) | Server octave flag |
+|---|---|---|---|---|---|
+| 0 | 1 | G4 | -12 (green) | 16.6 (yellow) |  |
+| 26 | 7 | C5 | 211 (red) | 2.5 (green) |  |
+| 27 | 7 | D5 | -2 (green) | 37.4 (red) |  |
+| 51 | 13 | D5 | 39 (red) | 13.9 (green) |  |
+| 56 | 14 | C5 | 63 (red) | 5 (green) |  |
+| 60 | 15 | A4 | -40 (red) | 2.8 (green) |  |
+| 69 | 17 | A4 | 34 (yellow) | 0.7 (green) |  |
+| 88 | 21 | F#5 | 43 (red) | 8.6 (green) |  |
+| 95 | 23 | A5 | -9 (green) | 23.6 (yellow) |  |
+| 161 | 39 | A4 | -43 (red) | 2.3 (green) |  |
+| 162 | 39 | B4 | -73 (red) | 21.8 (yellow) |  |
+| 163 | 39 | C5 | -17 (yellow) | 10 (green) |  |
+
+**Minuet — on the take's own centre (engine's median reading on the click)** — 
+
+| # | Measure | Note | Live ¢ (grade) | Server ¢ (grade) | Server octave flag |
+|---|---|---|---|---|---|
+| 0 | 1 | G4 | -12 (green) | 16.6 (yellow) |  |
+| 56 | 14 | C5 | 88 (red) | 5 (green) |  |
+| 60 | 15 | A4 | -40 (red) | 2.8 (green) |  |
+| 61 | 15 | B4 | -27 (yellow) | 13.3 (green) |  |
+| 67 | 17 | A4 | -26 (yellow) | 1.3 (green) |  |
+| 69 | 17 | A4 | 37 (red) | 0.7 (green) |  |
+| 88 | 21 | F#5 | 44 (red) | 8.6 (green) |  |
+| 94 | 23 | G5 | -16 (yellow) | 17.9 (yellow) |  |
+| 95 | 23 | A5 | -56 (red) | 23.6 (yellow) |  |
+| 109 | 26 | D5 | 35 (red) | 5.3 (green) |  |
+| 161 | 39 | A4 | -45 (red) | 2.3 (green) |  |
+| 163 | 39 | C5 | -96 (red) | 10 (green) |  |
+
+**Minuet — 40 ms late of the take's own centre** — 
+
+| # | Measure | Note | Live ¢ (grade) | Server ¢ (grade) | Server octave flag |
+|---|---|---|---|---|---|
+| 0 | 1 | G4 | -17 (yellow) | 16.6 (yellow) |  |
+| 11 | 3 | D5 | -16 (yellow) | 14.9 (green) |  |
+| 13 | 3 | A4 | 44 (red) | 1.5 (green) |  |
+| 14 | 3 | F#5 | -31 (yellow) | 2.6 (green) |  |
+| 28 | 7 | C5 | 51 (red) | 11.4 (green) |  |
+| 30 | 7 | C5 | -30 (yellow) | -3.6 (green) |  |
+| 33 | 9 | B4 | -50 (red) | -0.2 (green) |  |
+| 34 | 9 | D5 | -22 (yellow) | 10.7 (green) |  |
+| 36 | 9 | A4 | 54 (red) | 0.3 (green) |  |
+| 51 | 13 | D5 | 60 (red) | 13.9 (green) |  |
+| 54 | 13 | A4 | 37 (red) | 0.2 (green) |  |
+| 56 | 14 | C5 | 106 (red) | 5 (green) |  |
+| 57 | 14 | B4 | 61 (red) | 6.8 (green) |  |
+| 60 | 15 | A4 | -65 (red) | 2.8 (green) |  |
+| 62 | 15 | C5 | -91 (red) | -14.8 (green) |  |
+| 67 | 17 | A4 | -48 (red) | 1.3 (green) |  |
+| 69 | 17 | A4 | 59 (red) | 0.7 (green) |  |
+| 70 | 17 | G4 | 45 (red) | 7 (green) |  |
+| 72 | 18 | G4 | -16 (yellow) | 10 (green) |  |
+| 85 | 21 | F#5 | 36 (red) | 7.8 (green) |  |
+| 86 | 21 | E5 | 45 (red) | 4.8 (green) |  |
+| 87 | 21 | G5 | -23 (yellow) | 9.4 (green) |  |
+| 88 | 21 | F#5 | 38 (red) | 8.6 (green) |  |
+| 89 | 21 | E5 | 49 (red) | 3.2 (green) |  |
+| 109 | 26 | D5 | 35 (red) | 5.3 (green) |  |
+| 115 | 27 | A4 | 41 (red) | 0.6 (green) |  |
+| 118 | 28 | E4 | 55 (red) | 14.5 (green) |  |
 | 119 | 28 | F#4 | -3 (green) | 30 (yellow) |  |
-| 129 | 31 | C5 | 31 (yellow) | 3 (green) |  |
-| 134 | 33 | B4 | -33 (yellow) | 11.4 (green) |  |
-| 161 | 39 | A4 | -47 (red) | 2.3 (green) |  |
-| 163 | 39 | C5 | -122 (red) | 10 (green) |  |
+| 131 | 31 | C5 | -23 (yellow) | 6.1 (green) |  |
+| 134 | 33 | B4 | -28 (yellow) | 11.4 (green) |  |
+| 135 | 33 | D5 | -7 (green) | 22.8 (yellow) |  |
+| 152 | 37 | D5 | 53 (red) | 16.1 (yellow) |  |
+| 157 | 38 | C5 | 41 (red) | 8.1 (green) |  |
+| 161 | 39 | A4 | -72 (red) | 2.3 (green) |  |
+| 163 | 39 | C5 | -173 (red) | 10 (green) |  |
 
 **D major scale, in tune** — none.
 
@@ -186,7 +274,7 @@ Neither is ground truth. Where the takes have a known intended error (the `val_*
 | 0 | D4 0¢ green · A4 -1¢ green | D4 0.4¢ green · A4 -0.4¢ green |
 | 4 | A4 0¢ green · E5 4¢ green | A4 -0.1¢ green · E5 5.2¢ green |
 | 8 | D4 0¢ green · A4 0¢ green | D4 -1.2¢ green · A4 0.3¢ green |
-| 12 | A4 1¢ green · E5 1¢ green | A4 2.3¢ green · E5 2.8¢ green |
+| 12 | A4 1¢ green · E5 2¢ green | A4 2.3¢ green · E5 2.8¢ green |
 
 **Sixth with a sharp B**
 

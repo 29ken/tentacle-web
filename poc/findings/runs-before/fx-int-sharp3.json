@@ -1,0 +1,572 @@
+{
+ "config": {
+  "name": "fx-int-sharp3",
+  "piece": "F sharps played sharp",
+  "take": "poc/audio/val_int_sharp3.wav",
+  "firstOnsetMs": 2517.3,
+  "bpm": 60,
+  "countIn": 4,
+  "bleed": 0.25,
+  "playerOffsetMs": 0,
+  "dist": "/Users/kenk/Developer/tentacle-web/poc/dist-fixtures",
+  "shots": false,
+  "headed": false,
+  "viewport": "390x844",
+  "maxTakeSec": 240,
+  "minNotes": 2,
+  "minHeat": 0
+ },
+ "criteria": [
+  {
+   "id": 1,
+   "title": "Open the application in a fresh browser",
+   "pass": true,
+   "evidence": "new profile: localStorage 0 keys, 0 service workers at first load"
+  },
+  {
+   "id": 2,
+   "title": "Enter without authentication",
+   "pass": true,
+   "evidence": "landed on Home; tabs: home, karaoke, library, account; no sign-in prompt or credential field on screen"
+  },
+  {
+   "id": 3,
+   "title": "Select a preprocessed real piece",
+   "pass": true,
+   "evidence": "\"F sharps played sharp\" opened from the Library"
+  },
+  {
+   "id": 4,
+   "title": "Render its notation",
+   "pass": true,
+   "evidence": "OSMD engraved 16 note groups on 4 staves (1 page(s) in view)"
+  },
+  {
+   "id": 5,
+   "title": "Start playback and microphone-based grading",
+   "pass": true,
+   "evidence": "mic opened (2 getUserMedia), 14 metronome clicks scheduled, live counter \"6/9 green\" after 9 s; tune check shown and skipped"
+  },
+  {
+   "id": 6,
+   "title": "Complete a performance (simulated microphone, real violin recording)",
+   "pass": true,
+   "evidence": "run reached its end by itself after 16 s; recording: val_int_sharp3.wav"
+  },
+  {
+   "id": 7,
+   "title": "Generate a local Performance Report",
+   "pass": true,
+   "evidence": "overall 88.5; 7 metric tiles; 3 recommendations; 4-measure heatmap; 2 practice-plan bars; 8 coverage rows (4 measured, 2 estimate, 2 not measured)"
+  },
+  {
+   "id": 8,
+   "title": "Save the results locally",
+   "pass": true,
+   "evidence": "localStorage tentacle.history.v1: run \"Fixture — D major scale, F sharps played sharp\" overall 88.5 / pitch 79.4 / rhythm 97.5, 16 notes + analysis + coverage; IndexedDB tentacle-history: 1 archived run(s)"
+  },
+  {
+   "id": 9,
+   "title": "Reload the browser and confirm persistence",
+   "pass": true,
+   "evidence": "after reload: 14 localStorage keys present before the app ran; same run id; History shows 89/100 with 3 recommendations, 4-measure heatmap, 8 coverage rows, annotated sheet (16 note groups)"
+  },
+  {
+   "id": 10,
+   "title": "No backend or external API request required or attempted",
+   "pass": true,
+   "evidence": "48 requests, all same-origin GETs of 30 static files (every one 200); other-origin attempts: 0; non-GET: 0; failed: 0; WebSockets: 0; CSP violations: 0"
+  }
+ ],
+ "shots": [],
+ "reportOnScreen": {
+  "bigScores": [
+   "88.5"
+  ],
+  "metrics": [
+   "Overall88.5",
+   "Intonation79.4",
+   "Rhythm97.5",
+   "Tendency+7¢ sharp",
+   "Steadiness±2¢",
+   "Dynamics9 dB range",
+   "EngineON-DEVICE"
+  ],
+  "recs": [
+   "You tend to play sharp (~+7¢ on average). Practise against a drone and aim a touch lower, especially on rising lines.",
+   "Most sustained notes had little or no vibrato — add a gentle, even vibrato on held notes for a warmer tone.",
+   "Measures 4, 1 were your least in-tune bars — loop each one slowly until it turns green, then bring the tempo back up."
+  ],
+  "coverage": [
+   {
+    "status": "measured",
+    "text": "MeasuredIntonation15 of 15 notes heard and graded"
+   },
+   {
+    "status": "measured",
+    "text": "MeasuredRhythm15 of 15 heard notes had a clear start to time"
+   },
+   {
+    "status": "measured",
+    "text": "MeasuredSharp / flat tendencyAverage of 15 graded pitches"
+   },
+   {
+    "status": "measured",
+    "text": "MeasuredWeakest measures and heatmap4 measures scored from their notes' intonation"
+   },
+   {
+    "status": "approximate",
+    "text": "EstimateVibratoLooked for on 15 held notes, found on 0. Rate is reliable; width is an estimate (the browser reads pitch through an 85 ms window)."
+   },
+   {
+    "status": "approximate",
+    "text": "EstimateDynamicsLoudness range across notes, relative to this microphone — not calibrated."
+   },
+   {
+    "status": "unavailable",
+    "text": "Not measuredSlides and scoops into notesNot measured in the browser — it needs a finer pitch track than live grading keeps."
+   },
+   {
+    "status": "unavailable",
+    "text": "Not measuredWrong-octave notesLive grading compares pitch class, so a note played an octave out reads as in tune."
+   }
+  ],
+  "heatCells": 4,
+  "planItems": 2,
+  "annotatedNotes": 16,
+  "note": "Performance Report — made on this device from your live take. Nothing was uploaded, and it is saved in this browser's history."
+ },
+ "bundle": "fx-int-sharp3.bundle.json",
+ "savedRun": {
+  "id": "2026-12-16T04:45:58.237Z|live:curated:fx-int-sharp3:full|88.5",
+  "key": "curated:fx-int-sharp3",
+  "title": "Fixture — D major scale, F sharps played sharp",
+  "date": "2026-12-16T04:45:58.237Z",
+  "kind": "live",
+  "bpm": 60,
+  "a4": 442,
+  "overall": 88.5,
+  "graderVersion": 2,
+  "graderHash": "a7c8c586",
+  "grades": {
+   "green": 10,
+   "yellow": 3,
+   "red": 2,
+   "missing": 0
+  },
+  "pitch": 79.4,
+  "rhythm": 97.5,
+  "detail": {
+   "notes": [
+    {
+     "index": 0,
+     "pitch_name": "D4",
+     "target_hz": 295,
+     "detected_hz": 294.9,
+     "cents_off": -1,
+     "grade": "green",
+     "timing_ms_off": 28,
+     "beat_start": 0,
+     "duration_beats": 1,
+     "measure": 1
+    },
+    {
+     "index": 1,
+     "pitch_name": "E4",
+     "target_hz": 331.1,
+     "detected_hz": 330.7,
+     "cents_off": -2,
+     "grade": "green",
+     "timing_ms_off": 27,
+     "beat_start": 1,
+     "duration_beats": 1,
+     "measure": 1
+    },
+    {
+     "index": 2,
+     "pitch_name": "F♯4",
+     "target_hz": 371.7,
+     "detected_hz": 380.7,
+     "cents_off": 42,
+     "grade": "red",
+     "timing_ms_off": -67,
+     "beat_start": 2,
+     "duration_beats": 1,
+     "measure": 1
+    },
+    {
+     "index": 3,
+     "pitch_name": "G4",
+     "target_hz": 393.8,
+     "detected_hz": 391.5,
+     "cents_off": -10,
+     "grade": "green",
+     "timing_ms_off": -22,
+     "beat_start": 3,
+     "duration_beats": 1,
+     "measure": 1
+    },
+    {
+     "index": 4,
+     "pitch_name": "A4",
+     "target_hz": 442,
+     "detected_hz": 441.6,
+     "cents_off": -2,
+     "grade": "green",
+     "timing_ms_off": -48,
+     "beat_start": 4,
+     "duration_beats": 1,
+     "measure": 2
+    },
+    {
+     "index": 5,
+     "pitch_name": "B4",
+     "target_hz": 496.1,
+     "detected_hz": 496,
+     "cents_off": 0,
+     "grade": "green",
+     "timing_ms_off": 44,
+     "beat_start": 5,
+     "duration_beats": 1,
+     "measure": 2
+    },
+    {
+     "index": 6,
+     "pitch_name": "C♯5",
+     "target_hz": 556.9,
+     "detected_hz": 565.4,
+     "cents_off": 26,
+     "grade": "yellow",
+     "timing_ms_off": -4,
+     "beat_start": 6,
+     "duration_beats": 1,
+     "measure": 2
+    },
+    {
+     "index": 7,
+     "pitch_name": "D5",
+     "target_hz": 590,
+     "detected_hz": 591.6,
+     "cents_off": 5,
+     "grade": "green",
+     "timing_ms_off": 18,
+     "beat_start": 7,
+     "duration_beats": 1,
+     "measure": 2
+    },
+    {
+     "index": 8,
+     "pitch_name": "C♯5",
+     "target_hz": 556.9,
+     "detected_hz": 565.3,
+     "cents_off": 26,
+     "grade": "yellow",
+     "timing_ms_off": -7,
+     "beat_start": 8,
+     "duration_beats": 1,
+     "measure": 3
+    },
+    {
+     "index": 9,
+     "pitch_name": "B4",
+     "target_hz": 496.1,
+     "detected_hz": 495.2,
+     "cents_off": -3,
+     "grade": "green",
+     "timing_ms_off": 15,
+     "beat_start": 9,
+     "duration_beats": 1,
+     "measure": 3
+    },
+    {
+     "index": 10,
+     "pitch_name": "A4",
+     "target_hz": 442,
+     "detected_hz": 442.3,
+     "cents_off": 1,
+     "grade": "green",
+     "timing_ms_off": -10,
+     "beat_start": 10,
+     "duration_beats": 1,
+     "measure": 3
+    },
+    {
+     "index": 11,
+     "pitch_name": "G4",
+     "target_hz": 393.8,
+     "detected_hz": 392.8,
+     "cents_off": -4,
+     "grade": "green",
+     "timing_ms_off": 35,
+     "beat_start": 11,
+     "duration_beats": 1,
+     "measure": 3
+    },
+    {
+     "index": 12,
+     "pitch_name": "F♯4",
+     "target_hz": 371.7,
+     "detected_hz": 381.5,
+     "cents_off": 45,
+     "grade": "red",
+     "timing_ms_off": 103,
+     "beat_start": 12,
+     "duration_beats": 1,
+     "measure": 4
+    },
+    {
+     "index": 13,
+     "pitch_name": "E4",
+     "target_hz": 331.1,
+     "detected_hz": 327.9,
+     "cents_off": -17,
+     "grade": "yellow",
+     "timing_ms_off": 55,
+     "beat_start": 13,
+     "duration_beats": 1,
+     "measure": 4
+    },
+    {
+     "index": 14,
+     "pitch_name": "D4",
+     "target_hz": 295,
+     "detected_hz": 295.2,
+     "cents_off": 1,
+     "grade": "green",
+     "timing_ms_off": -16,
+     "beat_start": 14,
+     "duration_beats": 1,
+     "measure": 4
+    },
+    {
+     "index": 15,
+     "pitch_name": "rest",
+     "target_hz": 0,
+     "detected_hz": null,
+     "cents_off": null,
+     "grade": "missing",
+     "timing_ms_off": null,
+     "beat_start": 15,
+     "duration_beats": 1
+    }
+   ],
+   "analysis": {
+    "detector_engine": "on-device",
+    "confidence_calibrated": false,
+    "pitch_tendency_cents": 7.1,
+    "sharp_note_count": 4,
+    "flat_note_count": 1,
+    "timing_tendency_ms": 10.1,
+    "steadiness_cents": 1.7,
+    "vibrato_rate_hz": null,
+    "vibrato_extent_cents": null,
+    "vibrato_coverage": 0,
+    "dynamic_range_db": 9.4,
+    "weakest_notes": [
+     {
+      "index": 12,
+      "pitch_name": "F♯4",
+      "grade": "red",
+      "cents_off": 45
+     },
+     {
+      "index": 2,
+      "pitch_name": "F♯4",
+      "grade": "red",
+      "cents_off": 42
+     },
+     {
+      "index": 6,
+      "pitch_name": "C♯5",
+      "grade": "yellow",
+      "cents_off": 26
+     },
+     {
+      "index": 8,
+      "pitch_name": "C♯5",
+      "grade": "yellow",
+      "cents_off": 26
+     },
+     {
+      "index": 13,
+      "pitch_name": "E4",
+      "grade": "yellow",
+      "cents_off": -17
+     }
+    ],
+    "weakest_measures": [
+     {
+      "measure": 4,
+      "score": 65,
+      "note_count": 3,
+      "beat_start": 12,
+      "beat_end": 15
+     },
+     {
+      "measure": 1,
+      "score": 77.1,
+      "note_count": 4,
+      "beat_start": 0,
+      "beat_end": 4
+     }
+    ],
+    "gesture_counts": null,
+    "recommendations": [
+     "You tend to play sharp (~+7¢ on average). Practise against a drone and aim a touch lower, especially on rising lines.",
+     "Most sustained notes had little or no vibrato — add a gentle, even vibrato on held notes for a warmer tone.",
+     "Measures 4, 1 were your least in-tune bars — loop each one slowly until it turns green, then bring the tempo back up."
+    ]
+   },
+   "warnings": [],
+   "coverage": [
+    {
+     "key": "intonation",
+     "label": "Intonation",
+     "status": "measured",
+     "detail": "15 of 15 notes heard and graded"
+    },
+    {
+     "key": "rhythm",
+     "label": "Rhythm",
+     "status": "measured",
+     "detail": "15 of 15 heard notes had a clear start to time"
+    },
+    {
+     "key": "tendency",
+     "label": "Sharp / flat tendency",
+     "status": "measured",
+     "detail": "Average of 15 graded pitches"
+    },
+    {
+     "key": "measures",
+     "label": "Weakest measures and heatmap",
+     "status": "measured",
+     "detail": "4 measures scored from their notes' intonation"
+    },
+    {
+     "key": "vibrato",
+     "label": "Vibrato",
+     "status": "approximate",
+     "detail": "Looked for on 15 held notes, found on 0. Rate is reliable; width is an estimate (the browser reads pitch through an 85 ms window)."
+    },
+    {
+     "key": "dynamics",
+     "label": "Dynamics",
+     "status": "approximate",
+     "detail": "Loudness range across notes, relative to this microphone — not calibrated."
+    },
+    {
+     "key": "gestures",
+     "label": "Slides and scoops into notes",
+     "status": "unavailable",
+     "detail": "Not measured in the browser — it needs a finer pitch track than live grading keeps."
+    },
+    {
+     "key": "octave",
+     "label": "Wrong-octave notes",
+     "status": "unavailable",
+     "detail": "Live grading compares pitch class, so a note played an octave out reads as in tune."
+    }
+   ],
+   "sheetUrl": "/catalog/fx-int-sharp3.musicxml?v=d586f6543ec9"
+  }
+ },
+ "sim": {
+  "log": [
+   "take loaded: 20.67 s",
+   "getUserMedia #1 {\"echoCancellation\":false,\"noiseSuppression\":false,\"autoGainControl\":false}",
+   "getUserMedia #2 {\"echoCancellation\":false,\"noiseSuppression\":false,\"autoGainControl\":false}",
+   "player enters: first note in 593 ms; output latency 46.0 ms",
+   "getUserMedia #3 {\"echoCancellation\":true,\"noiseSuppression\":false,\"autoGainControl\":false}"
+  ],
+  "scheduled": {
+   "beatZeroPerf": 14999.700000047684,
+   "outputLatencyMs": 46,
+   "firstNotePerf": 15045.700000047684,
+   "prerollMs": 300,
+   "delaySec": 0.293
+  },
+  "taps": 2,
+  "appOutputLatencyMsMidTake": 46
+ },
+ "afterReload": {
+  "big": "89",
+  "coverage": 8,
+  "heatCells": 4,
+  "recs": 3,
+  "annotatedNotes": 16
+ },
+ "network": {
+  "totalRequests": 48,
+  "distinctPaths": 30,
+  "paths": [
+   "/",
+   "/assets/index-[hash].js",
+   "/assets/rolldown-runtime-[hash].js",
+   "/assets/react-[hash].js",
+   "/assets/vendor-[hash].js",
+   "/assets/index-[hash].css",
+   "/assets/octopus-[hash].png",
+   "/assets/plus-jakarta-sans-latin-800-normal-[hash].woff2",
+   "/assets/scoreCover-[hash].js",
+   "/assets/osmd-[hash].js",
+   "/assets/ScoreView-[hash].js",
+   "/assets/osmdGeom-[hash].js",
+   "/assets/xmlStore-[hash].js",
+   "/assets/penPresence-[hash].js",
+   "/assets/exportPdf-[hash].js",
+   "/assets/pdfEncode-[hash].js",
+   "/catalog/minuet-g-bwv-anh-116.musicxml",
+   "/catalog/fx-int-clean.musicxml",
+   "/catalog/fx-int-sharp3.musicxml",
+   "/catalog/fx-notes-ref.musicxml",
+   "/catalog/fx-ds-open.musicxml",
+   "/catalog/fx-ds-detune.musicxml",
+   "/catalog/fx-vib-normal.musicxml",
+   "/assets/FullscreenScore-[hash].js",
+   "/assets/PerPageScoreView-[hash].js",
+   "/assets/bookmarks-[hash].js",
+   "/assets/RecordingsPanel-[hash].js",
+   "/assets/sheetTools-[hash].js",
+   "/catalog/fx-int-sharp3.timeline.json",
+   "/assets/AnnotatedScore-[hash].js"
+  ],
+  "blockedOtherOrigin": [],
+  "foreign": [],
+  "nonGet": [],
+  "failed": [],
+  "serverNon200": [],
+  "websockets": [],
+  "cspViolations": [],
+  "consoleErrors": [],
+  "pageErrors": []
+ },
+ "storage": {
+  "localStorageKeys": [
+   "tentacle.dailyprogress.v1",
+   "tentacle.gamify.v1",
+   "tentacle.generatedSheets",
+   "tentacle.generatedSheets.graves",
+   "tentacle.generatedSheets.seeded",
+   "tentacle.history.v1",
+   "tentacle.library.folders",
+   "tentacle.markscope.v1",
+   "tentacle.pageDirection",
+   "tentacle.scope.v1",
+   "tentacle.sheetPrefsSeen",
+   "tentacle.sheetSizeIdx",
+   "tentacle.studio.v1",
+   "tentacle.tuneCheck"
+  ],
+  "localStorageBytes": 6969,
+  "indexedDB": [
+   "tentacle-history"
+  ],
+  "caches": [
+   "tentacle-downloads-v1",
+   "tentacle-covers-v1",
+   "tentacle-musicxml-v1"
+  ]
+ },
+ "pass": true
+}

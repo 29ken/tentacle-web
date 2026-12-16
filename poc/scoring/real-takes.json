@@ -1,0 +1,6 @@
+[
+  { "name": "Minuet (real violin)", "audio": "poc/audio/minuet.wav", "timeline": "public/catalog/minuet-g-bwv-anh-116.timeline.json", "zeroMs": 2197.3, "note": "zero = the server's first-onset estimate (the anchor the browser benchmark used)" },
+  { "name": "D major scale, in tune (real violin)", "audio": "poc/audio/val_int_clean.wav", "timeline": "poc/dist-fixtures/catalog/fx-int-clean.timeline.json", "zeroMs": 2389.3, "note": "recorded freely, not against a click" },
+  { "name": "D major scale, F# sharp (real violin)", "audio": "poc/audio/val_int_sharp3.wav", "timeline": "poc/dist-fixtures/catalog/fx-int-sharp3.timeline.json", "zeroMs": 2517.3, "note": "recorded freely, not against a click" },
+  { "name": "Twinkle, one wrong note (real violin)", "audio": "poc/audio/val_notes_wrong.wav", "timeline": "poc/dist-fixtures/catalog/fx-notes-ref.timeline.json", "zeroMs": 3370.7, "note": "recorded freely, not against a click" }
+]

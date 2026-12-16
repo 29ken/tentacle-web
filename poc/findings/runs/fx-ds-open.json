@@ -57,19 +57,19 @@
    "id": 7,
    "title": "Generate a local Performance Report",
    "pass": true,
-   "evidence": "overall 68; 6 metric tiles; 2 recommendations; 4-measure heatmap; 0 practice-plan bars; 9 coverage rows (5 measured, 1 estimate, 3 not measured)"
+   "evidence": "overall 67.3; 6 metric tiles; 2 recommendations; 4-measure heatmap; 0 practice-plan bars; 9 coverage rows (5 measured, 1 estimate, 3 not measured)"
   },
   {
    "id": 8,
    "title": "Save the results locally",
    "pass": true,
-   "evidence": "localStorage tentacle.history.v1: run \"Fixture — open-string fifths\" overall 68 / pitch 99 / rhythm 37, 4 notes + analysis + coverage; IndexedDB tentacle-history: 1 archived run(s)"
+   "evidence": "localStorage tentacle.history.v1: run \"Fixture — open-string fifths\" overall 67.3 / pitch 98.1 / rhythm 36.5, 4 notes + analysis + coverage; IndexedDB tentacle-history: 1 archived run(s)"
   },
   {
    "id": 9,
    "title": "Reload the browser and confirm persistence",
    "pass": true,
-   "evidence": "after reload: 14 localStorage keys present before the app ran; same run id; History shows 68/100 with 2 recommendations, 4-measure heatmap, 9 coverage rows, annotated sheet (4 note groups)"
+   "evidence": "after reload: 14 localStorage keys present before the app ran; same run id; History shows 67/100 with 2 recommendations, 4-measure heatmap, 9 coverage rows, annotated sheet (4 note groups)"
   },
   {
    "id": 10,
@@ -81,19 +81,19 @@
  "shots": [],
  "reportOnScreen": {
   "bigScores": [
-   "68"
+   "67.3"
   ],
   "metrics": [
-   "Overall68",
-   "Intonation99",
-   "Rhythm37",
+   "Overall67.3",
+   "Intonation98.1",
+   "Rhythm36.5",
    "Tendencycentered",
    "Steadiness±2¢",
    "EngineON-DEVICE"
   ],
   "recs": [
    "Most sustained notes had little or no vibrato — add a gentle, even vibrato on held notes for a warmer tone.",
-   "You sat behind the beat (~337 ms late on average). Listen to the metronome and start each note ON the click, not just after it."
+   "You sat behind the beat (~340 ms late on average). Listen to the metronome and start each note ON the click, not just after it."
   ],
   "coverage": [
    {
@@ -140,34 +140,34 @@
  },
  "bundle": "fx-ds-open.bundle.json",
  "savedRun": {
-  "id": "2026-12-16T04:48:08.672Z|live:curated:fx-ds-open:full|68",
+  "id": "2026-12-16T05:59:21.818Z|live:curated:fx-ds-open:full|67.3",
   "key": "curated:fx-ds-open",
   "title": "Fixture — open-string fifths",
-  "date": "2026-12-16T04:48:08.672Z",
+  "date": "2026-12-16T05:59:21.818Z",
   "kind": "live",
   "bpm": 60,
   "a4": 442,
-  "overall": 68,
-  "graderVersion": 2,
-  "graderHash": "a7c8c586",
+  "overall": 67.3,
+  "graderVersion": 3,
+  "graderHash": "4d040f95",
   "grades": {
    "green": 4,
    "yellow": 0,
    "red": 0,
    "missing": 0
   },
-  "pitch": 99,
-  "rhythm": 37,
+  "pitch": 98.1,
+  "rhythm": 36.5,
   "detail": {
    "notes": [
     {
      "index": 0,
      "pitch_name": "D4+A4",
      "target_hz": 295,
-     "detected_hz": 295,
+     "detected_hz": 295.1,
      "cents_off": 0,
      "grade": "green",
-     "timing_ms_off": 26,
+     "timing_ms_off": 28,
      "beat_start": 0,
      "duration_beats": 4,
      "measure": 1,
@@ -175,14 +175,14 @@
       {
        "pitch_name": "D4",
        "target_hz": 295,
-       "detected_hz": 295,
+       "detected_hz": 295.1,
        "cents_off": 0,
        "grade": "green"
       },
       {
        "pitch_name": "A4",
        "target_hz": 442,
-       "detected_hz": 441.6,
+       "detected_hz": 442.2,
        "cents_off": -1,
        "grade": "green"
       }
@@ -195,7 +195,7 @@
      "detected_hz": 442.1,
      "cents_off": 0,
      "grade": "green",
-     "timing_ms_off": 579,
+     "timing_ms_off": 582,
      "beat_start": 4,
      "duration_beats": 4,
      "measure": 2,
@@ -210,7 +210,7 @@
       {
        "pitch_name": "E5",
        "target_hz": 662.3,
-       "detected_hz": 663.6,
+       "detected_hz": 664.5,
        "cents_off": 4,
        "grade": "green"
       }
@@ -223,7 +223,7 @@
      "detected_hz": 294.9,
      "cents_off": 0,
      "grade": "green",
-     "timing_ms_off": 154,
+     "timing_ms_off": 158,
      "beat_start": 8,
      "duration_beats": 4,
      "measure": 3,
@@ -238,7 +238,7 @@
       {
        "pitch_name": "A4",
        "target_hz": 442,
-       "detected_hz": 442,
+       "detected_hz": 442.3,
        "cents_off": 0,
        "grade": "green"
       }
@@ -248,10 +248,10 @@
      "index": 3,
      "pitch_name": "A4+E5",
      "target_hz": 442,
-     "detected_hz": 442.4,
+     "detected_hz": 442.3,
      "cents_off": 1,
      "grade": "green",
-     "timing_ms_off": 590,
+     "timing_ms_off": 592,
      "beat_start": 12,
      "duration_beats": 4,
      "measure": 4,
@@ -259,15 +259,15 @@
       {
        "pitch_name": "A4",
        "target_hz": 442,
-       "detected_hz": 442.4,
+       "detected_hz": 442.3,
        "cents_off": 1,
        "grade": "green"
       },
       {
        "pitch_name": "E5",
        "target_hz": 662.3,
-       "detected_hz": 662.8,
-       "cents_off": 1,
+       "detected_hz": 664.1,
+       "cents_off": 2,
        "grade": "green"
       }
      ]
@@ -276,10 +276,10 @@
    "analysis": {
     "detector_engine": "on-device",
     "confidence_calibrated": false,
-    "pitch_tendency_cents": 0.6,
+    "pitch_tendency_cents": 0.8,
     "sharp_note_count": 0,
     "flat_note_count": 0,
-    "timing_tendency_ms": 337.3,
+    "timing_tendency_ms": 340,
     "steadiness_cents": 1.7,
     "vibrato_rate_hz": null,
     "vibrato_extent_cents": null,
@@ -290,7 +290,7 @@
     "gesture_counts": null,
     "recommendations": [
      "Most sustained notes had little or no vibrato — add a gentle, even vibrato on held notes for a warmer tone.",
-     "You sat behind the beat (~337 ms late on average). Listen to the metronome and start each note ON the click, not just after it."
+     "You sat behind the beat (~340 ms late on average). Listen to the metronome and start each note ON the click, not just after it."
     ]
    },
    "warnings": [],
@@ -358,21 +358,21 @@
    "take loaded: 20.16 s",
    "getUserMedia #1 {\"echoCancellation\":false,\"noiseSuppression\":false,\"autoGainControl\":false}",
    "getUserMedia #2 {\"echoCancellation\":false,\"noiseSuppression\":false,\"autoGainControl\":false}",
-   "player enters: first note in 593 ms; output latency 46.0 ms",
+   "player enters: first note in 595 ms; output latency 46.0 ms",
    "getUserMedia #3 {\"echoCancellation\":true,\"noiseSuppression\":false,\"autoGainControl\":false}"
   ],
   "scheduled": {
-   "beatZeroPerf": 14948.400000095367,
+   "beatZeroPerf": 14981.5,
    "outputLatencyMs": 46,
-   "firstNotePerf": 14994.400000095367,
+   "firstNotePerf": 15027.5,
    "prerollMs": 300,
-   "delaySec": 0.29360000014305115
+   "delaySec": 0.29479999995231626
   },
   "taps": 2,
   "appOutputLatencyMsMidTake": 46
  },
  "afterReload": {
-  "big": "68",
+  "big": "67",
   "coverage": 9,
   "heatCells": 4,
   "recs": 2,
@@ -440,7 +440,7 @@
    "tentacle.studio.v1",
    "tentacle.tuneCheck"
   ],
-  "localStorageBytes": 5180,
+  "localStorageBytes": 5192,
   "indexedDB": [
    "tentacle-history"
   ],

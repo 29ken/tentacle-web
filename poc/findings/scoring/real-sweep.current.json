@@ -1,0 +1,2962 @@
+{
+ "Minuet (real violin)": {
+  "name": "Minuet (real violin)",
+  "audio": "poc/audio/minuet.wav",
+  "timeline": "public/catalog/minuet-g-bwv-anh-116.timeline.json",
+  "zeroMs": 2197.3,
+  "note": "zero = the server's first-onset estimate (the anchor the browser benchmark used)",
+  "summary": {
+   "bias": -78.88438701567583,
+   "centre": 75,
+   "best": 97.2,
+   "at": {
+    "0": 81.8,
+    "40": 94.6,
+    "80": 97.2,
+    "-80": 45.7,
+    "-40": 64.4
+   },
+   "timedAt0": "161/167",
+   "cue": {
+    "attack": "-9.5 (n≈2)",
+    "pitch": "-70.5 (n≈110)",
+    "reattack": "-100.3 (n≈49)"
+   }
+  },
+  "rows": [
+   {
+    "offset": -150,
+    "rhythm": 14.3,
+    "ideal": 50,
+    "mean": -230.64596273291926,
+    "median": -228,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -17.5
+     },
+     "pitch": {
+      "n": 111,
+      "mean": -73.01801801801801
+     },
+     "reattack": {
+      "n": 48,
+      "mean": -100.91666666666667
+     }
+    }
+   },
+   {
+    "offset": -140,
+    "rhythm": 18.1,
+    "ideal": 55,
+    "mean": -219.3975155279503,
+    "median": -224,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -7.5
+     },
+     "pitch": {
+      "n": 110,
+      "mean": -71.83636363636364
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -99.3061224489796
+     }
+    }
+   },
+   {
+    "offset": -130,
+    "rhythm": 22.8,
+    "ideal": 60,
+    "mean": -208.70807453416148,
+    "median": -208,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -18.5
+     },
+     "pitch": {
+      "n": 110,
+      "mean": -70.80909090909091
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -98.89795918367346
+     }
+    }
+   },
+   {
+    "offset": -120,
+    "rhythm": 27,
+    "ideal": 65,
+    "mean": -198.6335403726708,
+    "median": -202,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -8.5
+     },
+     "pitch": {
+      "n": 111,
+      "mean": -69.93693693693693
+     },
+     "reattack": {
+      "n": 48,
+      "mean": -101.66666666666667
+     }
+    }
+   },
+   {
+    "offset": -110,
+    "rhythm": 32.5,
+    "ideal": 70,
+    "mean": -187.32919254658384,
+    "median": -187,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -20
+     },
+     "pitch": {
+      "n": 109,
+      "mean": -69.68807339449542
+     },
+     "reattack": {
+      "n": 50,
+      "mean": -96.28
+     }
+    }
+   },
+   {
+    "offset": -100,
+    "rhythm": 36.4,
+    "ideal": 75,
+    "mean": -178.73125,
+    "median": -180,
+    "timed": 160,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -10
+     },
+     "pitch": {
+      "n": 109,
+      "mean": -69.77981651376147
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -101.44897959183673
+     }
+    }
+   },
+   {
+    "offset": -90,
+    "rhythm": 41.9,
+    "ideal": 80,
+    "mean": -167.472049689441,
+    "median": -168,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": 0
+     },
+     "pitch": {
+      "n": 107,
+      "mean": -71.19626168224299
+     },
+     "reattack": {
+      "n": 52,
+      "mean": -93.36538461538461
+     }
+    }
+   },
+   {
+    "offset": -80,
+    "rhythm": 45.7,
+    "ideal": 85,
+    "mean": -160.3416149068323,
+    "median": -159,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -11.5
+     },
+     "pitch": {
+      "n": 110,
+      "mean": -69.81818181818181
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -106.77551020408163
+     }
+    }
+   },
+   {
+    "offset": -70,
+    "rhythm": 51,
+    "ideal": 90,
+    "mean": -148.6273291925466,
+    "median": -150,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -1.5
+     },
+     "pitch": {
+      "n": 108,
+      "mean": -71.30555555555556
+     },
+     "reattack": {
+      "n": 51,
+      "mean": -97.15686274509804
+     }
+    }
+   },
+   {
+    "offset": -60,
+    "rhythm": 55.6,
+    "ideal": 95,
+    "mean": -139.8198757763975,
+    "median": -138,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -12.5
+     },
+     "pitch": {
+      "n": 110,
+      "mean": -69.22727272727273
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -106.34693877551021
+     }
+    }
+   },
+   {
+    "offset": -50,
+    "rhythm": 60.2,
+    "ideal": 100,
+    "mean": -129.24375,
+    "median": -131,
+    "timed": 160,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -2.5
+     },
+     "pitch": {
+      "n": 109,
+      "mean": -71.6697247706422
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -99.22448979591837
+     }
+    }
+   },
+   {
+    "offset": -40,
+    "rhythm": 64.4,
+    "ideal": 100,
+    "mean": -120.20496894409938,
+    "median": -118,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -14
+     },
+     "pitch": {
+      "n": 110,
+      "mean": -71.7090909090909
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -101.9795918367347
+     }
+    }
+   },
+   {
+    "offset": -30,
+    "rhythm": 69.8,
+    "ideal": 100,
+    "mean": -108.82608695652173,
+    "median": -112,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -4
+     },
+     "pitch": {
+      "n": 110,
+      "mean": -70.88181818181818
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -99.71428571428571
+     }
+    }
+   },
+   {
+    "offset": -20,
+    "rhythm": 73.4,
+    "ideal": 100,
+    "mean": -100.3913043478261,
+    "median": -98,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -15.5
+     },
+     "pitch": {
+      "n": 111,
+      "mean": -71.990990990991
+     },
+     "reattack": {
+      "n": 48,
+      "mean": -102.52083333333333
+     }
+    }
+   },
+   {
+    "offset": -10,
+    "rhythm": 79,
+    "ideal": 100,
+    "mean": -87.78260869565217,
+    "median": -93,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -5.5
+     },
+     "pitch": {
+      "n": 110,
+      "mean": -69.44545454545455
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -99.44897959183673
+     }
+    }
+   },
+   {
+    "offset": 0,
+    "rhythm": 81.8,
+    "ideal": 100,
+    "mean": -80.4223602484472,
+    "median": -77,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -16.5
+     },
+     "pitch": {
+      "n": 111,
+      "mean": -72.8018018018018
+     },
+     "reattack": {
+      "n": 48,
+      "mean": -100.70833333333333
+     }
+    }
+   },
+   {
+    "offset": 10,
+    "rhythm": 86.3,
+    "ideal": 100,
+    "mean": -68.4472049689441,
+    "median": -74,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -6.5
+     },
+     "pitch": {
+      "n": 110,
+      "mean": -70.4
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -99.44897959183673
+     }
+    }
+   },
+   {
+    "offset": 20,
+    "rhythm": 89.7,
+    "ideal": 100,
+    "mean": -58.24375,
+    "median": -57.5,
+    "timed": 160,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -18
+     },
+     "pitch": {
+      "n": 110,
+      "mean": -70.31818181818181
+     },
+     "reattack": {
+      "n": 48,
+      "mean": -98.91666666666667
+     }
+    }
+   },
+   {
+    "offset": 30,
+    "rhythm": 91.9,
+    "ideal": 100,
+    "mean": -49.149068322981364,
+    "median": -52,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -8
+     },
+     "pitch": {
+      "n": 111,
+      "mean": -70.81981981981981
+     },
+     "reattack": {
+      "n": 48,
+      "mean": -101.375
+     }
+    }
+   },
+   {
+    "offset": 40,
+    "rhythm": 94.6,
+    "ideal": 100,
+    "mean": -37.559006211180126,
+    "median": -38,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -19.5
+     },
+     "pitch": {
+      "n": 110,
+      "mean": -69.42727272727272
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -98.18367346938776
+     }
+    }
+   },
+   {
+    "offset": 50,
+    "rhythm": 96.1,
+    "ideal": 100,
+    "mean": -28.48125,
+    "median": -30,
+    "timed": 160,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -9.5
+     },
+     "pitch": {
+      "n": 109,
+      "mean": -69.68807339449542
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -100.85714285714286
+     }
+    }
+   },
+   {
+    "offset": 60,
+    "rhythm": 96.6,
+    "ideal": 95,
+    "mean": -16.88198757763975,
+    "median": -18,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -20.5
+     },
+     "pitch": {
+      "n": 108,
+      "mean": -69.35185185185185
+     },
+     "reattack": {
+      "n": 51,
+      "mean": -95.03921568627452
+     }
+    }
+   },
+   {
+    "offset": 70,
+    "rhythm": 97.2,
+    "ideal": 90,
+    "mean": -9.273291925465838,
+    "median": -11,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -10.5
+     },
+     "pitch": {
+      "n": 110,
+      "mean": -70.32727272727273
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -102.16326530612245
+     }
+    }
+   },
+   {
+    "offset": 80,
+    "rhythm": 97.2,
+    "ideal": 85,
+    "mean": 2.0559006211180124,
+    "median": 1,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -0.5
+     },
+     "pitch": {
+      "n": 108,
+      "mean": -70.9074074074074
+     },
+     "reattack": {
+      "n": 51,
+      "mean": -95.88235294117646
+     }
+    }
+   },
+   {
+    "offset": 90,
+    "rhythm": 96.5,
+    "ideal": 80,
+    "mean": 9.683229813664596,
+    "median": 12,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -12
+     },
+     "pitch": {
+      "n": 110,
+      "mean": -69.7
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -106.93877551020408
+     }
+    }
+   },
+   {
+    "offset": 100,
+    "rhythm": 96,
+    "ideal": 75,
+    "mean": 21.5875,
+    "median": 20,
+    "timed": 160,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -2
+     },
+     "pitch": {
+      "n": 109,
+      "mean": -70.35779816513761
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -99.44897959183673
+     }
+    }
+   },
+   {
+    "offset": 110,
+    "rhythm": 94.5,
+    "ideal": 70,
+    "mean": 29.645962732919255,
+    "median": 32,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -13.5
+     },
+     "pitch": {
+      "n": 110,
+      "mean": -69.49090909090908
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -107.46938775510205
+     }
+    }
+   },
+   {
+    "offset": 120,
+    "rhythm": 93.6,
+    "ideal": 65,
+    "mean": 41.44375,
+    "median": 38,
+    "timed": 160,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -3.5
+     },
+     "pitch": {
+      "n": 109,
+      "mean": -70.5229357798165
+     },
+     "reattack": {
+      "n": 49,
+      "mean": -99.48979591836735
+     }
+    }
+   },
+   {
+    "offset": 130,
+    "rhythm": 90.8,
+    "ideal": 60,
+    "mean": 50.91304347826087,
+    "median": 53,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -14.5
+     },
+     "pitch": {
+      "n": 111,
+      "mean": -70.21621621621621
+     },
+     "reattack": {
+      "n": 48,
+      "mean": -102.29166666666667
+     }
+    }
+   },
+   {
+    "offset": 140,
+    "rhythm": 88.7,
+    "ideal": 55,
+    "mean": 61.7888198757764,
+    "median": 57,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -4.5
+     },
+     "pitch": {
+      "n": 111,
+      "mean": -69.85585585585585
+     },
+     "reattack": {
+      "n": 48,
+      "mean": -100.60416666666667
+     }
+    }
+   },
+   {
+    "offset": 150,
+    "rhythm": 85,
+    "ideal": 50,
+    "mean": 71.20496894409938,
+    "median": 74,
+    "timed": 161,
+    "playable": 167,
+    "cue": {
+     "attack": {
+      "n": 2,
+      "mean": -16
+     },
+     "pitch": {
+      "n": 111,
+      "mean": -70.18018018018019
+     },
+     "reattack": {
+      "n": 48,
+      "mean": -101.33333333333333
+     }
+    }
+   }
+  ]
+ },
+ "D major scale, in tune (real violin)": {
+  "name": "D major scale, in tune (real violin)",
+  "audio": "poc/audio/val_int_clean.wav",
+  "timeline": "poc/dist-fixtures/catalog/fx-int-clean.timeline.json",
+  "zeroMs": 2389.3,
+  "note": "recorded freely, not against a click",
+  "summary": {
+   "bias": 77.63492063492062,
+   "centre": -70,
+   "best": 99.3,
+   "at": {
+    "0": 82.2,
+    "40": 65.9,
+    "80": 46.5,
+    "-80": 98,
+    "-40": 94.9
+   },
+   "timedAt0": "15/15",
+   "cue": {
+    "attack": "17.2 (n≈1)",
+    "pitch": "82.0 (n≈14)",
+    "reattack": "—"
+   }
+  },
+  "rows": [
+   {
+    "offset": -150,
+    "rhythm": 86.7,
+    "ideal": 50,
+    "mean": -71.26666666666667,
+    "median": -62,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 27
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 82.42857142857143
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -140,
+    "rhythm": 88.9,
+    "ideal": 55,
+    "mean": -62.6,
+    "median": -56,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 15
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 81.85714285714286
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -130,
+    "rhythm": 91.9,
+    "ideal": 60,
+    "mean": -52.6,
+    "median": -44,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 25
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 81.14285714285714
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -120,
+    "rhythm": 94.1,
+    "ideal": 65,
+    "mean": -42.46666666666667,
+    "median": -37,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 14
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 82.07142857142857
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -110,
+    "rhythm": 95.9,
+    "ideal": 70,
+    "mean": -32.333333333333336,
+    "median": -25,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 24
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 81.5
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -100,
+    "rhythm": 96.9,
+    "ideal": 75,
+    "mean": -20.933333333333334,
+    "median": -18,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 13
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 83.78571428571429
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -90,
+    "rhythm": 98.2,
+    "ideal": 80,
+    "mean": -13.866666666666667,
+    "median": -6,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 23
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 79.92857142857143
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -80,
+    "rhythm": 98,
+    "ideal": 85,
+    "mean": -2.4,
+    "median": 0,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 11
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 82.35714285714286
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -70,
+    "rhythm": 99.3,
+    "ideal": 90,
+    "mean": 6.266666666666667,
+    "median": 12,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 21
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 80.21428571428571
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -60,
+    "rhythm": 97.8,
+    "ideal": 95,
+    "mean": 16.4,
+    "median": 19,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 10
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 81.14285714285714
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -50,
+    "rhythm": 97.7,
+    "ideal": 100,
+    "mean": 26.533333333333335,
+    "median": 31,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 20
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 80.57142857142857
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -40,
+    "rhythm": 94.9,
+    "ideal": 100,
+    "mean": 38,
+    "median": 46,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 9
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 82.92857142857143
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -30,
+    "rhythm": 94,
+    "ideal": 100,
+    "mean": 46.46666666666667,
+    "median": 52,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 19
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 80.57142857142857
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -20,
+    "rhythm": 89.8,
+    "ideal": 100,
+    "mean": 57.8,
+    "median": 64,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 7
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 82.85714285714286
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -10,
+    "rhythm": 85.9,
+    "ideal": 100,
+    "mean": 69.4,
+    "median": 76,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 17
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 83.85714285714286
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 0,
+    "rhythm": 82.2,
+    "ideal": 100,
+    "mean": 79.4,
+    "median": 88,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 27
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 83.14285714285714
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 10,
+    "rhythm": 78.9,
+    "ideal": 100,
+    "mean": 88.13333333333334,
+    "median": 95,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 16
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 82.57142857142857
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 20,
+    "rhythm": 74.4,
+    "ideal": 100,
+    "mean": 98.26666666666667,
+    "median": 107,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 26
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 82
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 30,
+    "rhythm": 70.8,
+    "ideal": 100,
+    "mean": 106.73333333333333,
+    "median": 114,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 15
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 81.14285714285714
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 40,
+    "rhythm": 65.9,
+    "ideal": 100,
+    "mean": 118.13333333333334,
+    "median": 126,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 25
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 81.92857142857143
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 50,
+    "rhythm": 60.2,
+    "ideal": 100,
+    "mean": 129.6,
+    "median": 132,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 13
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 84.35714285714286
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 60,
+    "rhythm": 56.6,
+    "ideal": 95,
+    "mean": 136.86666666666667,
+    "median": 144,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 23
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 80.71428571428571
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 70,
+    "rhythm": 50.8,
+    "ideal": 90,
+    "mean": 148.4,
+    "median": 151,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 12
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 83.14285714285714
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 80,
+    "rhythm": 46.5,
+    "ideal": 85,
+    "mean": 157.06666666666666,
+    "median": 163,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 22
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 81
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 90,
+    "rhythm": 41.5,
+    "ideal": 80,
+    "mean": 167.06666666666666,
+    "median": 170,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 11
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 81.78571428571429
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 100,
+    "rhythm": 36.5,
+    "ideal": 75,
+    "mean": 177,
+    "median": 182,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 21
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 81
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 110,
+    "rhythm": 31.5,
+    "ideal": 70,
+    "mean": 187,
+    "median": 188,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 9
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 81.85714285714286
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 120,
+    "rhythm": 27.2,
+    "ideal": 65,
+    "mean": 195.66666666666666,
+    "median": 200,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 19
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 79.71428571428571
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 130,
+    "rhythm": 22,
+    "ideal": 60,
+    "mean": 207.2,
+    "median": 215,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 8
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 82.14285714285714
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 140,
+    "rhythm": 17,
+    "ideal": 55,
+    "mean": 218.73333333333332,
+    "median": 227,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 18
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 83.07142857142857
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 150,
+    "rhythm": 13.5,
+    "ideal": 50,
+    "mean": 228.86666666666667,
+    "median": 239,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 7
+     },
+     "pitch": {
+      "n": 14,
+      "mean": 84
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   }
+  ]
+ },
+ "D major scale, F# sharp (real violin)": {
+  "name": "D major scale, F# sharp (real violin)",
+  "audio": "poc/audio/val_int_sharp3.wav",
+  "timeline": "poc/dist-fixtures/catalog/fx-int-sharp3.timeline.json",
+  "zeroMs": 2517.3,
+  "note": "recorded freely, not against a click",
+  "summary": {
+   "bias": -23.346258503401362,
+   "centre": 25,
+   "best": 97.9,
+   "at": {
+    "0": 95.9,
+    "40": 97.1,
+    "80": 89.8,
+    "-80": 71.5,
+    "-40": 87.2
+   },
+   "timedAt0": "14/15",
+   "cue": {
+    "attack": "7.0 (n≈1)",
+    "pitch": "-30.7 (n≈13)",
+    "reattack": "75.1 (n≈1)"
+   }
+  },
+  "rows": [
+   {
+    "offset": -150,
+    "rhythm": 40.4,
+    "ideal": 50,
+    "mean": -169.14285714285714,
+    "median": -174.5,
+    "timed": 14,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 5
+     },
+     "pitch": {
+      "n": 12,
+      "mean": -29.25
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 78
+     }
+    }
+   },
+   {
+    "offset": -140,
+    "rhythm": 42.5,
+    "ideal": 55,
+    "mean": -165,
+    "median": -157,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 15
+     },
+     "pitch": {
+      "n": 14,
+      "mean": -27.857142857142858
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -130,
+    "rhythm": 49.9,
+    "ideal": 60,
+    "mean": -150.26666666666668,
+    "median": -158,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 4
+     },
+     "pitch": {
+      "n": 13,
+      "mean": -29.53846153846154
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 76
+     }
+    }
+   },
+   {
+    "offset": -120,
+    "rhythm": 53.3,
+    "ideal": 65,
+    "mean": -143.4,
+    "median": -138,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 14
+     },
+     "pitch": {
+      "n": 14,
+      "mean": -26.071428571428573
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -110,
+    "rhythm": 58.7,
+    "ideal": 70,
+    "mean": -131.6,
+    "median": -140,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 3
+     },
+     "pitch": {
+      "n": 13,
+      "mean": -30.923076923076923
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 75
+     }
+    }
+   },
+   {
+    "offset": -100,
+    "rhythm": 63,
+    "ideal": 75,
+    "mean": -121.6,
+    "median": -120,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 13
+     },
+     "pitch": {
+      "n": 13,
+      "mean": -32.46153846153846
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 85
+     }
+    }
+   },
+   {
+    "offset": -90,
+    "rhythm": 67.4,
+    "ideal": 80,
+    "mean": -112.93333333333334,
+    "median": -121,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 1
+     },
+     "pitch": {
+      "n": 13,
+      "mean": -32.23076923076923
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 74
+     }
+    }
+   },
+   {
+    "offset": -80,
+    "rhythm": 71.5,
+    "ideal": 85,
+    "mean": -106.13333333333334,
+    "median": -101,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 11
+     },
+     "pitch": {
+      "n": 14,
+      "mean": -28.785714285714285
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -70,
+    "rhythm": 75.9,
+    "ideal": 90,
+    "mean": -92.8,
+    "median": -102,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 0
+     },
+     "pitch": {
+      "n": 13,
+      "mean": -31.846153846153847
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 72
+     }
+    }
+   },
+   {
+    "offset": -60,
+    "rhythm": 80.2,
+    "ideal": 95,
+    "mean": -85.93333333333334,
+    "median": -82,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 10
+     },
+     "pitch": {
+      "n": 14,
+      "mean": -28.5
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": -50,
+    "rhythm": 83.9,
+    "ideal": 100,
+    "mean": -74.2,
+    "median": -84,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": -1
+     },
+     "pitch": {
+      "n": 13,
+      "mean": -33.30769230769231
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 71
+     }
+    }
+   },
+   {
+    "offset": -40,
+    "rhythm": 87.2,
+    "ideal": 100,
+    "mean": -61.92857142857143,
+    "median": -61,
+    "timed": 14,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 9
+     },
+     "pitch": {
+      "n": 12,
+      "mean": -33.083333333333336
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 81
+     }
+    }
+   },
+   {
+    "offset": -30,
+    "rhythm": 89.9,
+    "ideal": 100,
+    "mean": -54.13333333333333,
+    "median": -44,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": -3
+     },
+     "pitch": {
+      "n": 13,
+      "mean": -33
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 70
+     }
+    }
+   },
+   {
+    "offset": -20,
+    "rhythm": 91.8,
+    "ideal": 100,
+    "mean": -43.214285714285715,
+    "median": -42.5,
+    "timed": 14,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 7
+     },
+     "pitch": {
+      "n": 12,
+      "mean": -34.333333333333336
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 80
+     }
+    }
+   },
+   {
+    "offset": -10,
+    "rhythm": 94.7,
+    "ideal": 100,
+    "mean": -31.2,
+    "median": -25,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 17
+     },
+     "pitch": {
+      "n": 13,
+      "mean": -31
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 68
+     }
+    }
+   },
+   {
+    "offset": 0,
+    "rhythm": 95.9,
+    "ideal": 100,
+    "mean": -19.928571428571427,
+    "median": -23.5,
+    "timed": 14,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 6
+     },
+     "pitch": {
+      "n": 12,
+      "mean": -30.25
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 78
+     }
+    }
+   },
+   {
+    "offset": 10,
+    "rhythm": 97.3,
+    "ideal": 100,
+    "mean": -14.266666666666667,
+    "median": -6,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 16
+     },
+     "pitch": {
+      "n": 14,
+      "mean": -27.142857142857142
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 20,
+    "rhythm": 97.7,
+    "ideal": 100,
+    "mean": -1,
+    "median": -8,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 5
+     },
+     "pitch": {
+      "n": 13,
+      "mean": -30.53846153846154
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 77
+     }
+    }
+   },
+   {
+    "offset": 30,
+    "rhythm": 97.9,
+    "ideal": 100,
+    "mean": 5.733333333333333,
+    "median": 12,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 15
+     },
+     "pitch": {
+      "n": 14,
+      "mean": -27.071428571428573
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 40,
+    "rhythm": 97.1,
+    "ideal": 100,
+    "mean": 19.066666666666666,
+    "median": 11,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 3
+     },
+     "pitch": {
+      "n": 13,
+      "mean": -30.23076923076923
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 76
+     }
+    }
+   },
+   {
+    "offset": 50,
+    "rhythm": 96.1,
+    "ideal": 100,
+    "mean": 25.866666666666667,
+    "median": 31,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 13
+     },
+     "pitch": {
+      "n": 14,
+      "mean": -26.785714285714285
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 60,
+    "rhythm": 94.2,
+    "ideal": 95,
+    "mean": 37.733333333333334,
+    "median": 30,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 2
+     },
+     "pitch": {
+      "n": 13,
+      "mean": -31.53846153846154
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 74
+     }
+    }
+   },
+   {
+    "offset": 70,
+    "rhythm": 92.5,
+    "ideal": 90,
+    "mean": 44.6,
+    "median": 50,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 12
+     },
+     "pitch": {
+      "n": 14,
+      "mean": -28.071428571428573
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 80,
+    "rhythm": 89.8,
+    "ideal": 85,
+    "mean": 56.4,
+    "median": 48,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 1
+     },
+     "pitch": {
+      "n": 13,
+      "mean": -32.92307692307692
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 73
+     }
+    }
+   },
+   {
+    "offset": 90,
+    "rhythm": 87.5,
+    "ideal": 80,
+    "mean": 63.13333333333333,
+    "median": 68,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 11
+     },
+     "pitch": {
+      "n": 14,
+      "mean": -29.571428571428573
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 100,
+    "rhythm": 83.3,
+    "ideal": 75,
+    "mean": 76.46666666666667,
+    "median": 67,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": -1
+     },
+     "pitch": {
+      "n": 13,
+      "mean": -32.61538461538461
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 72
+     }
+    }
+   },
+   {
+    "offset": 110,
+    "rhythm": 81.5,
+    "ideal": 70,
+    "mean": 83.26666666666667,
+    "median": 87,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 9
+     },
+     "pitch": {
+      "n": 14,
+      "mean": -29.285714285714285
+     },
+     "reattack": {
+      "n": 0,
+      "mean": null
+     }
+    }
+   },
+   {
+    "offset": 120,
+    "rhythm": 75.4,
+    "ideal": 65,
+    "mean": 96.6,
+    "median": 107,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": -2
+     },
+     "pitch": {
+      "n": 13,
+      "mean": -32.23076923076923
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 70
+     }
+    }
+   },
+   {
+    "offset": 130,
+    "rhythm": 70.7,
+    "ideal": 60,
+    "mean": 107.5,
+    "median": 108.5,
+    "timed": 14,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 8
+     },
+     "pitch": {
+      "n": 12,
+      "mean": -33.583333333333336
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 80
+     }
+    }
+   },
+   {
+    "offset": 140,
+    "rhythm": 66.6,
+    "ideal": 55,
+    "mean": 116.66666666666667,
+    "median": 126,
+    "timed": 15,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": -3
+     },
+     "pitch": {
+      "n": 13,
+      "mean": -32
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 69
+     }
+    }
+   },
+   {
+    "offset": 150,
+    "rhythm": 61.2,
+    "ideal": 50,
+    "mean": 127.64285714285714,
+    "median": 127,
+    "timed": 14,
+    "playable": 15,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 7
+     },
+     "pitch": {
+      "n": 12,
+      "mean": -33.25
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 79
+     }
+    }
+   }
+  ]
+ },
+ "Twinkle, one wrong note (real violin)": {
+  "name": "Twinkle, one wrong note (real violin)",
+  "audio": "poc/audio/val_notes_wrong.wav",
+  "timeline": "poc/dist-fixtures/catalog/fx-notes-ref.timeline.json",
+  "zeroMs": 3370.7,
+  "note": "recorded freely, not against a click",
+  "summary": {
+   "bias": -11.180519480519484,
+   "centre": 25,
+   "best": 90.4,
+   "at": {
+    "0": 88.9,
+    "40": 89.5,
+    "80": 80.9,
+    "-80": 70.5,
+    "-40": 82
+   },
+   "timedAt0": "11/14",
+   "cue": {
+    "attack": "6.0 (n≈1)",
+    "pitch": "-18.9 (n≈8)",
+    "reattack": "11.8 (n≈2)"
+   }
+  },
+  "rows": [
+   {
+    "offset": -150,
+    "rhythm": 13.7,
+    "ideal": 50,
+    "mean": 429.90909090909093,
+    "median": 521,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 5
+     },
+     "pitch": {
+      "n": 8,
+      "mean": 608.875
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 751.5
+     }
+    }
+   },
+   {
+    "offset": -140,
+    "rhythm": 14.6,
+    "ideal": 55,
+    "mean": 442.27272727272725,
+    "median": 540,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 15
+     },
+     "pitch": {
+      "n": 8,
+      "mean": 608.375
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 761.5
+     }
+    }
+   },
+   {
+    "offset": -130,
+    "rhythm": 14.7,
+    "ideal": 60,
+    "mean": 454.54545454545456,
+    "median": 540,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 4
+     },
+     "pitch": {
+      "n": 8,
+      "mean": 613
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 761
+     }
+    }
+   },
+   {
+    "offset": -120,
+    "rhythm": 55.1,
+    "ideal": 65,
+    "mean": -131.1818181818182,
+    "median": -154,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 14
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -19.75
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 10.5
+     }
+    }
+   },
+   {
+    "offset": -110,
+    "rhythm": 60.5,
+    "ideal": 70,
+    "mean": -118.9090909090909,
+    "median": -134,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 3
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -15.125
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 10
+     }
+    }
+   },
+   {
+    "offset": -100,
+    "rhythm": 63.7,
+    "ideal": 75,
+    "mean": -110.63636363636364,
+    "median": -136,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 13
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -18.5
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 9
+     }
+    }
+   },
+   {
+    "offset": -90,
+    "rhythm": 69,
+    "ideal": 80,
+    "mean": -98.36363636363636,
+    "median": -116,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 1
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -16.375
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 19
+     }
+    }
+   },
+   {
+    "offset": -80,
+    "rhythm": 70.5,
+    "ideal": 85,
+    "mean": -92,
+    "median": -117,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 11
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -19.75
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 7.5
+     }
+    }
+   },
+   {
+    "offset": -70,
+    "rhythm": 75.6,
+    "ideal": 90,
+    "mean": -79.72727272727273,
+    "median": -97,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 0
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -17.75
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 17.5
+     }
+    }
+   },
+   {
+    "offset": -60,
+    "rhythm": 77.2,
+    "ideal": 95,
+    "mean": -73.18181818181819,
+    "median": -98,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 10
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -21
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 6.5
+     }
+    }
+   },
+   {
+    "offset": -50,
+    "rhythm": 81.3,
+    "ideal": 100,
+    "mean": -61,
+    "median": -78,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": -1
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -19.125
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 16.5
+     }
+    }
+   },
+   {
+    "offset": -40,
+    "rhythm": 82,
+    "ideal": 100,
+    "mean": -54.63636363636363,
+    "median": -80,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 9
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -22.5
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 5
+     }
+    }
+   },
+   {
+    "offset": -30,
+    "rhythm": 85.1,
+    "ideal": 100,
+    "mean": -42.36363636363637,
+    "median": -60,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": -3
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -20.375
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 15
+     }
+    }
+   },
+   {
+    "offset": -20,
+    "rhythm": 86.3,
+    "ideal": 100,
+    "mean": -34.09090909090909,
+    "median": -40,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 7
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -21.125
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 3.5
+     }
+    }
+   },
+   {
+    "offset": -10,
+    "rhythm": 88,
+    "ideal": 100,
+    "mean": -23.727272727272727,
+    "median": -41,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": -4
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -21.75
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 13.5
+     }
+    }
+   },
+   {
+    "offset": 0,
+    "rhythm": 88.9,
+    "ideal": 100,
+    "mean": -15.272727272727273,
+    "median": -21,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 6
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -22.375
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 2.5
+     }
+    }
+   },
+   {
+    "offset": 10,
+    "rhythm": 89.5,
+    "ideal": 100,
+    "mean": 0.8181818181818182,
+    "median": -22,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 16
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -17.75
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 12.5
+     }
+    }
+   },
+   {
+    "offset": 20,
+    "rhythm": 90.4,
+    "ideal": 100,
+    "mean": 13.090909090909092,
+    "median": -2,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 5
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -13.125
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 12
+     }
+    }
+   },
+   {
+    "offset": 30,
+    "rhythm": 89.9,
+    "ideal": 100,
+    "mean": 19.454545454545453,
+    "median": -4,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 15
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -19.125
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 11
+     }
+    }
+   },
+   {
+    "offset": 40,
+    "rhythm": 89.5,
+    "ideal": 100,
+    "mean": 31.636363636363637,
+    "median": 16,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 3
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -14.375
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 10
+     }
+    }
+   },
+   {
+    "offset": 50,
+    "rhythm": 88,
+    "ideal": 100,
+    "mean": 38.09090909090909,
+    "median": 15,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 13
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -20.375
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 9.5
+     }
+    }
+   },
+   {
+    "offset": 60,
+    "rhythm": 85,
+    "ideal": 95,
+    "mean": 50.3,
+    "median": 31.5,
+    "timed": 10,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 2
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -15.75
+     },
+     "reattack": {
+      "n": 1,
+      "mean": 27
+     }
+    }
+   },
+   {
+    "offset": 70,
+    "rhythm": 83.7,
+    "ideal": 90,
+    "mean": 58.81818181818182,
+    "median": 34,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 12
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -19
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 8.5
+     }
+    }
+   },
+   {
+    "offset": 80,
+    "rhythm": 80.9,
+    "ideal": 85,
+    "mean": 71,
+    "median": 54,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 1
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -17.125
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 18.5
+     }
+    }
+   },
+   {
+    "offset": 90,
+    "rhythm": 79.4,
+    "ideal": 80,
+    "mean": 77.36363636363636,
+    "median": 52,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 11
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -20.5
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 7
+     }
+    }
+   },
+   {
+    "offset": 100,
+    "rhythm": 75.1,
+    "ideal": 75,
+    "mean": 89.63636363636364,
+    "median": 72,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": -1
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -18.375
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 17
+     }
+    }
+   },
+   {
+    "offset": 110,
+    "rhythm": 73.9,
+    "ideal": 70,
+    "mean": 96,
+    "median": 71,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 9
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -21.75
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 5.5
+     }
+    }
+   },
+   {
+    "offset": 120,
+    "rhythm": 68.5,
+    "ideal": 65,
+    "mean": 108.27272727272727,
+    "median": 91,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": -2
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -19.75
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 15.5
+     }
+    }
+   },
+   {
+    "offset": 130,
+    "rhythm": 66.7,
+    "ideal": 60,
+    "mean": 116.72727272727273,
+    "median": 111,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 8
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -20.375
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 4.5
+     }
+    }
+   },
+   {
+    "offset": 140,
+    "rhythm": 62.4,
+    "ideal": 55,
+    "mean": 127,
+    "median": 110,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": -3
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -21.125
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 14.5
+     }
+    }
+   },
+   {
+    "offset": 150,
+    "rhythm": 59,
+    "ideal": 50,
+    "mean": 135.36363636363637,
+    "median": 130,
+    "timed": 11,
+    "playable": 14,
+    "cue": {
+     "attack": {
+      "n": 1,
+      "mean": 7
+     },
+     "pitch": {
+      "n": 8,
+      "mean": -21.75
+     },
+     "reattack": {
+      "n": 2,
+      "mean": 3
+     }
+    }
+   }
+  ]
+ }
+}

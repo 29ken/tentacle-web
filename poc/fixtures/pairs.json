@@ -25,6 +25,21 @@
     "label": "Minuet — player enters 80 ms late"
   },
   {
+    "run": "minuet-centred-40",
+    "server": "minuet-a442",
+    "label": "Minuet — 40 ms early of the take's own centre"
+  },
+  {
+    "run": "minuet-centred",
+    "server": "minuet-a442",
+    "label": "Minuet — on the take's own centre (engine's median reading on the click)"
+  },
+  {
+    "run": "minuet-centred+40",
+    "server": "minuet-a442",
+    "label": "Minuet — 40 ms late of the take's own centre"
+  },
+  {
     "run": "fx-int-clean",
     "server": "val_int_clean",
     "label": "D major scale, in tune",

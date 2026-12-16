@@ -64,13 +64,40 @@ Everything the findings are built from can be re-created with:
 
 ```sh
 sh poc/scripts/build-fixtures.sh           # test-only bundle with the exercise sheets
-sh poc/scripts/run-all.sh                  # ~15 min: every browser run, then the comparison
+sh poc/scripts/run-all.sh                  # ~20 min: every browser run, then the comparison
 ```
 
 The server-side reference gradings in `poc/findings/server/` were produced by
 `poc/scripts/server_reference.py`, which imports the original server's analysis code
 read-only (`TENTACLE_SERVER_DIR=<tentacles-app>/apps/server`, run with that server's
 virtualenv). It is only needed to regenerate those files.
+
+## Run the unit tests and the scoring experiments
+
+```sh
+npm test                                   # 52 tests, a few seconds
+```
+
+The tests cover the two scoring questions looked at before release
+(`poc/findings/SCORING.md`): double stops are scored on both voices, and rhythm is scored
+the same early as late. The phone frame-log tests skip themselves when
+`poc/scoring/bundles/` is absent.
+
+The experiments behind that document run the app's own scoring code offline (no browser):
+
+```sh
+node poc/scoring/run.mjs doublestops.ts            # double-stop probe, every output the player sees
+node poc/scoring/run.mjs timing.ts synth           # exact-onset synthetic takes, −150…+150 ms (about 5 min)
+node poc/scoring/run.mjs timing.ts tempo           # the same across tempos and note lengths
+node poc/scoring/run.mjs timing.ts real            # real violin recordings (needs poc/audio/)
+node poc/scoring/run.mjs timing.ts bundles         # phone frame logs with count-in clicks
+node poc/scoring/run.mjs reference.ts validate     # how accurate the independent onset reference is
+node poc/scoring/run.mjs reference.ts real         # player's timing vs the engine's, on real takes
+node poc/scoring/tables.mjs                        # -> poc/findings/scoring/tables.md
+```
+
+`poc/scoring/bundles/*.json` are the eight rhythm frame logs from the original app's
+`apps/app/eval/rhythm/bundles/` (numbers only, no audio); copy them in to run that part.
 
 ### Recordings
 

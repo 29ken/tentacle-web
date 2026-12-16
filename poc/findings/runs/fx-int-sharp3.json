@@ -57,19 +57,19 @@
    "id": 7,
    "title": "Generate a local Performance Report",
    "pass": true,
-   "evidence": "overall 88.5; 7 metric tiles; 3 recommendations; 4-measure heatmap; 2 practice-plan bars; 8 coverage rows (4 measured, 2 estimate, 2 not measured)"
+   "evidence": "overall 87.9; 7 metric tiles; 3 recommendations; 4-measure heatmap; 2 practice-plan bars; 8 coverage rows (4 measured, 2 estimate, 2 not measured)"
   },
   {
    "id": 8,
    "title": "Save the results locally",
    "pass": true,
-   "evidence": "localStorage tentacle.history.v1: run \"Fixture — D major scale, F sharps played sharp\" overall 88.5 / pitch 79.4 / rhythm 97.5, 16 notes + analysis + coverage; IndexedDB tentacle-history: 1 archived run(s)"
+   "evidence": "localStorage tentacle.history.v1: run \"Fixture — D major scale, F sharps played sharp\" overall 87.9 / pitch 79.2 / rhythm 96.6, 16 notes + analysis + coverage; IndexedDB tentacle-history: 1 archived run(s)"
   },
   {
    "id": 9,
    "title": "Reload the browser and confirm persistence",
    "pass": true,
-   "evidence": "after reload: 14 localStorage keys present before the app ran; same run id; History shows 89/100 with 3 recommendations, 4-measure heatmap, 8 coverage rows, annotated sheet (16 note groups)"
+   "evidence": "after reload: 14 localStorage keys present before the app ran; same run id; History shows 88/100 with 3 recommendations, 4-measure heatmap, 8 coverage rows, annotated sheet (16 note groups)"
   },
   {
    "id": 10,
@@ -81,12 +81,12 @@
  "shots": [],
  "reportOnScreen": {
   "bigScores": [
-   "88.5"
+   "87.9"
   ],
   "metrics": [
-   "Overall88.5",
-   "Intonation79.4",
-   "Rhythm97.5",
+   "Overall87.9",
+   "Intonation79.2",
+   "Rhythm96.6",
    "Tendency+7¢ sharp",
    "Steadiness±2¢",
    "Dynamics9 dB range",
@@ -138,24 +138,24 @@
  },
  "bundle": "fx-int-sharp3.bundle.json",
  "savedRun": {
-  "id": "2026-12-16T04:45:58.237Z|live:curated:fx-int-sharp3:full|88.5",
+  "id": "2026-12-16T05:57:11.393Z|live:curated:fx-int-sharp3:full|87.9",
   "key": "curated:fx-int-sharp3",
   "title": "Fixture — D major scale, F sharps played sharp",
-  "date": "2026-12-16T04:45:58.237Z",
+  "date": "2026-12-16T05:57:11.393Z",
   "kind": "live",
   "bpm": 60,
   "a4": 442,
-  "overall": 88.5,
-  "graderVersion": 2,
-  "graderHash": "a7c8c586",
+  "overall": 87.9,
+  "graderVersion": 3,
+  "graderHash": "4d040f95",
   "grades": {
    "green": 10,
    "yellow": 3,
    "red": 2,
    "missing": 0
   },
-  "pitch": 79.4,
-  "rhythm": 97.5,
+  "pitch": 79.2,
+  "rhythm": 96.6,
   "detail": {
    "notes": [
     {
@@ -165,7 +165,7 @@
      "detected_hz": 294.9,
      "cents_off": -1,
      "grade": "green",
-     "timing_ms_off": 28,
+     "timing_ms_off": 27,
      "beat_start": 0,
      "duration_beats": 1,
      "measure": 1
@@ -174,10 +174,10 @@
      "index": 1,
      "pitch_name": "E4",
      "target_hz": 331.1,
-     "detected_hz": 330.7,
+     "detected_hz": 330.6,
      "cents_off": -2,
      "grade": "green",
-     "timing_ms_off": 27,
+     "timing_ms_off": 49,
      "beat_start": 1,
      "duration_beats": 1,
      "measure": 1
@@ -186,10 +186,10 @@
      "index": 2,
      "pitch_name": "F♯4",
      "target_hz": 371.7,
-     "detected_hz": 380.7,
+     "detected_hz": 380.8,
      "cents_off": 42,
      "grade": "red",
-     "timing_ms_off": -67,
+     "timing_ms_off": -45,
      "beat_start": 2,
      "duration_beats": 1,
      "measure": 1
@@ -198,10 +198,10 @@
      "index": 3,
      "pitch_name": "G4",
      "target_hz": 393.8,
-     "detected_hz": 391.5,
+     "detected_hz": 391.6,
      "cents_off": -10,
      "grade": "green",
-     "timing_ms_off": -22,
+     "timing_ms_off": -1,
      "beat_start": 3,
      "duration_beats": 1,
      "measure": 1
@@ -210,10 +210,10 @@
      "index": 4,
      "pitch_name": "A4",
      "target_hz": 442,
-     "detected_hz": 441.6,
+     "detected_hz": 441.5,
      "cents_off": -2,
      "grade": "green",
-     "timing_ms_off": -48,
+     "timing_ms_off": -49,
      "beat_start": 4,
      "duration_beats": 1,
      "measure": 2
@@ -225,7 +225,7 @@
      "detected_hz": 496,
      "cents_off": 0,
      "grade": "green",
-     "timing_ms_off": 44,
+     "timing_ms_off": 43,
      "beat_start": 5,
      "duration_beats": 1,
      "measure": 2
@@ -237,7 +237,7 @@
      "detected_hz": 565.4,
      "cents_off": 26,
      "grade": "yellow",
-     "timing_ms_off": -4,
+     "timing_ms_off": -5,
      "beat_start": 6,
      "duration_beats": 1,
      "measure": 2
@@ -249,7 +249,7 @@
      "detected_hz": 591.6,
      "cents_off": 5,
      "grade": "green",
-     "timing_ms_off": 18,
+     "timing_ms_off": 16,
      "beat_start": 7,
      "duration_beats": 1,
      "measure": 2
@@ -261,7 +261,7 @@
      "detected_hz": 565.3,
      "cents_off": 26,
      "grade": "yellow",
-     "timing_ms_off": -7,
+     "timing_ms_off": -8,
      "beat_start": 8,
      "duration_beats": 1,
      "measure": 3
@@ -270,10 +270,10 @@
      "index": 9,
      "pitch_name": "B4",
      "target_hz": 496.1,
-     "detected_hz": 495.2,
+     "detected_hz": 495.3,
      "cents_off": -3,
      "grade": "green",
-     "timing_ms_off": 15,
+     "timing_ms_off": 37,
      "beat_start": 9,
      "duration_beats": 1,
      "measure": 3
@@ -285,7 +285,7 @@
      "detected_hz": 442.3,
      "cents_off": 1,
      "grade": "green",
-     "timing_ms_off": -10,
+     "timing_ms_off": -12,
      "beat_start": 10,
      "duration_beats": 1,
      "measure": 3
@@ -297,7 +297,7 @@
      "detected_hz": 392.8,
      "cents_off": -4,
      "grade": "green",
-     "timing_ms_off": 35,
+     "timing_ms_off": 33,
      "beat_start": 11,
      "duration_beats": 1,
      "measure": 3
@@ -306,10 +306,10 @@
      "index": 12,
      "pitch_name": "F♯4",
      "target_hz": 371.7,
-     "detected_hz": 381.5,
-     "cents_off": 45,
+     "detected_hz": 381.9,
+     "cents_off": 47,
      "grade": "red",
-     "timing_ms_off": 103,
+     "timing_ms_off": 125,
      "beat_start": 12,
      "duration_beats": 1,
      "measure": 4
@@ -321,7 +321,7 @@
      "detected_hz": 327.9,
      "cents_off": -17,
      "grade": "yellow",
-     "timing_ms_off": 55,
+     "timing_ms_off": 77,
      "beat_start": 13,
      "duration_beats": 1,
      "measure": 4
@@ -333,7 +333,7 @@
      "detected_hz": 295.2,
      "cents_off": 1,
      "grade": "green",
-     "timing_ms_off": -16,
+     "timing_ms_off": -17,
      "beat_start": 14,
      "duration_beats": 1,
      "measure": 4
@@ -353,10 +353,10 @@
    "analysis": {
     "detector_engine": "on-device",
     "confidence_calibrated": false,
-    "pitch_tendency_cents": 7.1,
+    "pitch_tendency_cents": 7.3,
     "sharp_note_count": 4,
     "flat_note_count": 1,
-    "timing_tendency_ms": 10.1,
+    "timing_tendency_ms": 18,
     "steadiness_cents": 1.7,
     "vibrato_rate_hz": null,
     "vibrato_extent_cents": null,
@@ -367,7 +367,7 @@
       "index": 12,
       "pitch_name": "F♯4",
       "grade": "red",
-      "cents_off": 45
+      "cents_off": 47
      },
      {
       "index": 2,
@@ -397,7 +397,7 @@
     "weakest_measures": [
      {
       "measure": 4,
-      "score": 65,
+      "score": 63.9,
       "note_count": 3,
       "beat_start": 12,
       "beat_end": 15
@@ -476,21 +476,21 @@
    "take loaded: 20.67 s",
    "getUserMedia #1 {\"echoCancellation\":false,\"noiseSuppression\":false,\"autoGainControl\":false}",
    "getUserMedia #2 {\"echoCancellation\":false,\"noiseSuppression\":false,\"autoGainControl\":false}",
-   "player enters: first note in 593 ms; output latency 46.0 ms",
+   "player enters: first note in 594 ms; output latency 46.0 ms",
    "getUserMedia #3 {\"echoCancellation\":true,\"noiseSuppression\":false,\"autoGainControl\":false}"
   ],
   "scheduled": {
-   "beatZeroPerf": 14999.700000047684,
+   "beatZeroPerf": 14981.200000047684,
    "outputLatencyMs": 46,
-   "firstNotePerf": 15045.700000047684,
+   "firstNotePerf": 15027.200000047684,
    "prerollMs": 300,
-   "delaySec": 0.293
+   "delaySec": 0.29429999995231626
   },
   "taps": 2,
   "appOutputLatencyMsMidTake": 46
  },
  "afterReload": {
-  "big": "89",
+  "big": "88",
   "coverage": 8,
   "heatCells": 4,
   "recs": 3,
@@ -558,7 +558,7 @@
    "tentacle.studio.v1",
    "tentacle.tuneCheck"
   ],
-  "localStorageBytes": 6969,
+  "localStorageBytes": 6968,
   "indexedDB": [
    "tentacle-history"
   ],

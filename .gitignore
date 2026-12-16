@@ -10,3 +10,5 @@ public/pdfjs/wasm/
 poc/audio/
 tools/.venv/
 poc/dist-fixtures/
+poc/scoring/.build/
+poc/scoring/bundles/

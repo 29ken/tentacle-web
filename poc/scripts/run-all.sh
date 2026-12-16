@@ -20,6 +20,16 @@ for off in -40 40 80; do
   node poc/scripts/acceptance.mjs --name "minuet-offset$off" --player-offset "$off" --no-shots \
     | grep -E "FAIL|ALL 10|NOT ALL|ABORT" | sed "s/^/[minuet-offset$off] /"
 done
+# The recording contains no metronome, so "on the click" above is only where this harness
+# put the click (beat one on the take's first note). The fair test of the scoring's SHAPE
+# is around the take's own centre: shift the player by the first run's median reading so
+# the engine's median lands on the click, then enter 40 ms early / late of THAT.
+centre=$(node -e 'const r=JSON.parse(require("fs").readFileSync("poc/findings/runs/minuet.json","utf8"));const t=r.savedRun.detail.notes.map(n=>n.timing_ms_off).filter(x=>x!=null).sort((a,b)=>a-b);console.log(Math.round(-t[Math.floor(t.length/2)]))')
+echo "[minuet] engine's median reading at the first-note anchor: $((0 - centre)) ms -> centred runs shift the player by $centre ms"
+for d in -40 0 40; do
+  node poc/scripts/acceptance.mjs --name "minuet-centred$( [ "$d" = 0 ] || echo "$d" | sed 's/^4/+4/')" --player-offset "$((centre + d))" --no-shots \
+    | grep -E "FAIL|ALL 10|NOT ALL|ABORT" | sed "s/^/[minuet-centred $d] /"
+done
 # Existing exercise takes with a known, deliberate error (test-only sheets).
 fx fx-int-clean "D major scale, in tune" val_int_clean 2389.3 60
 fx fx-int-sharp3 "F sharps played sharp" val_int_sharp3 2517.3 60

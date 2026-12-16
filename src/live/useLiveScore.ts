@@ -12,17 +12,11 @@ import {
   type RawFrame,
 } from "./onsets.ts";
 import {
-  centsCredit,
   centsToTarget,
   chordVoiceCents,
-  driftBands,
   gradeCents,
-  overallScore,
-  round1,
-  timingCredit,
-  type Grade,
 } from "../scoring/grade.ts";
-import { analyzeChord, isMasked } from "./chordReader.ts";
+import { analyzeChord } from "./chordReader.ts";
 import {
   startAccompaniment,
   DEFAULT_ACCOMPANIMENT,
@@ -32,7 +26,6 @@ import {
 import { latencyForRun, useLatency } from "./useLatency.ts";
 import {
   CARRYOVER_LAG_MS,
-  MIN_RHYTHM_COVERAGE,
   rebaseCents,
   splitAtBoundaries,
   summarizeCents,
@@ -54,39 +47,19 @@ export const COUNT_IN_BEATS = 4;
 
 export type LivePhase = "idle" | "countin" | "playing" | "done";
 
-/** Grade of a single timeline slot. "rest" = not played, excluded from the score. */
-export type LiveGrade = Grade | "missing" | "rest" | null;
+export {
+  gradeChordVoices,
+  liveOverall,
+  liveParts,
+  livePitchUnits,
+  type LiveGrade,
+  type LiveNoteState,
+  type LiveVoice,
+  type PitchUnit,
+  type ScoreParts,
+} from "./liveScoring.ts";
+import { gradeChordVoices, liveParts, type LiveNoteState, type ScoreParts } from "./liveScoring.ts";
 
-/** One voice of a double stop, graded on its own (low→high in `LiveNoteState.voices`).
- *  `cents` is drift-from-concert for the anchor, interval-vs-just for upper voices
- *  (see chordVoiceCents); a masked/unheard voice is `{ grade: "missing", cents: null }`. */
-export interface LiveVoice {
-  grade: LiveGrade;
-  cents: number | null;
-}
-
-/** Weakest-first rank for folding voice grades into the parent (higher = worse),
- *  mirroring the server's _GRADE_RANK. */
-const LIVE_GRADE_RANK: Record<string, number> = { green: 0, yellow: 1, red: 2, missing: 3 };
-
-export interface LiveNoteState {
-  note: string;
-  isRest: boolean;
-  grade: LiveGrade; // null = not yet reached
-  cents: number | null;
-  /** Per-voice breakdown for a double stop (low→high), else absent. The parent
-   *  `grade` is the weakest heard voice and `cents` the anchor's, so every existing
-   *  single-grade consumer keeps working; this only ADDS the second voice's readout. */
-  voices?: LiveVoice[];
-  /** Peak-to-peak vibrato swing measured for this note, cents (null = not played). */
-  extentCents: number | null;
-  /** Onset offset vs the beat, ms (+ = late/dragging, − = early/rushing).
-   *  Pinned live by boundary carryover when a neighbour's pitch crosses the
-   *  window edge (see finalizeNote); every remaining played note is filled at
-   *  finish from the raw-frame onset track (see onsets.ts), so repeated notes,
-   *  detached bows, and entries after rests measure too. Null = no onset evidence. */
-  timingMs?: number | null;
-}
 
 /** Take-level tone readout, computed when a run completes. */
 export interface LiveTone {
@@ -180,102 +153,6 @@ export function computeTone(notes: LiveNoteState[], steadiness: number[]): LiveT
   };
 }
 
-/**
- * Final take score: mean cents-credit across every PLAYABLE note. A missed note
- * (nothing confidently heard in its window) counts as 0 credit — a take that
- * skips half the piece must not score like one that nailed what little it played.
- *
- * `onlyGraded` is for "Stop & analyze": score just the notes actually reached
- * (grade !== null) and ignore the rest of the piece, so stopping early doesn't
- * tank the score with not-yet-played notes counted as missed.
- */
-/**
- * The take's three parts, kept separate.
- *
- * `liveOverall` fuses these into one number — equal pitch/rhythm weight, then
- * completeness scales the whole result (see overallScore in grade.ts) — which is
- * why a beginner's score barely moves: a shaky note is docked on pitch AND drags
- * completeness across the whole take, so clean rhythm alone can't lift it far.
- * Reporting them apart is what lets a player see WHICH of the three moved, without
- * touching the fused number that XP, badges, personal bests and the gradebook are
- * all built on.
- */
-export interface ScoreParts {
-  /** Mean cents-credit over the notes actually heard, 0-100. */
-  pitch: number;
-  /** Heard ÷ playable, 0-1 — a missed note costs you here, not in `pitch`. */
-  completeness: number;
-  /** Mean timing credit 0-100, or null when no onset was measurable. */
-  rhythm: number | null;
-  /** The fused score of record: completeness · (PITCH_WEIGHT·pitch + RHYTHM_WEIGHT·rhythm) — see overallScore in grade.ts. */
-  overall: number;
-}
-
-export function liveParts(
-  notes: readonly LiveNoteState[],
-  tl: PlayTimeline,
-  a4: number,
-  expressive: boolean,
-  onlyGraded = false,
-): ScoreParts {
-  const playable = notes
-    .map((n, i) => ({ n, i }))
-    .filter(({ n }) => !n.isRest && (!onlyGraded || n.grade !== null));
-  if (playable.length === 0) {
-    return { pitch: 0, completeness: 0, rhythm: null, overall: 0 };
-  }
-
-  // Mirrors the server's build_report step for step (scoring.py), including WHERE it
-  // rounds — pitch_score and rhythm are each rounded to 1dp BEFORE being combined.
-  //   pitch_score  = mean cents-credit over the notes we actually heard
-  //   completeness = heard / playable   (a missed note costs you here)
-  //   overall      = completeness * (0.5 * pitch_score + 0.5 * rhythm)   [v2]
-  const matched = playable.filter(({ n }) => n.cents != null);
-  const pitchScore = matched.length
-    ? round1(
-        matched.reduce((s, { n, i }) => {
-          const note = tl.notes[i];
-          return (
-            s + centsCredit(n.cents!, targetHzFor(note, a4), expressive, note.expressiveBonus ?? 0)
-          );
-        }, 0) / matched.length,
-      )
-    : 0;
-  const completeness = matched.length / playable.length;
-
-  // Rhythm is withheld — not scored 0 — when too few of the notes we heard were
-  // actually timed. The same MIN_RHYTHM_COVERAGE already withholds the WORDS
-  // (summarizeTimingCovered); leaving the NUMBER ungated let a take the detector
-  // couldn't follow be marked from a stray onset or two. Measured on the `soft`
-  // bundle: 1 of 15 notes timed, that one reading 441 ms out, rhythm 0.0 — and
-  // since overall is completeness·(½·pitch + ½·rhythm), a pianissimo take lost
-  // half its score to a verdict the app itself called untrustworthy. null falls
-  // back to pitch alone, which `overallScore` already handles.
-  const timings = playable.map(({ n }) => n.timingMs).filter((t): t is number => t != null);
-  const covered = matched.length === 0 || timings.length / matched.length >= MIN_RHYTHM_COVERAGE;
-  const rhythm =
-    timings.length && covered
-      ? round1(timings.reduce((s, t) => s + timingCredit(t), 0) / timings.length)
-      : null;
-  return {
-    pitch: pitchScore,
-    completeness,
-    rhythm,
-    overall: overallScore(pitchScore, rhythm, completeness),
-  };
-}
-
-/** The fused score of record. Kept as its own export so every existing caller —
- *  and the server-parity tests — go on seeing exactly the same number. */
-export function liveOverall(
-  notes: readonly LiveNoteState[],
-  tl: PlayTimeline,
-  a4: number,
-  expressive: boolean,
-  onlyGraded = false,
-): number {
-  return liveParts(notes, tl, a4, expressive, onlyGraded).overall;
-}
 
 /** The output route's latency in ms (Bluetooth can be 150-250 ms) — the piece
  *  reaches the player's ear this long after it's scheduled, so the grading clock
@@ -505,8 +382,8 @@ export function useLiveScore(): UseLiveScore {
   // pitch with a looser band + expressive leniency, upper voices on the JUST interval
   // with the tight band — mirroring the server's score_chord so live agrees with the
   // deep report. The parent grade becomes the weakest voice that counts and the parent
-  // cents the anchor's, so every existing single-grade consumer is unaffected; `voices`
-  // just ADDS the breakdown. A voice the reader can't resolve because it's masked by a
+  // cents the anchor's; the SCORE is taken from `voices` (livePitchUnits), so both
+  // voices count in it. A voice the reader can't resolve because it's masked by a
   // lower voice's harmonic (octave/unison) is shown "missing" but left OUT of the parent
   // (not the player's fault); a non-masked absent voice counts as missing (penalised).
   // No-op for single notes; if nothing resolved, the monophonic grade already written
@@ -520,32 +397,19 @@ export function useLiveScore(): UseLiveScore {
     const targets = cur?.chordHzs440;
     if (!cur || cur.isRest || !targets || targets.length < 2 || bufs.length < targets.length) return;
 
-    const tight = bandsRef.current;
-    const drift = driftBands(tight);
-    const expressive = expressiveRef.current;
-    const voices: LiveVoice[] = bufs.map((buf, v) => {
-      const s = summarizeCents(buf.map((f) => f.cents));
-      if (s === null) return { grade: "missing", cents: null };
-      const grade =
-        v === 0
-          ? gradeCents(s.center, targetHzFor(cur, a4Ref.current), expressive, cur.expressiveBonus ?? 0, drift)
-          : gradeCents(s.center, undefined, false, 0, tight);
-      return { grade, cents: s.center };
-    });
-
-    // Parent = weakest voice that counts. A masked-and-unheard voice is dropped (we
-    // couldn't measure it); everything else (heard, or genuinely absent) counts.
-    const counted = voices.filter((vv, v) => vv.cents != null || !isMasked(targets, v));
-    if (counted.length === 0) return; // all voices masked → keep the monophonic grade
-    const parentGrade = counted.reduce<LiveGrade>(
-      (worst, vv) => (LIVE_GRADE_RANK[vv.grade as string] > LIVE_GRADE_RANK[worst as string] ? vv.grade : worst),
-      counted[0].grade,
+    const graded = gradeChordVoices(
+      bufs.map((buf) => summarizeCents(buf.map((f) => f.cents))?.center ?? null),
+      cur,
+      a4Ref.current,
+      expressiveRef.current,
+      bandsRef.current,
     );
+    if (!graded) return; // all voices masked → keep the monophonic grade
     notesRef.current[i] = {
       ...notesRef.current[i],
-      grade: parentGrade,
-      cents: voices.find((vv) => vv.cents != null)?.cents ?? notesRef.current[i].cents,
-      voices,
+      grade: graded.grade,
+      cents: graded.cents ?? notesRef.current[i].cents,
+      voices: graded.voices,
     };
   }, []);
 

@@ -3,6 +3,12 @@
 Date: 2026-12-16 · Folder: `/Users/kenk/Developer/tentacle-web` (local only — not a git
 repository, nothing pushed or published; the original `tentacles-app` repo was only read).
 
+> **Follow-up, same day:** the two scoring questions this report raised — the double-stop
+> score (B2) and the lopsided timing benchmark (part of B1) — were investigated in
+> `SCORING.md`. B2 is fixed. The timing benchmark turned out to be mis-anchored rather
+> than the scoring lopsided; the need to check timing on real devices stands. Numbers in
+> this report that the fix changed are marked.
+
 **Result: the proof of concept works.** All ten acceptance steps pass in a brand-new
 browser profile with every non-static request blocked. A real piece is selected, its
 notation renders, a real violin recording is graded live through a simulated microphone,
@@ -95,7 +101,7 @@ Report contents against your priority list:
 | Individual note deviations | Yes (cents and timing per note) |
 | Sharp/flat tendency | Yes |
 | Weakest measures | Yes (top 3, also drives the practice plan) |
-| Double-stop feedback | Per-voice readings agree with the server within 5¢ (section 4); **the score does not yet reflect a bad voice** (blocker B2) |
+| Double-stop feedback | Per-voice readings agree with the server within 5¢ (section 4); the score now counts both voices (B2, fixed — `SCORING.md`) |
 | Vibrato measurements | Shown as **Estimate**: on the Minuet the rate is within 0.6 Hz of the server's and the width within 1¢; not reported when fewer than three held notes qualify |
 | Deterministic practice recommendations | Yes (server rules ported, plus a weakest-measures line) |
 | Locally saved results | Yes |
@@ -153,8 +159,15 @@ The same recording, with the simulated player entering deliberately early or lat
 | 40 ms late | 97.2 | 77.7 | 86.9 | 66% |
 | 80 ms late | 96.1 | 75.0 | 84.5 | 60% |
 
-Two things follow. First, 40 ms of uncorrected latency is worth up to 19 rhythm points,
-so the calibration has to be right on real devices (blocker B1). Second, intonation drifts
+The table is lopsided — late scores higher than "on the click" — because of where the
+test put the click, not because of the scoring. The recording has no metronome in it, so
+beat one was placed on its first note, and the engine reads the rest of the take about
+60 ms ahead of that. Around the take's own centre the same recording scores
+92.5 / 96.7 / 93.5 at 40 ms early / centred / 40 ms late (`SCORING.md`, section 2).
+
+Two things follow. First, 40 ms of uncorrected latency is worth up to 19 rhythm points
+once a take is near the edge of the ±50 ms full-credit zone, so the calibration has to be
+right on real devices (blocker B1). Second, intonation drifts
 with timing too: the live engine decides which note a sound belongs to from the click
 grid, so a late player's short notes get partly read from their neighbours. The server
 aligns to the audio first and does not have this dependency.
@@ -168,13 +181,14 @@ aligns to the audio first and does not have this dependency.
 | Twinkle, one wrong note | One note a whole step high | That note red (+230¢) | That note red (+233¢) |
 | Twinkle, one octave slip | One note an octave out | Reads it in tune (labelled "not measured") | Flags the octave error |
 | Open-string fifths | Both voices in tune | All 8 voices green, within 2¢ of the server | All green |
-| Sixth with a sharp B | Upper B sharp | B red (+40¢, +40¢), D green — **but pitch score 98.4** | B red (+45¢, +40¢), pitch score 64.1 |
+| Sixth with a sharp B | Upper B sharp | B red (+40¢, +40¢), D green; pitch score 65.8 (98.4 before the fix) | B red (+45¢, +40¢), pitch score 64.1 |
 | Two long notes, vibrato | Ordinary vibrato | Vibrato not reported (needs three held notes) | 4.7 Hz, ±33¢ |
 
 On these slow exercises the two engines agree on intonation almost note for note: 80–100%
 of notes within ±5¢, the same grade on 88–100%. Every deliberate intonation error is
-caught by both. The one real defect is the double-stop score (blocker B2): the browser
-sees the sharp voice and grades it red, yet scores the note from the lower voice alone.
+caught by both. The one real defect was the double-stop score (blocker B2): the browser
+saw the sharp voice and graded it red, yet scored the note from the lower voice alone.
+That is fixed: both voices now count, and the take scores 65.8 for pitch.
 
 Rhythm on the exercise takes is not a fair test of either engine. They were recorded
 freely, not against the app's click, so the simulated player is only lined up on the
@@ -197,8 +211,8 @@ Ordered by how much they could change the plan.
 
 | # | Blocker | Why it matters | Size |
 |---|---|---|---|
-| B1 | **Live timing is unverified on real devices.** | 40 ms of uncorrected latency moves the rhythm score by up to 19 points (section 4). The app already has the tools — latency calibration in "Set up your sound", and measuring its own count-in clicks — but nothing here proves they hold in desktop and mobile browsers; in the simulation the click measurement itself shifted results by 20 ms. | Needs you with an instrument: ~2–3 h across devices; fixes 4–6 h |
-| B2 | **Double stops: grade and score disagree.** | A double stop with one voice 40¢ sharp is graded red but scores 99 (the score uses only the lower voice's cents). Hidden in the original because the server report replaced the number. | 2–3 h with tests |
+| B1 | **Live timing is unverified on real devices.** | 40 ms of uncorrected latency moves the rhythm score by up to 19 points (section 4). The scoring itself was checked and is symmetric (`SCORING.md`); what is unproven is the clock on real hardware, and one measured weakness — a soft first note is timed late — waits on device recordings. The app already has the tools — latency calibration in "Set up your sound", and measuring its own count-in clicks — but nothing here proves they hold in desktop and mobile browsers; in the simulation the click measurement itself shifted results by 20 ms. | Needs you with an instrument: ~2–3 h across devices; fixes 4–6 h |
+| B2 | ~~Double stops: grade and score disagree.~~ **Fixed.** | A double stop with one voice 40¢ sharp was graded red but scored 99. Every readable voice now counts in the score, the heatmap, the weakest bars and the advice; 29 tests (`SCORING.md`, section 1). | Done |
 | B3 | **Fast notes: live intonation is looser, and depends on timing.** | On the Minuet's eighth notes live and server disagree green-vs-red on 5–7 of 167 notes (worst: C5 read about +200¢ live, +2.5¢ server), and agreement falls from 76% to 60% as the player gets later. On slow material agreement is near-total. | Investigate 3–5 h |
 | B4 | **Removed features are disabled, not deleted.** | Community, classroom, accounts, lessons, analytics, sync and Firebase code is still in the bundle (about 110 source files import the API clients). They cannot reach the network, but they add weight and dead paths. Tests were not copied (372 test files in the original). | 16–24 h |
 | B5 | **Dead ends still on screen.** | Library "Add" paths (MusicXML import, IMSLP, server search), downloads, the sampled Melody guide, a Settings "practice server" row, the "Set up your sound" banner, the welcome/tour (switched off, not rewritten), "Strings karaoke" copy. | 10–14 h |
@@ -262,15 +276,15 @@ is your own time and cannot be delegated.
 | 2. Delete removed features, port tests for kept sections | 16–24 h | — |
 | 3. Navigation, prompts, dead buttons, first-run, copy | 10–14 h | 1 h — review the walkthrough |
 | 4. Curated library to 10–20 pieces | 8–12 h | 2–3 h — choose pieces, confirm licences |
-| 5. Performance Report hardening (B2, B3, tests) | 8–10 h | — |
+| 5. Performance Report hardening (B3, tests; B2 is done) | 6–8 h | — |
 | 6. Timing and calibration on the web (B1) | 4–6 h | 2–3 h — play takes on each device |
 | 7. Web check of tuner, drone, metronome, scales, bow control | 6–10 h | 1 h |
 | 8. PDF import / read / annotate / export on the web | 5–8 h | 0.5 h |
 | 9. Camera scanning on the web | 4–6 h | 0.5 h |
 | 10. Browser and mobile-layout QA (B6) | 8–12 h | 1–2 h |
 | 11. Privacy page, permission and error states | 2–3 h | 0.5 h |
-| **Total, full scope** | **77–114 h** | **10–14 h** |
-| **Total with the cuts in section 8** | **about 60–90 h** | **about 9–13 h** |
+| **Total, full scope** | **75–112 h** | **10–14 h** |
+| **Total with the cuts in section 8** | **about 58–88 h** | **about 9–13 h** |
 
 Separate from the release: the credential exposure (section 9), about 1–2 h of your and
 your collaborator's time.
@@ -296,8 +310,8 @@ Beyond the removals you already listed:
 | **PWA install and offline start** — defer, as you suggested | 6–10 h | Needs a connection to load |
 
 Not recommended to cut: the coverage list in the report (it is what keeps the report
-honest), and double-stop and vibrato readings (already built; they only need B2 and
-clear labelling).
+honest), and double-stop and vibrato readings (already built; B2 is fixed, they only
+need clear labelling).
 
 ## 9. Credential exposure — separate track
 
@@ -335,7 +349,7 @@ I did not rotate, purge or change visibility — those are yours to authorise.
 3. **Create the clean repository** from this folder (single commit, licence, CI running
    the acceptance test).
 4. **Delete removed features**, port the tests for what stays, get CI green.
-5. **Fix the report** (B2, B3) and add its unit tests.
+5. **Fix the report** (B3; B2 is done) and add the rest of its unit tests.
 6. **Clean the surface**: navigation, prompts, dead buttons, first run, privacy page.
 7. **Web-check the kept tools**: tuner, drone, metronome, scales, bow control, PDF.
 8. **Grow the catalog** to 10–20 pieces.

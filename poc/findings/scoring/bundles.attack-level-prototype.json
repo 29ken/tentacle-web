@@ -1,0 +1,2496 @@
+{
+ "late": {
+  "bpm": 80,
+  "latencyMs": 93,
+  "pipelineMs": 85.33333333333333,
+  "base": {
+   "timings": [
+    292,
+    240,
+    217,
+    213,
+    -189,
+    228,
+    203,
+    223,
+    179,
+    215,
+    276,
+    379,
+    205,
+    244,
+    219
+   ],
+   "cues": [
+    "attack",
+    "pitch",
+    "pitch",
+    "pitch",
+    "reattack",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch"
+   ],
+   "rhythm": 14.2,
+   "timed": 15,
+   "playable": 15,
+   "mean": 209.6,
+   "median": 219,
+   "clickOffsetMs": -37.462499999999956,
+   "clockMs": 1.537500000000044
+  },
+  "cue": {
+   "attack": {
+    "n": 1,
+    "mean": 292
+   },
+   "pitch": {
+    "n": 13,
+    "mean": 233.92307692307693
+   },
+   "reattack": {
+    "n": 1,
+    "mean": -189
+   }
+  },
+  "rows": [
+   {
+    "offset": -150,
+    "rhythm": 74.9,
+    "mean": 59.6,
+    "median": 69,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -140,
+    "rhythm": 70.5,
+    "mean": 69.6,
+    "median": 79,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -130,
+    "rhythm": 66.2,
+    "mean": 79.6,
+    "median": 89,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -120,
+    "rhythm": 61.9,
+    "mean": 89.6,
+    "median": 99,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -110,
+    "rhythm": 57.5,
+    "mean": 99.6,
+    "median": 109,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -100,
+    "rhythm": 53.2,
+    "mean": 109.6,
+    "median": 119,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -90,
+    "rhythm": 48.9,
+    "mean": 119.6,
+    "median": 129,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -80,
+    "rhythm": 44.5,
+    "mean": 129.6,
+    "median": 139,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -70,
+    "rhythm": 40.2,
+    "mean": 139.6,
+    "median": 149,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -60,
+    "rhythm": 35.9,
+    "mean": 149.6,
+    "median": 159,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -50,
+    "rhythm": 31.9,
+    "mean": 159.6,
+    "median": 169,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -40,
+    "rhythm": 28,
+    "mean": 169.6,
+    "median": 179,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -30,
+    "rhythm": 24.3,
+    "mean": 179.6,
+    "median": 189,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -20,
+    "rhythm": 20.8,
+    "mean": 189.6,
+    "median": 199,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -10,
+    "rhythm": 17.5,
+    "mean": 199.6,
+    "median": 209,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 0,
+    "rhythm": 14.2,
+    "mean": 209.6,
+    "median": 219,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 10,
+    "rhythm": 11,
+    "mean": 219.6,
+    "median": 229,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 20,
+    "rhythm": 8.3,
+    "mean": 229.6,
+    "median": 239,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 30,
+    "rhythm": 6,
+    "mean": 239.6,
+    "median": 249,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 40,
+    "rhythm": 4.8,
+    "mean": 249.6,
+    "median": 259,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 50,
+    "rhythm": 4.4,
+    "mean": 259.6,
+    "median": 269,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 60,
+    "rhythm": 4.4,
+    "mean": 269.6,
+    "median": 279,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 70,
+    "rhythm": 4.4,
+    "mean": 279.6,
+    "median": 289,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 80,
+    "rhythm": 4.7,
+    "mean": 289.6,
+    "median": 299,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 90,
+    "rhythm": 5,
+    "mean": 299.6,
+    "median": 309,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 100,
+    "rhythm": 5.4,
+    "mean": 309.6,
+    "median": 319,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 110,
+    "rhythm": 5.7,
+    "mean": 319.6,
+    "median": 329,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 120,
+    "rhythm": 6,
+    "mean": 329.6,
+    "median": 339,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 130,
+    "rhythm": 6.4,
+    "mean": 339.6,
+    "median": 349,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 140,
+    "rhythm": 6.7,
+    "mean": 349.6,
+    "median": 359,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 150,
+    "rhythm": 6.7,
+    "mean": 359.6,
+    "median": 369,
+    "timed": 15,
+    "playable": 15
+   }
+  ]
+ },
+ "ontime": {
+  "bpm": 80,
+  "latencyMs": 93,
+  "pipelineMs": 85.33333333333333,
+  "base": {
+   "timings": [
+    44,
+    -36,
+    -18,
+    0,
+    17,
+    -8,
+    33,
+    -13,
+    -17,
+    1,
+    19,
+    38,
+    163,
+    9,
+    6
+   ],
+   "cues": [
+    "attack",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch"
+   ],
+   "rhythm": 96.2,
+   "timed": 15,
+   "playable": 15,
+   "mean": 15.866666666666667,
+   "median": 6,
+   "clickOffsetMs": -40.46250000000029,
+   "clockMs": -1.46250000000029
+  },
+  "cue": {
+   "attack": {
+    "n": 1,
+    "mean": 44
+   },
+   "pitch": {
+    "n": 14,
+    "mean": 13.857142857142858
+   },
+   "reattack": {
+    "n": 0,
+    "mean": null
+   }
+  },
+  "rows": [
+   {
+    "offset": -150,
+    "rhythm": 55.8,
+    "mean": -134.13333333333333,
+    "median": -144,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -140,
+    "rhythm": 60.5,
+    "mean": -124.13333333333334,
+    "median": -134,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -130,
+    "rhythm": 65.2,
+    "mean": -114.13333333333334,
+    "median": -124,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -120,
+    "rhythm": 69.8,
+    "mean": -104.13333333333334,
+    "median": -114,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -110,
+    "rhythm": 74.4,
+    "mean": -94.13333333333334,
+    "median": -104,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -100,
+    "rhythm": 78.7,
+    "mean": -84.13333333333334,
+    "median": -94,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -90,
+    "rhythm": 82.9,
+    "mean": -74.13333333333334,
+    "median": -84,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -80,
+    "rhythm": 86.6,
+    "mean": -64.13333333333334,
+    "median": -74,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -70,
+    "rhythm": 89.9,
+    "mean": -54.13333333333333,
+    "median": -64,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -60,
+    "rhythm": 92.7,
+    "mean": -44.13333333333333,
+    "median": -54,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -50,
+    "rhythm": 94.8,
+    "mean": -34.13333333333333,
+    "median": -44,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -40,
+    "rhythm": 96.1,
+    "mean": -24.133333333333333,
+    "median": -34,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -30,
+    "rhythm": 96.7,
+    "mean": -14.133333333333333,
+    "median": -24,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -20,
+    "rhythm": 96.7,
+    "mean": -4.133333333333334,
+    "median": -14,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -10,
+    "rhythm": 96.6,
+    "mean": 5.866666666666666,
+    "median": -4,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 0,
+    "rhythm": 96.2,
+    "mean": 15.866666666666667,
+    "median": 6,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 10,
+    "rhythm": 95.8,
+    "mean": 25.866666666666667,
+    "median": 16,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 20,
+    "rhythm": 94.7,
+    "mean": 35.86666666666667,
+    "median": 26,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 30,
+    "rhythm": 93.4,
+    "mean": 45.86666666666667,
+    "median": 36,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 40,
+    "rhythm": 91.5,
+    "mean": 55.86666666666667,
+    "median": 46,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 50,
+    "rhythm": 89,
+    "mean": 65.86666666666666,
+    "median": 56,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 60,
+    "rhythm": 85.6,
+    "mean": 75.86666666666666,
+    "median": 66,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 70,
+    "rhythm": 81.5,
+    "mean": 85.86666666666666,
+    "median": 76,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 80,
+    "rhythm": 76.9,
+    "mean": 95.86666666666666,
+    "median": 86,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 90,
+    "rhythm": 72.2,
+    "mean": 105.86666666666666,
+    "median": 96,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 100,
+    "rhythm": 67.5,
+    "mean": 115.86666666666666,
+    "median": 106,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 110,
+    "rhythm": 62.8,
+    "mean": 125.86666666666666,
+    "median": 116,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 120,
+    "rhythm": 58.2,
+    "mean": 135.86666666666667,
+    "median": 126,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 130,
+    "rhythm": 53.5,
+    "mean": 145.86666666666667,
+    "median": 136,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 140,
+    "rhythm": 48.8,
+    "mean": 155.86666666666667,
+    "median": 146,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 150,
+    "rhythm": 44.2,
+    "mean": 165.86666666666667,
+    "median": 156,
+    "timed": 15,
+    "playable": 15
+   }
+  ]
+ },
+ "repeated": {
+  "bpm": 80,
+  "latencyMs": 93,
+  "pipelineMs": 85.33333333333333,
+  "base": {
+   "timings": [
+    146,
+    null,
+    null,
+    -43,
+    -5,
+    -2,
+    -90,
+    -17,
+    263,
+    -3,
+    -23,
+    -29,
+    250,
+    112
+   ],
+   "cues": [
+    "attack",
+    null,
+    null,
+    "pitch",
+    "pitch",
+    "reattack",
+    "reattack",
+    "pitch",
+    "reattack",
+    "pitch",
+    "reattack",
+    "pitch",
+    "reattack",
+    "pitch"
+   ],
+   "rhythm": 75.1,
+   "timed": 12,
+   "playable": 14,
+   "mean": 46.583333333333336,
+   "median": -4,
+   "clickOffsetMs": -39.4874999999999,
+   "clockMs": -0.4874999999998977
+  },
+  "cue": {
+   "attack": {
+    "n": 1,
+    "mean": 146
+   },
+   "pitch": {
+    "n": 6,
+    "mean": 2.5
+   },
+   "reattack": {
+    "n": 5,
+    "mean": 79.6
+   }
+  },
+  "rows": [
+   {
+    "offset": -150,
+    "rhythm": 8.3,
+    "mean": 580.4166666666666,
+    "median": 586,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": -140,
+    "rhythm": 8.3,
+    "mean": 590.4166666666666,
+    "median": 596,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": -130,
+    "rhythm": 8.3,
+    "mean": 600.4166666666666,
+    "median": 606,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": -120,
+    "rhythm": 8.3,
+    "mean": 610.4166666666666,
+    "median": 616,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": -110,
+    "rhythm": 63.1,
+    "mean": -63.416666666666664,
+    "median": -114,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": -100,
+    "rhythm": 65.6,
+    "mean": -53.416666666666664,
+    "median": -104,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": -90,
+    "rhythm": 67.9,
+    "mean": -43.416666666666664,
+    "median": -94,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": -80,
+    "rhythm": 70,
+    "mean": -33.416666666666664,
+    "median": -84,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": -70,
+    "rhythm": 72,
+    "mean": -23.416666666666668,
+    "median": -74,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": -60,
+    "rhythm": 74,
+    "mean": -13.416666666666666,
+    "median": -64,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": -50,
+    "rhythm": 75.7,
+    "mean": -3.4166666666666665,
+    "median": -54,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": -40,
+    "rhythm": 76.5,
+    "mean": 6.583333333333333,
+    "median": -44,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": -30,
+    "rhythm": 76.8,
+    "mean": 16.583333333333332,
+    "median": -34,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": -20,
+    "rhythm": 76.5,
+    "mean": 26.583333333333332,
+    "median": -24,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": -10,
+    "rhythm": 75.8,
+    "mean": 36.583333333333336,
+    "median": -14,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 0,
+    "rhythm": 75.1,
+    "mean": 46.583333333333336,
+    "median": -4,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 10,
+    "rhythm": 74.7,
+    "mean": 56.583333333333336,
+    "median": 6,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 20,
+    "rhythm": 74.3,
+    "mean": 66.58333333333333,
+    "median": 16,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 30,
+    "rhythm": 73.8,
+    "mean": 76.58333333333333,
+    "median": 26,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 40,
+    "rhythm": 73.4,
+    "mean": 86.58333333333333,
+    "median": 36,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 50,
+    "rhythm": 72.6,
+    "mean": 96.58333333333333,
+    "median": 46,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 60,
+    "rhythm": 70.9,
+    "mean": 106.58333333333333,
+    "median": 56,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 70,
+    "rhythm": 68.7,
+    "mean": 116.58333333333333,
+    "median": 66,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 80,
+    "rhythm": 65.9,
+    "mean": 126.58333333333333,
+    "median": 76,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 90,
+    "rhythm": 62.5,
+    "mean": 136.58333333333334,
+    "median": 86,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 100,
+    "rhythm": 58.9,
+    "mean": 146.58333333333334,
+    "median": 96,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 110,
+    "rhythm": 55.4,
+    "mean": 156.58333333333334,
+    "median": 106,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 120,
+    "rhythm": 52.1,
+    "mean": 166.58333333333334,
+    "median": 116,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 130,
+    "rhythm": 48.8,
+    "mean": 176.58333333333334,
+    "median": 126,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 140,
+    "rhythm": 45.5,
+    "mean": 186.58333333333334,
+    "median": 136,
+    "timed": 12,
+    "playable": 14
+   },
+   {
+    "offset": 150,
+    "rhythm": 42.2,
+    "mean": 196.58333333333334,
+    "median": 146,
+    "timed": 12,
+    "playable": 14
+   }
+  ]
+ },
+ "rests": {
+  "bpm": 80,
+  "latencyMs": 93,
+  "pipelineMs": 85.33333333333333,
+  "base": {
+   "timings": [
+    -4,
+    -35,
+    -62,
+    null,
+    -249,
+    null,
+    -24,
+    null,
+    12,
+    -85,
+    null,
+    238,
+    33,
+    null,
+    13
+   ],
+   "cues": [
+    "attack",
+    "pitch",
+    "pitch",
+    null,
+    "attack",
+    null,
+    "attack",
+    null,
+    "attack",
+    "pitch",
+    null,
+    "attack",
+    "pitch",
+    null,
+    "attack"
+   ],
+   "rhythm": 78.3,
+   "timed": 10,
+   "playable": 10,
+   "mean": -16.3,
+   "median": -14,
+   "clickOffsetMs": -39.4874999999999,
+   "clockMs": -0.4874999999998977
+  },
+  "cue": {
+   "attack": {
+    "n": 6,
+    "mean": -2.3333333333333335
+   },
+   "pitch": {
+    "n": 4,
+    "mean": -37.25
+   },
+   "reattack": {
+    "n": 0,
+    "mean": null
+   }
+  },
+  "rows": [
+   {
+    "offset": -150,
+    "rhythm": 40.5,
+    "mean": -166.3,
+    "median": -164,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": -140,
+    "rhythm": 44,
+    "mean": -156.3,
+    "median": -154,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": -130,
+    "rhythm": 47.5,
+    "mean": -146.3,
+    "median": -144,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": -120,
+    "rhythm": 51,
+    "mean": -136.3,
+    "median": -134,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": -110,
+    "rhythm": 54.5,
+    "mean": -126.3,
+    "median": -124,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": -100,
+    "rhythm": 58,
+    "mean": -116.3,
+    "median": -114,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": -90,
+    "rhythm": 61.5,
+    "mean": -106.3,
+    "median": -104,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": -80,
+    "rhythm": 64.9,
+    "mean": -96.3,
+    "median": -94,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": -70,
+    "rhythm": 67.9,
+    "mean": -86.3,
+    "median": -84,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": -60,
+    "rhythm": 70.6,
+    "mean": -76.3,
+    "median": -74,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": -50,
+    "rhythm": 72.6,
+    "mean": -66.3,
+    "median": -64,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": -40,
+    "rhythm": 74.3,
+    "mean": -56.3,
+    "median": -54,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": -30,
+    "rhythm": 75.8,
+    "mean": -46.3,
+    "median": -44,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": -20,
+    "rhythm": 77,
+    "mean": -36.3,
+    "median": -34,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": -10,
+    "rhythm": 77.8,
+    "mean": -26.3,
+    "median": -24,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 0,
+    "rhythm": 78.3,
+    "mean": -16.3,
+    "median": -14,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 10,
+    "rhythm": 79.3,
+    "mean": -6.3,
+    "median": -4,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 20,
+    "rhythm": 80.2,
+    "mean": 3.7,
+    "median": 6,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 30,
+    "rhythm": 80.7,
+    "mean": 13.7,
+    "median": 16,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 40,
+    "rhythm": 80.7,
+    "mean": 23.7,
+    "median": 26,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 50,
+    "rhythm": 79.7,
+    "mean": 33.7,
+    "median": 36,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 60,
+    "rhythm": 78.4,
+    "mean": 43.7,
+    "median": 46,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 70,
+    "rhythm": 76.9,
+    "mean": 53.7,
+    "median": 56,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 80,
+    "rhythm": 75.1,
+    "mean": 63.7,
+    "median": 66,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 90,
+    "rhythm": 72.8,
+    "mean": 73.7,
+    "median": 76,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 100,
+    "rhythm": 70.3,
+    "mean": 83.7,
+    "median": 86,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 110,
+    "rhythm": 67.8,
+    "mean": 93.7,
+    "median": 96,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 120,
+    "rhythm": 64.9,
+    "mean": 103.7,
+    "median": 106,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 130,
+    "rhythm": 61.9,
+    "mean": 113.7,
+    "median": 116,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 140,
+    "rhythm": 58.7,
+    "mean": 123.7,
+    "median": 126,
+    "timed": 10,
+    "playable": 10
+   },
+   {
+    "offset": 150,
+    "rhythm": 55.2,
+    "mean": 133.7,
+    "median": 136,
+    "timed": 10,
+    "playable": 10
+   }
+  ]
+ },
+ "rush": {
+  "bpm": 80,
+  "latencyMs": 93,
+  "pipelineMs": 85.33333333333333,
+  "base": {
+   "timings": [
+    18,
+    -123,
+    -275,
+    -256,
+    -323,
+    -433,
+    -436,
+    -440,
+    -550,
+    -532,
+    -532,
+    -538,
+    -604,
+    -606,
+    -592
+   ],
+   "cues": [
+    "attack",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch",
+    "pitch"
+   ],
+   "rhythm": 10.9,
+   "timed": 15,
+   "playable": 15,
+   "mean": -414.8,
+   "median": -440,
+   "clickOffsetMs": -39.4874999999999,
+   "clockMs": -0.4874999999998977
+  },
+  "cue": {
+   "attack": {
+    "n": 1,
+    "mean": 18
+   },
+   "pitch": {
+    "n": 14,
+    "mean": -445.7142857142857
+   },
+   "reattack": {
+    "n": 0,
+    "mean": null
+   }
+  },
+  "rows": [
+   {
+    "offset": -150,
+    "rhythm": 3.9,
+    "mean": -564.8,
+    "median": -590,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -140,
+    "rhythm": 4.3,
+    "mean": -554.8,
+    "median": -580,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -130,
+    "rhythm": 4.6,
+    "mean": -544.8,
+    "median": -570,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -120,
+    "rhythm": 5.2,
+    "mean": -534.8,
+    "median": -560,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -110,
+    "rhythm": 5.8,
+    "mean": -524.8,
+    "median": -550,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -100,
+    "rhythm": 6.5,
+    "mean": -514.8,
+    "median": -540,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -90,
+    "rhythm": 7.2,
+    "mean": -504.8,
+    "median": -530,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -80,
+    "rhythm": 7.8,
+    "mean": -494.8,
+    "median": -520,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -70,
+    "rhythm": 8.5,
+    "mean": -484.8,
+    "median": -510,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -60,
+    "rhythm": 8.9,
+    "mean": -474.8,
+    "median": -500,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -50,
+    "rhythm": 9.2,
+    "mean": -464.8,
+    "median": -490,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -40,
+    "rhythm": 9.6,
+    "mean": -454.8,
+    "median": -480,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -30,
+    "rhythm": 9.9,
+    "mean": -444.8,
+    "median": -470,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -20,
+    "rhythm": 10.2,
+    "mean": -434.8,
+    "median": -460,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -10,
+    "rhythm": 10.6,
+    "mean": -424.8,
+    "median": -450,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 0,
+    "rhythm": 10.9,
+    "mean": -414.8,
+    "median": -440,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 10,
+    "rhythm": 11.4,
+    "mean": -404.8,
+    "median": -430,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 20,
+    "rhythm": 12,
+    "mean": -394.8,
+    "median": -420,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 30,
+    "rhythm": 12.9,
+    "mean": -384.8,
+    "median": -410,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 40,
+    "rhythm": 13.6,
+    "mean": -374.8,
+    "median": -400,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 50,
+    "rhythm": 14.3,
+    "mean": -364.8,
+    "median": -390,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 60,
+    "rhythm": 14.9,
+    "mean": -354.8,
+    "median": -380,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 70,
+    "rhythm": 15.6,
+    "mean": -344.8,
+    "median": -370,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 80,
+    "rhythm": 16.3,
+    "mean": -334.8,
+    "median": -360,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 90,
+    "rhythm": 16.9,
+    "mean": -324.8,
+    "median": -350,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 100,
+    "rhythm": 17.6,
+    "mean": -314.8,
+    "median": -340,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 110,
+    "rhythm": 18.3,
+    "mean": -304.8,
+    "median": -330,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 120,
+    "rhythm": 18.9,
+    "mean": -294.8,
+    "median": -320,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 130,
+    "rhythm": 19.6,
+    "mean": -284.8,
+    "median": -310,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 140,
+    "rhythm": 20.3,
+    "mean": -274.8,
+    "median": -300,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 150,
+    "rhythm": 20.9,
+    "mean": -264.8,
+    "median": -290,
+    "timed": 15,
+    "playable": 15
+   }
+  ]
+ },
+ "soft": {
+  "bpm": 80,
+  "latencyMs": 93,
+  "pipelineMs": 85.33333333333333,
+  "base": {
+   "timings": [
+    362,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cues": [
+    "attack",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "rhythm": null,
+   "timed": 1,
+   "playable": 15,
+   "mean": 362,
+   "median": 362,
+   "clickOffsetMs": -41.96250000000013,
+   "clockMs": -2.9625000000001265
+  },
+  "cue": {
+   "attack": {
+    "n": 1,
+    "mean": 362
+   },
+   "pitch": {
+    "n": 0,
+    "mean": null
+   },
+   "reattack": {
+    "n": 0,
+    "mean": null
+   }
+  },
+  "rows": [
+   {
+    "offset": -150,
+    "rhythm": null,
+    "mean": 212,
+    "median": 212,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": -140,
+    "rhythm": null,
+    "mean": 222,
+    "median": 222,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": -130,
+    "rhythm": null,
+    "mean": 232,
+    "median": 232,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": -120,
+    "rhythm": null,
+    "mean": 242,
+    "median": 242,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": -110,
+    "rhythm": null,
+    "mean": 252,
+    "median": 252,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": -100,
+    "rhythm": null,
+    "mean": 262,
+    "median": 262,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": -90,
+    "rhythm": null,
+    "mean": 272,
+    "median": 272,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": -80,
+    "rhythm": null,
+    "mean": 282,
+    "median": 282,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": -70,
+    "rhythm": null,
+    "mean": 292,
+    "median": 292,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": -60,
+    "rhythm": null,
+    "mean": 302,
+    "median": 302,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": -50,
+    "rhythm": null,
+    "mean": 312,
+    "median": 312,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": -40,
+    "rhythm": null,
+    "mean": 322,
+    "median": 322,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": -30,
+    "rhythm": null,
+    "mean": 332,
+    "median": 332,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": -20,
+    "rhythm": null,
+    "mean": 342,
+    "median": 342,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": -10,
+    "rhythm": null,
+    "mean": 352,
+    "median": 352,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 0,
+    "rhythm": null,
+    "mean": 362,
+    "median": 362,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 10,
+    "rhythm": null,
+    "mean": 372,
+    "median": 372,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 20,
+    "rhythm": null,
+    "mean": 382,
+    "median": 382,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 30,
+    "rhythm": null,
+    "mean": 392,
+    "median": 392,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 40,
+    "rhythm": null,
+    "mean": 402,
+    "median": 402,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 50,
+    "rhythm": null,
+    "mean": 412,
+    "median": 412,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 60,
+    "rhythm": null,
+    "mean": 422,
+    "median": 422,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 70,
+    "rhythm": null,
+    "mean": 432,
+    "median": 432,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 80,
+    "rhythm": null,
+    "mean": 442,
+    "median": 442,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 90,
+    "rhythm": null,
+    "mean": 452,
+    "median": 452,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 100,
+    "rhythm": null,
+    "mean": 462,
+    "median": 462,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 110,
+    "rhythm": null,
+    "mean": 472,
+    "median": 472,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 120,
+    "rhythm": null,
+    "mean": 482,
+    "median": 482,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 130,
+    "rhythm": null,
+    "mean": 492,
+    "median": 492,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 140,
+    "rhythm": null,
+    "mean": 502,
+    "median": 502,
+    "timed": 1,
+    "playable": 15
+   },
+   {
+    "offset": 150,
+    "rhythm": null,
+    "mean": 512,
+    "median": 512,
+    "timed": 1,
+    "playable": 15
+   }
+  ]
+ },
+ "staccato": {
+  "bpm": 80,
+  "latencyMs": 93,
+  "pipelineMs": 85.33333333333333,
+  "base": {
+   "timings": [
+    -2,
+    14,
+    -11,
+    -13,
+    4,
+    0,
+    -24,
+    -27,
+    -31,
+    -13,
+    -16,
+    -19,
+    0,
+    -3,
+    -8
+   ],
+   "cues": [
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack"
+   ],
+   "rhythm": 100,
+   "timed": 15,
+   "playable": 15,
+   "mean": -9.933333333333334,
+   "median": -11,
+   "clickOffsetMs": -39.4874999999999,
+   "clockMs": -0.4874999999998977
+  },
+  "cue": {
+   "attack": {
+    "n": 15,
+    "mean": -9.933333333333334
+   },
+   "pitch": {
+    "n": 0,
+    "mean": null
+   },
+   "reattack": {
+    "n": 0,
+    "mean": null
+   }
+  },
+  "rows": [
+   {
+    "offset": -150,
+    "rhythm": 45,
+    "mean": -159.93333333333334,
+    "median": -161,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -140,
+    "rhythm": 50,
+    "mean": -149.93333333333334,
+    "median": -151,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -130,
+    "rhythm": 55,
+    "mean": -139.93333333333334,
+    "median": -141,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -120,
+    "rhythm": 60,
+    "mean": -129.93333333333334,
+    "median": -131,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -110,
+    "rhythm": 65,
+    "mean": -119.93333333333334,
+    "median": -121,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -100,
+    "rhythm": 70,
+    "mean": -109.93333333333334,
+    "median": -111,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -90,
+    "rhythm": 75,
+    "mean": -99.93333333333334,
+    "median": -101,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -80,
+    "rhythm": 80,
+    "mean": -89.93333333333334,
+    "median": -91,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -70,
+    "rhythm": 85,
+    "mean": -79.93333333333334,
+    "median": -81,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -60,
+    "rhythm": 89.9,
+    "mean": -69.93333333333334,
+    "median": -71,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -50,
+    "rhythm": 94.4,
+    "mean": -59.93333333333333,
+    "median": -61,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -40,
+    "rhythm": 97.5,
+    "mean": -49.93333333333333,
+    "median": -51,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -30,
+    "rhythm": 99.3,
+    "mean": -39.93333333333333,
+    "median": -41,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -20,
+    "rhythm": 100,
+    "mean": -29.933333333333334,
+    "median": -31,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -10,
+    "rhythm": 100,
+    "mean": -19.933333333333334,
+    "median": -21,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 0,
+    "rhythm": 100,
+    "mean": -9.933333333333334,
+    "median": -11,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 10,
+    "rhythm": 100,
+    "mean": 0.06666666666666667,
+    "median": -1,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 20,
+    "rhythm": 100,
+    "mean": 10.066666666666666,
+    "median": 9,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 30,
+    "rhythm": 100,
+    "mean": 20.066666666666666,
+    "median": 19,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 40,
+    "rhythm": 99.9,
+    "mean": 30.066666666666666,
+    "median": 29,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 50,
+    "rhythm": 99.4,
+    "mean": 40.06666666666667,
+    "median": 39,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 60,
+    "rhythm": 97.5,
+    "mean": 50.06666666666667,
+    "median": 49,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 70,
+    "rhythm": 94.2,
+    "mean": 60.06666666666667,
+    "median": 59,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 80,
+    "rhythm": 89.9,
+    "mean": 70.06666666666666,
+    "median": 69,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 90,
+    "rhythm": 85,
+    "mean": 80.06666666666666,
+    "median": 79,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 100,
+    "rhythm": 80,
+    "mean": 90.06666666666666,
+    "median": 89,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 110,
+    "rhythm": 75,
+    "mean": 100.06666666666666,
+    "median": 99,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 120,
+    "rhythm": 70,
+    "mean": 110.06666666666666,
+    "median": 109,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 130,
+    "rhythm": 65,
+    "mean": 120.06666666666666,
+    "median": 119,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 140,
+    "rhythm": 60,
+    "mean": 130.06666666666666,
+    "median": 129,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 150,
+    "rhythm": 55,
+    "mean": 140.06666666666666,
+    "median": 139,
+    "timed": 15,
+    "playable": 15
+   }
+  ]
+ },
+ "staccato2": {
+  "bpm": 80,
+  "latencyMs": 93,
+  "pipelineMs": 85.33333333333333,
+  "base": {
+   "timings": [
+    -4,
+    -7,
+    -7,
+    -14,
+    -17,
+    1,
+    -2,
+    -28,
+    -9,
+    -12,
+    6,
+    2,
+    1,
+    -2,
+    13
+   ],
+   "cues": [
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack",
+    "attack"
+   ],
+   "rhythm": 100,
+   "timed": 15,
+   "playable": 15,
+   "mean": -5.266666666666667,
+   "median": -4,
+   "clickOffsetMs": -38.47499999999992,
+   "clockMs": 0.5250000000000767
+  },
+  "cue": {
+   "attack": {
+    "n": 15,
+    "mean": -5.266666666666667
+   },
+   "pitch": {
+    "n": 0,
+    "mean": null
+   },
+   "reattack": {
+    "n": 0,
+    "mean": null
+   }
+  },
+  "rows": [
+   {
+    "offset": -150,
+    "rhythm": 47.4,
+    "mean": -155.26666666666668,
+    "median": -154,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -140,
+    "rhythm": 52.4,
+    "mean": -145.26666666666668,
+    "median": -144,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -130,
+    "rhythm": 57.4,
+    "mean": -135.26666666666668,
+    "median": -134,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -120,
+    "rhythm": 62.4,
+    "mean": -125.26666666666667,
+    "median": -124,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -110,
+    "rhythm": 67.4,
+    "mean": -115.26666666666667,
+    "median": -114,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -100,
+    "rhythm": 72.4,
+    "mean": -105.26666666666667,
+    "median": -104,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -90,
+    "rhythm": 77.4,
+    "mean": -95.26666666666667,
+    "median": -94,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -80,
+    "rhythm": 82.4,
+    "mean": -85.26666666666667,
+    "median": -84,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -70,
+    "rhythm": 87.4,
+    "mean": -75.26666666666667,
+    "median": -74,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -60,
+    "rhythm": 92.3,
+    "mean": -65.26666666666667,
+    "median": -64,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -50,
+    "rhythm": 96.6,
+    "mean": -55.266666666666666,
+    "median": -54,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -40,
+    "rhythm": 99,
+    "mean": -45.266666666666666,
+    "median": -44,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -30,
+    "rhythm": 99.7,
+    "mean": -35.266666666666666,
+    "median": -34,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -20,
+    "rhythm": 100,
+    "mean": -25.266666666666666,
+    "median": -24,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": -10,
+    "rhythm": 100,
+    "mean": -15.266666666666667,
+    "median": -14,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 0,
+    "rhythm": 100,
+    "mean": -5.266666666666667,
+    "median": -4,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 10,
+    "rhythm": 100,
+    "mean": 4.733333333333333,
+    "median": 6,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 20,
+    "rhythm": 100,
+    "mean": 14.733333333333333,
+    "median": 16,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 30,
+    "rhythm": 100,
+    "mean": 24.733333333333334,
+    "median": 26,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 40,
+    "rhythm": 99.9,
+    "mean": 34.733333333333334,
+    "median": 36,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 50,
+    "rhythm": 99.2,
+    "mean": 44.733333333333334,
+    "median": 46,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 60,
+    "rhythm": 96.6,
+    "mean": 54.733333333333334,
+    "median": 56,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 70,
+    "rhythm": 92.4,
+    "mean": 64.73333333333333,
+    "median": 66,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 80,
+    "rhythm": 87.6,
+    "mean": 74.73333333333333,
+    "median": 76,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 90,
+    "rhythm": 82.6,
+    "mean": 84.73333333333333,
+    "median": 86,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 100,
+    "rhythm": 77.6,
+    "mean": 94.73333333333333,
+    "median": 96,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 110,
+    "rhythm": 72.6,
+    "mean": 104.73333333333333,
+    "median": 106,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 120,
+    "rhythm": 67.6,
+    "mean": 114.73333333333333,
+    "median": 116,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 130,
+    "rhythm": 62.6,
+    "mean": 124.73333333333333,
+    "median": 126,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 140,
+    "rhythm": 57.6,
+    "mean": 134.73333333333332,
+    "median": 136,
+    "timed": 15,
+    "playable": 15
+   },
+   {
+    "offset": 150,
+    "rhythm": 52.6,
+    "mean": 144.73333333333332,
+    "median": 146,
+    "timed": 15,
+    "playable": 15
+   }
+  ]
+ }
+}

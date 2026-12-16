@@ -6,6 +6,7 @@
  * measure the report calls weak (< 85) reads yellow/red here — one vocabulary.
  */
 import type { NoteResult } from "../api/client.ts";
+import { meanStrictCredit } from "./pitchUnits.ts";
 
 export interface MeasureCell {
   /** Printed measure number (pickup bar = 0), from the server's per-note field. */
@@ -50,13 +51,11 @@ export function measureHeat(notes: NoteResult[]): MeasureCell[] {
       out.push({ measure: m, credit: null, notes: 0 });
       continue;
     }
-    // Server credit: 100 × (1 − min(|cents|, 60)/60); an unmeasured note scores 0.
-    const credits = rs.map((r) =>
-      r.cents_off != null ? Math.max(0, 100 * (1 - Math.min(Math.abs(r.cents_off), 60) / 60)) : 0,
-    );
+    // Server credit: 100 × (1 − min(|cents|, 60)/60); an unmeasured pitch scores 0.
+    // Averaged over pitch units, so both voices of a double stop colour its bar.
     out.push({
       measure: m,
-      credit: Math.round(credits.reduce((s, c) => s + c, 0) / credits.length),
+      credit: Math.round(meanStrictCredit(rs) ?? 0),
       notes: rs.length,
     });
   }

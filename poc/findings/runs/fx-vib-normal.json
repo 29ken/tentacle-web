@@ -57,19 +57,19 @@
    "id": 7,
    "title": "Generate a local Performance Report",
    "pass": true,
-   "evidence": "overall 79.3; 6 metric tiles; 2 recommendations; 0-measure heatmap; 2 practice-plan bars; 8 coverage rows (3 measured, 0 estimate, 5 not measured)"
+   "evidence": "overall 79.6; 6 metric tiles; 2 recommendations; 0-measure heatmap; 2 practice-plan bars; 8 coverage rows (3 measured, 0 estimate, 5 not measured)"
   },
   {
    "id": 8,
    "title": "Save the results locally",
    "pass": true,
-   "evidence": "localStorage tentacle.history.v1: run \"Fixture — two long notes with vibrato\" overall 79.3 / pitch 81 / rhythm 77.5, 2 notes + analysis + coverage; IndexedDB tentacle-history: 1 archived run(s)"
+   "evidence": "localStorage tentacle.history.v1: run \"Fixture — two long notes with vibrato\" overall 79.6 / pitch 81.2 / rhythm 78, 2 notes + analysis + coverage; IndexedDB tentacle-history: 1 archived run(s)"
   },
   {
    "id": 9,
    "title": "Reload the browser and confirm persistence",
    "pass": true,
-   "evidence": "after reload: 14 localStorage keys present before the app ran; same run id; History shows 79/100 with 2 recommendations, 0-measure heatmap, 8 coverage rows, annotated sheet (2 note groups)"
+   "evidence": "after reload: 14 localStorage keys present before the app ran; same run id; History shows 80/100 with 2 recommendations, 0-measure heatmap, 8 coverage rows, annotated sheet (2 note groups)"
   },
   {
    "id": 10,
@@ -81,12 +81,12 @@
  "shots": [],
  "reportOnScreen": {
   "bigScores": [
-   "79.3"
+   "79.6"
   ],
   "metrics": [
-   "Overall79.3",
-   "Intonation81",
-   "Rhythm77.5",
+   "Overall79.6",
+   "Intonation81.2",
+   "Rhythm78",
    "Tendency+12¢ sharp",
    "Steadiness±8¢",
    "EngineON-DEVICE"
@@ -136,34 +136,34 @@
  },
  "bundle": "fx-vib-normal.bundle.json",
  "savedRun": {
-  "id": "2026-12-16T04:49:27.575Z|live:curated:fx-vib-normal:full|79.3",
+  "id": "2026-12-16T06:00:40.151Z|live:curated:fx-vib-normal:full|79.6",
   "key": "curated:fx-vib-normal",
   "title": "Fixture — two long notes with vibrato",
-  "date": "2026-12-16T04:49:27.575Z",
+  "date": "2026-12-16T06:00:40.151Z",
   "kind": "live",
   "bpm": 60,
   "a4": 442,
-  "overall": 79.3,
-  "graderVersion": 2,
-  "graderHash": "a7c8c586",
+  "overall": 79.6,
+  "graderVersion": 3,
+  "graderHash": "4d040f95",
   "grades": {
    "green": 2,
    "yellow": 0,
    "red": 0,
    "missing": 0
   },
-  "pitch": 81,
-  "rhythm": 77.5,
+  "pitch": 81.2,
+  "rhythm": 78,
   "detail": {
    "notes": [
     {
      "index": 0,
      "pitch_name": "D5",
      "target_hz": 590,
-     "detected_hz": 593.4,
+     "detected_hz": 593.3,
      "cents_off": 10,
      "grade": "green",
-     "timing_ms_off": 29,
+     "timing_ms_off": 28,
      "beat_start": 0,
      "duration_beats": 4,
      "measure": 1
@@ -175,7 +175,7 @@
      "detected_hz": 594.4,
      "cents_off": 13,
      "grade": "green",
-     "timing_ms_off": 140,
+     "timing_ms_off": 138,
      "beat_start": 4,
      "duration_beats": 4,
      "measure": 2
@@ -279,17 +279,17 @@
    "getUserMedia #3 {\"echoCancellation\":true,\"noiseSuppression\":false,\"autoGainControl\":false}"
   ],
   "scheduled": {
-   "beatZeroPerf": 14983,
+   "beatZeroPerf": 14965.400000095367,
    "outputLatencyMs": 46,
-   "firstNotePerf": 15029,
+   "firstNotePerf": 15011.400000095367,
    "prerollMs": 300,
-   "delaySec": 0.2945999999046326
+   "delaySec": 0.29479999995231626
   },
   "taps": 2,
   "appOutputLatencyMsMidTake": 46
  },
  "afterReload": {
-  "big": "79",
+  "big": "80",
   "coverage": 8,
   "heatCells": 0,
   "recs": 2,

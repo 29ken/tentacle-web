@@ -57,19 +57,19 @@
    "id": 7,
    "title": "Generate a local Performance Report",
    "pass": true,
-   "evidence": "overall 81.9; 7 metric tiles; 3 recommendations; 4-measure heatmap; 2 practice-plan bars; 8 coverage rows (4 measured, 2 estimate, 2 not measured)"
+   "evidence": "overall 86.5; 7 metric tiles; 3 recommendations; 4-measure heatmap; 2 practice-plan bars; 8 coverage rows (4 measured, 2 estimate, 2 not measured)"
   },
   {
    "id": 8,
    "title": "Save the results locally",
    "pass": true,
-   "evidence": "localStorage tentacle.history.v1: run \"Fixture — Twinkle reference phrase\" overall 81.9 / pitch 84.3 / rhythm 79.4, 14 notes + analysis + coverage; IndexedDB tentacle-history: 1 archived run(s)"
+   "evidence": "localStorage tentacle.history.v1: run \"Fixture — Twinkle reference phrase\" overall 86.5 / pitch 84.2 / rhythm 88.7, 14 notes + analysis + coverage; IndexedDB tentacle-history: 1 archived run(s)"
   },
   {
    "id": 9,
    "title": "Reload the browser and confirm persistence",
    "pass": true,
-   "evidence": "after reload: 14 localStorage keys present before the app ran; same run id; History shows 82/100 with 3 recommendations, 4-measure heatmap, 8 coverage rows, annotated sheet (14 note groups)"
+   "evidence": "after reload: 14 localStorage keys present before the app ran; same run id; History shows 87/100 with 3 recommendations, 4-measure heatmap, 8 coverage rows, annotated sheet (14 note groups)"
   },
   {
    "id": 10,
@@ -81,12 +81,12 @@
  "shots": [],
  "reportOnScreen": {
   "bigScores": [
-   "81.9"
+   "86.5"
   ],
   "metrics": [
-   "Overall81.9",
-   "Intonation84.3",
-   "Rhythm79.4",
+   "Overall86.5",
+   "Intonation84.2",
+   "Rhythm88.7",
    "Tendency+19¢ sharp",
    "Steadiness±1¢",
    "Dynamics8 dB range",
@@ -138,24 +138,24 @@
  },
  "bundle": "fx-notes-wrong.bundle.json",
  "savedRun": {
-  "id": "2026-12-16T04:46:40.147Z|live:curated:fx-notes-ref:full|81.9",
+  "id": "2026-12-16T05:57:53.209Z|live:curated:fx-notes-ref:full|86.5",
   "key": "curated:fx-notes-ref",
   "title": "Fixture — Twinkle reference phrase",
-  "date": "2026-12-16T04:46:40.147Z",
+  "date": "2026-12-16T05:57:53.209Z",
   "kind": "live",
   "bpm": 80,
   "a4": 442,
-  "overall": 81.9,
-  "graderVersion": 2,
-  "graderHash": "a7c8c586",
+  "overall": 86.5,
+  "graderVersion": 3,
+  "graderHash": "4d040f95",
   "grades": {
    "green": 12,
    "yellow": 1,
    "red": 1,
    "missing": 0
   },
-  "pitch": 84.3,
-  "rhythm": 79.4,
+  "pitch": 84.2,
+  "rhythm": 88.7,
   "detail": {
    "notes": [
     {
@@ -165,7 +165,7 @@
      "detected_hz": 294.9,
      "cents_off": -1,
      "grade": "green",
-     "timing_ms_off": 25,
+     "timing_ms_off": 42,
      "beat_start": 0,
      "duration_beats": 1,
      "measure": 1
@@ -174,7 +174,7 @@
      "index": 1,
      "pitch_name": "D4",
      "target_hz": 295,
-     "detected_hz": 295,
+     "detected_hz": 294.9,
      "cents_off": 0,
      "grade": "green",
      "timing_ms_off": null,
@@ -189,7 +189,7 @@
      "detected_hz": 442.8,
      "cents_off": 3,
      "grade": "green",
-     "timing_ms_off": 127,
+     "timing_ms_off": 122,
      "beat_start": 2,
      "duration_beats": 1,
      "measure": 1
@@ -213,7 +213,7 @@
      "detected_hz": 498.9,
      "cents_off": 10,
      "grade": "green",
-     "timing_ms_off": -26,
+     "timing_ms_off": -8,
      "beat_start": 4,
      "duration_beats": 1,
      "measure": 2
@@ -222,10 +222,10 @@
      "index": 5,
      "pitch_name": "B4",
      "target_hz": 496.1,
-     "detected_hz": 566.7,
-     "cents_off": 230,
+     "detected_hz": 566.8,
+     "cents_off": 231,
      "grade": "red",
-     "timing_ms_off": -56,
+     "timing_ms_off": -39,
      "beat_start": 5,
      "duration_beats": 1,
      "measure": 2
@@ -235,9 +235,9 @@
      "pitch_name": "A4",
      "target_hz": 442,
      "detected_hz": 442.6,
-     "cents_off": 2,
+     "cents_off": 3,
      "grade": "green",
-     "timing_ms_off": -16,
+     "timing_ms_off": 1,
      "beat_start": 6,
      "duration_beats": 2,
      "measure": 2
@@ -249,7 +249,7 @@
      "detected_hz": 391.5,
      "cents_off": -10,
      "grade": "green",
-     "timing_ms_off": 179,
+     "timing_ms_off": 196,
      "beat_start": 8,
      "duration_beats": 1,
      "measure": 3
@@ -259,7 +259,7 @@
      "pitch_name": "G4",
      "target_hz": 393.8,
      "detected_hz": 393.4,
-     "cents_off": -1,
+     "cents_off": -2,
      "grade": "green",
      "timing_ms_off": null,
      "beat_start": 9,
@@ -270,10 +270,10 @@
      "index": 9,
      "pitch_name": "F♯4",
      "target_hz": 371.7,
-     "detected_hz": 375.7,
+     "detected_hz": 375.8,
      "cents_off": 19,
      "grade": "yellow",
-     "timing_ms_off": 3,
+     "timing_ms_off": 20,
      "beat_start": 10,
      "duration_beats": 1,
      "measure": 3
@@ -285,7 +285,7 @@
      "detected_hz": 374.7,
      "cents_off": 14,
      "grade": "green",
-     "timing_ms_off": 251,
+     "timing_ms_off": 59,
      "beat_start": 11,
      "duration_beats": 1,
      "measure": 3
@@ -297,7 +297,7 @@
      "detected_hz": 330.2,
      "cents_off": -5,
      "grade": "green",
-     "timing_ms_off": 12,
+     "timing_ms_off": 6,
      "beat_start": 12,
      "duration_beats": 1,
      "measure": 4
@@ -321,7 +321,7 @@
      "detected_hz": 294.9,
      "cents_off": 0,
      "grade": "green",
-     "timing_ms_off": -3,
+     "timing_ms_off": 15,
      "beat_start": 14,
      "duration_beats": 2,
      "measure": 4
@@ -330,21 +330,21 @@
    "analysis": {
     "detector_engine": "on-device",
     "confidence_calibrated": false,
-    "pitch_tendency_cents": 18.5,
+    "pitch_tendency_cents": 18.6,
     "sharp_note_count": 2,
     "flat_note_count": 0,
-    "timing_tendency_ms": 49.6,
-    "steadiness_cents": 0.9,
+    "timing_tendency_ms": 41.4,
+    "steadiness_cents": 1,
     "vibrato_rate_hz": null,
     "vibrato_extent_cents": null,
     "vibrato_coverage": 0,
-    "dynamic_range_db": 7.7,
+    "dynamic_range_db": 7.6,
     "weakest_notes": [
      {
       "index": 5,
       "pitch_name": "B4",
       "grade": "red",
-      "cents_off": 230
+      "cents_off": 231
      },
      {
       "index": 9,
@@ -356,14 +356,14 @@
     "weakest_measures": [
      {
       "measure": 2,
-      "score": 60,
+      "score": 59.4,
       "note_count": 3,
       "beat_start": 4,
       "beat_end": 8
      },
      {
       "measure": 3,
-      "score": 81.7,
+      "score": 81.3,
       "note_count": 4,
       "beat_start": 8,
       "beat_end": 12
@@ -435,21 +435,21 @@
    "take loaded: 17.94 s",
    "getUserMedia #1 {\"echoCancellation\":false,\"noiseSuppression\":false,\"autoGainControl\":false}",
    "getUserMedia #2 {\"echoCancellation\":false,\"noiseSuppression\":false,\"autoGainControl\":false}",
-   "player enters: first note in 595 ms; output latency 46.0 ms",
+   "player enters: first note in 593 ms; output latency 46.0 ms",
    "getUserMedia #3 {\"echoCancellation\":true,\"noiseSuppression\":false,\"autoGainControl\":false}"
   ],
   "scheduled": {
-   "beatZeroPerf": 13997.800000190735,
+   "beatZeroPerf": 13980.799999952316,
    "outputLatencyMs": 46,
-   "firstNotePerf": 14043.800000190735,
+   "firstNotePerf": 14026.799999952316,
    "prerollMs": 300,
-   "delaySec": 0.29560000014305116
+   "delaySec": 0.2935999999046326
   },
   "taps": 2,
   "appOutputLatencyMsMidTake": 46
  },
  "afterReload": {
-  "big": "82",
+  "big": "87",
   "coverage": 8,
   "heatCells": 4,
   "recs": 3,
@@ -517,7 +517,7 @@
    "tentacle.studio.v1",
    "tentacle.tuneCheck"
   ],
-  "localStorageBytes": 6426,
+  "localStorageBytes": 6444,
   "indexedDB": [
    "tentacle-history"
   ],
