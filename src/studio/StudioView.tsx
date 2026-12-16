@@ -29,6 +29,7 @@ import { chainState } from "./studioChain.ts";
 import { journey } from "./studioJourney.ts";
 import { coachActions } from "./studioCoach.ts";
 import { dayKey } from "../state/studioTime.ts";
+import { StudioMicWarning } from "./StudioMicWarning.tsx";
 
 /** The shelf's openers — every one a bare `() => void`, so a Tool can name one. */
 export interface StudioToolProps {
@@ -257,13 +258,31 @@ export function StudioView(props: StudioViewProps) {
     onComment: postComment,
   };
 
-  if (layout === "focus") return <StudioFocus {...layoutProps} />;
-  if (layout === "dashboard") return <StudioDashboard {...layoutProps} />;
-  if (layout === "journal") return <StudioJournal {...layoutProps} />;
-  if (layout === "coach") return <StudioCoach {...layoutProps} />;
-  if (layout === "repertoire") return <StudioRepertoire {...layoutProps} />;
-  if (layout === "chain") return <StudioChain {...layoutProps} />;
-  if (layout === "journey") return <StudioJourney {...layoutProps} />;
-  if (layout === "quiet") return <StudioQuiet {...layoutProps} />;
-  return <StudioClassic {...layoutProps} />;
+  const roomView =
+    layout === "focus" ? (
+      <StudioFocus {...layoutProps} />
+    ) : layout === "dashboard" ? (
+      <StudioDashboard {...layoutProps} />
+    ) : layout === "journal" ? (
+      <StudioJournal {...layoutProps} />
+    ) : layout === "coach" ? (
+      <StudioCoach {...layoutProps} />
+    ) : layout === "repertoire" ? (
+      <StudioRepertoire {...layoutProps} />
+    ) : layout === "chain" ? (
+      <StudioChain {...layoutProps} />
+    ) : layout === "journey" ? (
+      <StudioJourney {...layoutProps} />
+    ) : layout === "quiet" ? (
+      <StudioQuiet {...layoutProps} />
+    ) : (
+      <StudioClassic {...layoutProps} />
+    );
+  return (
+    <>
+      {roomView}
+      {/* Whichever layout is up: the studio cannot hear, so the clock will pause. */}
+      <StudioMicWarning floating />
+    </>
+  );
 }

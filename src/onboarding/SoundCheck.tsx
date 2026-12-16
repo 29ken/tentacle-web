@@ -19,6 +19,7 @@ import { canStore } from "../state/canStore.ts";
 import { track } from "../analytics/track.ts";
 import { announce } from "../ui/announcer.ts";
 import { Segmented } from "../ui/Segmented.tsx";
+import { MicNotice } from "../ui/MicNotice.tsx";
 
 const DONE_KEY = "tentacle.onboarded";
 
@@ -178,7 +179,7 @@ export function SoundCheck({ onDone }: { onDone: () => void }) {
               <span style={{ width: `${pct}%` }} />
             </div>
           </div>
-          {mic.error && <p className="status-bad mono">{mic.error}</p>}
+          <MicNotice error={mic.error} onRetry={() => void mic.start()} />
           {hinting && (
             <p
               className={level === "hot" ? "status-bad" : level === "good" ? "status-ok" : "hint"}

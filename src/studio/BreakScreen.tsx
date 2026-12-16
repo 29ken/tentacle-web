@@ -9,6 +9,7 @@ import {
   todayMs,
 } from "../state/studioTime.ts";
 import { useBackButton } from "../ui/hardwareBack.ts";
+import { StudioMicWarning } from "./StudioMicWarning.tsx";
 
 /**
  * The break screen — a full-screen takeover shown whenever the studio practice
@@ -122,6 +123,9 @@ export function BreakScreen() {
             ? "Your practice clock is paused. Take five — if the break runs out, we'll wrap this session up for you."
             : "Nothing's been playing, touched or heard for a few minutes, so your practice clock paused."}
         </p>
+        {/* If the pause is because the studio cannot hear at all, say so here: this is
+            the screen a player who WAS playing is looking at. */}
+        <StudioMicWarning />
         <div className="break-clock-wrap">
           <span className="break-clock-label">Break ends in</span>
           <span

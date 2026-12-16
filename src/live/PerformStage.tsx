@@ -25,6 +25,7 @@ import { idleMicNotice, stageDialogAttrs } from "./stageState.ts";
 import type { UseLiveScore } from "./useLiveScore.ts";
 import type { AnnotationProps } from "../omr/ScoreView.tsx";
 import { useBackButton } from "../ui/hardwareBack.ts";
+import { MicNotice } from "../ui/MicNotice.tsx";
 
 // OSMD notation, lazy (shared chunk with the library/OMR viewers).
 const ScoreView = lazy(() => import("../omr/ScoreView.tsx").then((m) => ({ default: m.ScoreView })));
@@ -543,16 +544,8 @@ export function PerformStage({
 
         {/* A run that never started, because the mic would not open. The stage is opaque and
             the setup page that used to say so is behind it — from here Play just did nothing.
-            `role="alert"` so a screen reader hears it without hunting for it. The raw reason
-            (NotAllowedError, a device error) follows the plain phrase for whoever has to help. */}
-        {micNotice && (
-          <p className="status-bad" style={micNoticeStyle} role="alert">
-            {micNotice}
-            <span className="mono" style={micReasonStyle}>
-              {live.error}
-            </span>
-          </p>
-        )}
+            No retry button of its own: Play, directly below, is the retry. */}
+        <MicNotice error={micNotice} style={micNoticeStyle} />
 
         <div style={transportRow}>
           {running ? (
@@ -777,20 +770,8 @@ const idleStatStyle: CSSProperties = {
   opacity: 0.85,
 };
 
-/** The failed-mic line: it reads over the dark banner and never fights the transport for room. */
-const micNoticeStyle: CSSProperties = {
-  margin: 0,
-  fontSize: "0.85rem",
-  display: "flex",
-  flexWrap: "wrap",
-  columnGap: 8,
-  alignItems: "baseline",
-};
-
-const micReasonStyle: CSSProperties = {
-  fontSize: "0.72rem",
-  opacity: 0.75,
-};
+/** The failed-mic notice sits in the banner's own rhythm, not a page's. */
+const micNoticeStyle: CSSProperties = { marginTop: 0 };
 
 /** One line, and never more than a third of the screen — the music is the point. */
 const stripStyle: CSSProperties = {

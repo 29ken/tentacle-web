@@ -66,7 +66,8 @@ function hasFreshBadge(unlocked: Record<string, string>, now: number): boolean {
  *    you want.
  *
  * Pinned to the bottom safe area; each item is a 44px+ touch target and the
- * active tab is tinted with the mint primary container.
+ * active tab is tinted with the mint primary container. Every destination is
+ * drawn the same way — no item is raised or enlarged.
  */
 export function BottomNav({
   active,
@@ -215,7 +216,6 @@ export function BottomNav({
     >
       {ITEMS.map((it) => {
         const on = active === it.id;
-        const primary = it.id === "karaoke";
         const hovered = hover === it.id;
         const ringed = it.id === BADGE_TAB && signedIn;
         const news = it.id === "community" && communityNews;
@@ -235,7 +235,6 @@ export function BottomNav({
             data-tour={`nav-${it.id}`}
             className={[
               "bottom-nav-item",
-              primary ? "bottom-nav-primary" : "",
               on ? "active" : "",
               hovered ? "scrub-hover" : "",
             ].join(" ")}

@@ -6,6 +6,7 @@ import { markPlaying } from "../audio/playingSignal.ts";
 import { useMicOwners } from "../audio/micOwners.ts";
 import { useFullscreenReader } from "../state/useFullscreenReader.ts";
 import { useStudioSession } from "../state/useStudioSession.ts";
+import { useStudioMic } from "./studioMic.ts";
 
 /**
  * Loudness (linear RMS from rms-processor, ~0..1) at/above which we treat the mic
@@ -94,6 +95,12 @@ export function useStudioPlayingMonitor(enabled: boolean): void {
   // activity signal this monitor exists to feed.
   const micBusy = useMicOwners((s) => s.count > 0);
   const on = enabled && active && !micBusy && (!onBreak || readerOpen || (browsing && !absent));
+  // "Try again" on the studio's microphone warning restarts the effect below.
+  const attempt = useStudioMic((s) => s.attempt);
+  // A warning belongs to the session it was raised in.
+  useEffect(() => {
+    if (!active) useStudioMic.getState().clear();
+  }, [active]);
 
   useEffect(() => {
     if (!on) return; // no session, wrong screen, or idle — hold no mic
@@ -161,6 +168,8 @@ export function useStudioPlayingMonitor(enabled: boolean): void {
         if (myEpoch !== epoch || hidden()) {
           return void s.getTracks().forEach((t) => t.stop());
         }
+        // The studio can hear: take down any "can't hear you" warning.
+        useStudioMic.getState().clear();
 
         const audioCtx = new AudioContext();
         // iOS WebViews may start the context suspended until a user gesture.
@@ -190,10 +199,15 @@ export function useStudioPlayingMonitor(enabled: boolean): void {
         };
         source.connect(workletNode); // no destination — don't play the mic back
         node = workletNode;
-      } catch {
-        // Mic denied/unavailable → silently fall back to the old behaviour (the
-        // clock breaks after 60s of no tool-fed activity). Never throws upward.
-        if (myEpoch === epoch) teardown();
+      } catch (err) {
+        // Mic denied/unavailable → fall back to the old behaviour (the clock breaks
+        // after 60s of no tool-fed activity). Never throws upward — but the player is
+        // told, because from where they stand the clock just stopped while they played.
+        // A cancelled attempt reports nothing: it was not refused, it was withdrawn.
+        if (myEpoch === epoch) {
+          teardown();
+          useStudioMic.getState().failed(err);
+        }
       } finally {
         starting = false;
         // Nothing opened. Whoever cancelled or refused this attempt does not come
@@ -245,5 +259,5 @@ export function useStudioPlayingMonitor(enabled: boolean): void {
       void handle?.then((l) => l.remove()).catch(() => {});
       teardown();
     };
-  }, [on]);
+  }, [on, attempt]);
 }

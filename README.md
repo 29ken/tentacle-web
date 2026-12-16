@@ -75,7 +75,7 @@ virtualenv). It is only needed to regenerate those files.
 ## Run the unit tests and the scoring experiments
 
 ```sh
-npm test                                   # 52 tests, a few seconds
+npm test                                   # 75 tests, a few seconds
 ```
 
 The tests cover the two scoring questions looked at before release

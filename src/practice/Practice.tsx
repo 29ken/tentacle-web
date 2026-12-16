@@ -3,6 +3,7 @@ import { drillById, drillsForInstrument } from "./drills.ts";
 import { useInstrument } from "../state/useInstrument.ts";
 import { usePracticeSession } from "./usePracticeSession.ts";
 import { Select } from "../ui/Select.tsx";
+import { MicNotice } from "../ui/MicNotice.tsx";
 
 const A4_OPTIONS = [440, 441, 442, 443];
 
@@ -118,7 +119,8 @@ export function Practice() {
         </div>
       )}
 
-      {session.error && <p className="status-bad mono">{session.error}</p>}
+      {/* Start, above, is the retry. */}
+      <MicNotice error={session.error} />
     </div>
   );
 }

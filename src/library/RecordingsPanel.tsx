@@ -19,6 +19,7 @@ import { CloseIcon, PauseIcon, PlayIcon, RecordIcon, StopIcon, TrashIcon } from 
 import { usePerformanceRecorder, type RecordedTake } from "./usePerformanceRecorder.ts";
 import { appLocale, useTf } from "../i18n.ts";
 import { libraryDialogCopy } from "./dialogCopy.ts";
+import { isMicMessage, MicNotice } from "../ui/MicNotice.tsx";
 
 function fmtClock(t: number): string {
   if (!isFinite(t) || t < 0) t = 0;
@@ -312,7 +313,14 @@ export function RecordingsPanel({
         />
       </div>
 
-      {recorder.error && <p style={errStyle}>{recorder.error}</p>}
+      {/* A recorder can also stop for reasons that are not the microphone's (an
+          interrupted take, no recording support); only a mic failure gets the mic notice. */}
+      {recorder.error &&
+        (isMicMessage(recorder.error) ? (
+          <MicNotice error={recorder.error} compact />
+        ) : (
+          <p style={errStyle}>{recorder.error}</p>
+        ))}
       {note && <p style={errStyle}>{note}</p>}
 
       {/* Take list. */}

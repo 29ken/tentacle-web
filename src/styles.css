@@ -407,6 +407,119 @@ code {
   color: var(--status-bad);
 }
 
+/* The microphone warning (ui/MicNotice): shown wherever a screen needs the mic and
+   cannot have it. Tinted over whatever is behind it and inheriting the text colour,
+   so one rule reads on a page, a card and the dark performing stage alike. */
+.mic-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border: 1px solid color-mix(in srgb, var(--status-bad) 55%, transparent);
+  border-radius: var(--shape-m);
+  background: color-mix(in srgb, var(--status-bad) 12%, transparent);
+  color: inherit;
+  text-align: left;
+}
+
+.mic-notice-icon {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  color: var(--status-bad);
+}
+
+.mic-notice-text {
+  flex: 1 1 220px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mic-notice-title {
+  font-size: var(--text-body);
+  font-weight: 700;
+}
+
+.mic-notice-body {
+  font-size: var(--text-footnote);
+  line-height: 1.45;
+}
+
+.mic-notice-detail {
+  font-size: var(--text-caption);
+  opacity: 0.75;
+  overflow-wrap: anywhere;
+}
+
+.mic-notice-retry {
+  flex: 0 0 auto;
+}
+
+.mic-notice-compact {
+  margin-top: 0;
+  padding: 8px 10px;
+  gap: 8px;
+}
+
+.mic-notice-compact .mic-notice-text {
+  flex-basis: 160px;
+}
+
+/* The studio's "can't hear you" warning (studio/StudioMicWarning). Floating, it rides
+   over whichever studio layout is up, on its own opaque card. */
+.studio-mic-float {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  z-index: 60;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 10px;
+  border-radius: var(--shape-l);
+  background: var(--md-surface);
+  color: var(--md-on-surface);
+  box-shadow: var(--elev-2);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.studio-mic-inline {
+  width: 100%;
+  max-width: 420px;
+  margin: 12px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.studio-mic-why {
+  margin: 0;
+  padding: 0 4px;
+  font-size: var(--text-footnote);
+  line-height: 1.45;
+  color: var(--md-on-surface-variant);
+}
+
+.studio-mic-foot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.studio-mic-foot .studio-mic-why {
+  flex: 1 1 auto;
+}
+
+.studio-mic-dismiss {
+  flex: 0 0 auto;
+}
+
 h1 {
   font-size: var(--text-title3);
   font-weight: 700;
@@ -6407,37 +6520,6 @@ html:not(.dark) .app-shell.shell-account .panel {
   transform: scale(0.92);
 }
 
-/* Karaoke — the primary action: a larger mint circle raised above the bar. */
-.bottom-nav-primary {
-  color: var(--md-on-surface);
-}
-
-.bottom-nav-primary .bottom-nav-icon {
-  width: 60px;
-  height: 60px;
-  margin-top: -26px;
-  margin-bottom: 2px;
-  background: var(--grad-raised);
-  color: var(--on-raised);
-  border: 4px solid var(--md-surface);
-  box-shadow: var(--elev-2);
-}
-
-.bottom-nav-primary .bottom-nav-icon svg {
-  width: 30px;
-  height: 30px;
-}
-
-/* Active center button intensifies to the solid accent. */
-.bottom-nav-primary.active .bottom-nav-icon {
-  background: var(--accent);
-  color: var(--on-accent);
-}
-
-.bottom-nav-primary:active {
-  transform: scale(0.96);
-}
-
 /* Slide-to-pick: the item under the finger pops up with the mint pill, and the
    bar dims its siblings so the highlighted target stands out. */
 .bottom-nav.scrubbing .bottom-nav-item {
@@ -6459,16 +6541,6 @@ html:not(.dark) .app-shell.shell-account .panel {
   background: var(--md-primary-container);
   color: var(--md-on-primary-container);
   transform: scale(1.14);
-}
-
-.bottom-nav-primary.scrub-hover {
-  transform: none; /* the raised center icon lifts via its own scale below */
-}
-
-.bottom-nav-primary.scrub-hover .bottom-nav-icon {
-  background: var(--accent);
-  color: var(--on-accent);
-  transform: scale(1.12);
 }
 
 /* --- Home feed --- */
@@ -13008,10 +13080,10 @@ html.dark {
    does not join them: the muted ink is 4.5:1 on the bar only at full
    strength, and at 82% a 10px tab name slipped under the text floor — a glyph
    may fade (its floor is 3:1), the word beside it may not. */
-.bottom-nav-item:not(.active):not(.bottom-nav-primary) {
+.bottom-nav-item:not(.active) {
   color: color-mix(in srgb, var(--md-on-surface-variant) 82%, transparent);
 }
-.bottom-nav-item:not(.active):not(.bottom-nav-primary) .bottom-nav-label {
+.bottom-nav-item:not(.active) .bottom-nav-label {
   color: var(--md-on-surface-variant);
 }
 
@@ -13052,20 +13124,6 @@ html.dark {
   100% {
     transform: scale(1);
   }
-}
-
-/* Karaoke centre button: wrap the raised disc in a brass glow so the primary
-   action reads as the hero of the bar. */
-.bottom-nav-primary .bottom-nav-icon {
-  box-shadow:
-    var(--elev-2),
-    0 0 24px -6px var(--glow-hero);
-}
-
-.bottom-nav-primary.active .bottom-nav-icon {
-  box-shadow:
-    var(--elev-2),
-    0 0 30px -4px color-mix(in srgb, var(--accent) 60%, transparent);
 }
 
 /* ── Earned medals glow with their metal ──────────────────────────────────── */

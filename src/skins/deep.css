@@ -112,8 +112,8 @@ html[data-skin="deep"].dark {
 
 /* ---- tab bar: the shipped bar, in the Deep's colours -----------------------
    The Deep is opted out of skins.css's icon-only bar (see its section 2), so
-   the bottom tabs are classic's — labels, the M3 pill, the raised Karaoke disc
-   — and only the palette differs, because every one of those rules colours
+   the bottom tabs are classic's — labels and the M3 pill — and only the
+   palette differs, because every one of those rules colours
    through the tokens above.
 
    What's left are the two SKIN-WIDE re-registers in skins.css §1 that would
@@ -125,7 +125,7 @@ html[data-skin="deep"].dark {
        following classic if that face ever changes. (A custom property alone
        wouldn't do it: font-family is inherited as a COMPUTED value from <body>.)
      · elevation — skins trade classic's layered drop shadow for a hairline
-       ring + halo, which reads as a different button under the Karaoke disc.
+       ring + halo, which reads as a different button under a lifted tab icon.
        Same geometry as classic's --elev-2, in the Deep's own ink rather than
        classic's brass. */
 html[data-skin="deep"] .bottom-nav {

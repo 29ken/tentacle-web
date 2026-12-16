@@ -118,7 +118,7 @@ export function GuidedTune({
         {!listening
           ? starting
             ? "Starting the mic…"
-            : "Mic unavailable — allow microphone access in Settings"
+            : "Microphone unavailable"
           : g
             ? g.label
             : `Play your open ${stringLabel(target.name)} string`}

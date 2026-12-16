@@ -4,11 +4,8 @@
  */
 import type { LivePhase } from "./useLiveScore.ts";
 
-/** The line the tuner shows for a mic that would not open — one phrase across the app. */
-export const MIC_UNAVAILABLE = "Mic unavailable — allow microphone access in Settings";
-
 /**
- * What the idle banner says about a run that never started.
+ * The reason a run never started, for the idle banner to show (ui/MicNotice words it).
  *
  * `useLiveScore.start` aborts a run whose microphone did not come up — counting in over
  * a dead mic would grade every note missing and file a 0 — and lands back on idle with
@@ -22,7 +19,7 @@ export const MIC_UNAVAILABLE = "Mic unavailable — allow microphone access in S
  */
 export function idleMicNotice(live: { phase: LivePhase; error: string | null }): string | null {
   if (live.phase !== "idle" || !live.error) return null;
-  return MIC_UNAVAILABLE;
+  return live.error;
 }
 
 /**

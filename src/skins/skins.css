@@ -106,26 +106,6 @@ html[data-skin]:not([data-skin="deep"]) .bottom-nav-item.active .bottom-nav-icon
   filter: drop-shadow(0 0 10px var(--glow-hero));
 }
 
-/* The raised center tab flattens — every destination is equal in this world. */
-html[data-skin]:not([data-skin="deep"]) .bottom-nav-primary .bottom-nav-icon {
-  width: 40px;
-  height: 40px;
-  margin-top: 0;
-  margin-bottom: 0;
-  border: none;
-  background: none;
-  color: inherit;
-  box-shadow: none;
-}
-html[data-skin]:not([data-skin="deep"]) .bottom-nav-primary .bottom-nav-icon svg {
-  width: 26px;
-  height: 26px;
-}
-html[data-skin]:not([data-skin="deep"]) .bottom-nav-primary.active .bottom-nav-icon {
-  background: none;
-  color: var(--md-on-surface);
-}
-
 /* ---- 3. Studio session → floating glass pill ----------------------------- */
 
 html[data-skin] .studio-minibar {

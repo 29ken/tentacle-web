@@ -9,6 +9,7 @@ import { fileStem, shareOrSaveFile } from "../ui/share.ts";
 import { useSkillLevel } from "../state/useSkillLevel.ts";
 import type { UseLiveScore } from "./useLiveScore.ts";
 import { useTf } from "../i18n.ts";
+import { MicNotice } from "../ui/MicNotice.tsx";
 
 /** "3 notes behind the beat (~180 ms)" — the right-pitch-wrong-time readout.
  *  A measured tempo drift adds ", rushing" / ", dragging": the player pulled
@@ -299,7 +300,8 @@ export function LivePlayView({
         </div>
       )}
 
-      {live.error && <p className="status-bad mono">{live.error}</p>}
+      {/* Play is the retry here, so the notice carries no button of its own. */}
+      <MicNotice error={live.error} />
 
       {hint && <p className="hint">{hint}</p>}
     </div>

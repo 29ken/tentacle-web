@@ -715,6 +715,19 @@ export function MicIcon({ filled, ...p }: IconProps) {
   );
 }
 
+/** A microphone the app cannot use — the mic, struck through. */
+export function MicOffIcon(p: IconProps) {
+  return (
+    <Icon {...p}>
+      <path d="M15 9.5V6a3 3 0 0 0-5.7-1.3" />
+      <path d="M9 9v2a3 3 0 0 0 4.6 2.5" />
+      <path d="M18 11a6 6 0 0 1-.6 2.6M6 11a6 6 0 0 0 9.3 5" />
+      <path d="M12 17v4M9 21h6" />
+      <path d="M4 3l16 18" />
+    </Icon>
+  );
+}
+
 /** Library — a stack of books on a shelf. */
 export function BookIcon({ filled, ...p }: IconProps) {
   // Only the two upright spines fill. The leaning book overlaps the second one,

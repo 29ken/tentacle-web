@@ -34,6 +34,7 @@ import {
   type SheetToolId,
 } from "./sheetToolPos.ts";
 import { useTf } from "../../i18n.ts";
+import { MicNotice } from "../../ui/MicNotice.tsx";
 
 export type { SheetToolId };
 
@@ -335,7 +336,7 @@ function MiniTuner() {
   return (
     <div style={bodyStyle}>
       {error ? (
-        <p style={hintStyle}>{error}</p>
+        <MicNotice error={error} onRetry={() => void start()} compact />
       ) : (
         <>
           <div style={{ ...tunerNoteStyle, color: tint }}>

@@ -29,6 +29,7 @@ import {
   type OpenStringReading,
 } from "./tuneCheck.ts";
 import type { TuneGate } from "./useTuneGate.ts";
+import { MicNotice } from "../ui/MicNotice.tsx";
 
 const veil: CSSProperties = {
   position: "fixed",
@@ -123,6 +124,10 @@ export function TuneCheckOverlay({ gate }: { gate: TuneGate }) {
           means the colours you get are about your playing, not your pegs.
         </p>
 
+        {/* No microphone: the reason and the fix, in place of the reading. Skip and
+            Start stay, but the stage will say the same until the mic is allowed. */}
+        <MicNotice error={pitch.error} onRetry={() => void start()} style={{ margin: "0 0 12px" }} />
+
         {/* One line: what to do about what we can hear. Reserves its own height so
             the card doesn't jump as readings come and go. */}
         <p
@@ -141,7 +146,7 @@ export function TuneCheckOverlay({ gate }: { gate: TuneGate }) {
           }}
         >
           {pitch.error
-            ? "No microphone — you can start anyway."
+            ? null
             : reading && advice
               ? inTune
                 ? `${openStringLabel(reading.name)} is in tune ✓`

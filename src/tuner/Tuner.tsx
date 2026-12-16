@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { setAppTone } from "../audio/playingSignal.ts";
 import { gatedDestination, subscribeSilent } from "../audio/silentGate.ts";
 import { usePitch } from "../pitch/usePitch.ts";
+import { MicNotice } from "../ui/MicNotice.tsx";
 import { MuteIcon } from "../ui/icons.tsx";
 import { nextDisplayReading } from "./steady.ts";
 import { intervalLabel, pureInterval } from "./interval.ts";
@@ -273,6 +274,10 @@ function TuneView({ onStarted }: { onStarted?: () => void }) {
         </button>
       </div>
 
+      {/* At the top, not the foot: the card is taller than a phone screen, and a
+          tuner that cannot hear must say so where the player is looking. */}
+      <MicNotice error={error} onRetry={() => void start()} style={{ marginBottom: 12 }} />
+
       {layout === "guided" ? (
         <>
           <GuidedTune
@@ -342,7 +347,7 @@ function TuneView({ onStarted }: { onStarted?: () => void }) {
             : running
               ? "Play a note…"
               : status === "error"
-                ? "Mic unavailable — allow microphone access in Settings"
+                ? "Microphone unavailable"
                 : "Starting the mic…"}
         </span>
         {/* The two references this screen tunes against: the pitch standard,
@@ -369,7 +374,6 @@ function TuneView({ onStarted }: { onStarted?: () => void }) {
         </div>
       </div>
 
-      {error && <p className="status-bad mono">{error}</p>}
     </div>
   );
 }
@@ -597,6 +601,9 @@ function DroneView({ onStarted }: { onStarted?: () => void }) {
         </button>
       </div>
 
+      {/* The drone still sounds without a microphone; only the interval readout needs it. */}
+      <MicNotice error={error} onRetry={() => void start()} style={{ marginBottom: 12 }} />
+
       {onSilent && (
         <p
           className="hint"
@@ -688,7 +695,6 @@ function DroneView({ onStarted }: { onStarted?: () => void }) {
         </span>
       </div>
 
-      {error && <p className="status-bad mono">{error}</p>}
     </div>
   );
 }

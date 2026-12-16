@@ -25,6 +25,7 @@ import {
 } from "./bowScore.ts";
 import { loadMicGain, saveMicGain } from "./micGain.ts";
 import { useTf } from "../i18n.ts";
+import { MicNotice } from "../ui/MicNotice.tsx";
 
 /**
  * Open-strings / bow-control warm-up — graded on-device. Each finished take is
@@ -572,7 +573,7 @@ export function BowCheck({
       </div>
 
       {v && <p className={`bow-verdict ${v.cls}`}>{v.label}</p>}
-      {error && <p className="status-bad mono">{error}</p>}
+      <MicNotice error={error} onRetry={() => void start()} />
 
       {/* Pacing metronome — same engine as the Metronome panel. */}
       <div className="bow-metro">
