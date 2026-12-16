@@ -1,0 +1,5047 @@
+[
+ {
+  "run": "minuet",
+  "server": "minuet-a442",
+  "label": "Minuet — speakers (click audible to the mic)",
+  "a4": {
+   "live": 442,
+   "server": 442
+  },
+  "liveScores": {
+   "overall": 84.4,
+   "pitch": 80.2,
+   "rhythm": 88.6
+  },
+  "sections": {
+   "click": {
+    "serverScores": {
+     "overall": 90.3,
+     "pitch": 85.1,
+     "rhythm": 95.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 167
+    },
+    "heard": {
+     "live": 167,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": 0.5502994011976045,
+     "medianAbsDiff": 5.9,
+     "within5": 73,
+     "within10": 120,
+     "within15": 140,
+     "n": 167,
+     "correlation": 0.31953252682830957
+    },
+    "grades": {
+     "same": 123,
+     "opposite": 7,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 108,
+       "yellow": 11,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 23,
+       "yellow": 14,
+       "red": 1,
+       "missing": 0
+      },
+      "red": {
+       "green": 7,
+       "yellow": 2,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 155,
+     "liveTimed": 160,
+     "serverTimed": 161,
+     "liveMean": -62.303225806451614,
+     "serverMean": -43.28645161290322,
+     "meanDiff": -19.01677419354839,
+     "medianAbsDiff": 29.299999999999997,
+     "correlation": 0.4638296968452109,
+     "onBeat": {
+      "n": 103,
+      "live": -66.01941747572816,
+      "server": -43.29902912621358
+     },
+     "offBeat": {
+      "n": 52,
+      "live": -54.94230769230769,
+      "server": -43.26153846153846
+     }
+    },
+    "analysis": {
+     "tendency": [
+      8,
+      7.5
+     ],
+     "sharp": [
+      38,
+      28
+     ],
+     "flat": [
+      9,
+      0
+     ],
+     "timingTendency": [
+      -61.3,
+      -42.8
+     ],
+     "steadiness": [
+      4.8,
+      0.8
+     ],
+     "vibratoRate": [
+      4.8,
+      5.4
+     ],
+     "vibratoExtent": [
+      19.3,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.43,
+      0.44
+     ],
+     "dynamicRange": [
+      13,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       7,
+       14,
+       21
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -12,
+      "server_cents": 16.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 26,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": 221,
+      "server_cents": 2.5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 30,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": -29,
+      "server_cents": -3.6,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 54,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -40,
+      "server_cents": 2.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 69,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": 36,
+      "server_cents": 0.7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 45,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 161,
+      "measure": 39,
+      "note": "A4",
+      "live_cents": -27,
+      "server_cents": 2.3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 162,
+      "measure": 39,
+      "note": "B4",
+      "live_cents": -23,
+      "server_cents": 21.8,
+      "live_grade": "yellow",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   },
+   "auto": {
+    "serverScores": {
+     "overall": 89.3,
+     "pitch": 85.1,
+     "rhythm": 93.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120.3
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 167
+    },
+    "heard": {
+     "live": 167,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": 0.5502994011976045,
+     "medianAbsDiff": 5.9,
+     "within5": 73,
+     "within10": 120,
+     "within15": 140,
+     "n": 167,
+     "correlation": 0.31953252682830957
+    },
+    "grades": {
+     "same": 123,
+     "opposite": 7,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 108,
+       "yellow": 11,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 23,
+       "yellow": 14,
+       "red": 1,
+       "missing": 0
+      },
+      "red": {
+       "green": 7,
+       "yellow": 2,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 155,
+     "liveTimed": 160,
+     "serverTimed": 161,
+     "liveMean": -62.303225806451614,
+     "serverMean": 29.56451612903226,
+     "meanDiff": -91.86774193548388,
+     "medianAbsDiff": 87.4,
+     "correlation": 0.19763034653937636,
+     "onBeat": {
+      "n": 103,
+      "live": -66.01941747572816,
+      "server": 29.899029126213595
+     },
+     "offBeat": {
+      "n": 52,
+      "live": -54.94230769230769,
+      "server": 28.901923076923076
+     }
+    },
+    "analysis": {
+     "tendency": [
+      8,
+      7.5
+     ],
+     "sharp": [
+      38,
+      28
+     ],
+     "flat": [
+      9,
+      0
+     ],
+     "timingTendency": [
+      -61.3,
+      29.7
+     ],
+     "steadiness": [
+      4.8,
+      0.8
+     ],
+     "vibratoRate": [
+      4.8,
+      5.4
+     ],
+     "vibratoExtent": [
+      19.3,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.43,
+      0.44
+     ],
+     "dynamicRange": [
+      13,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       7,
+       14,
+       21
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -12,
+      "server_cents": 16.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 26,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": 221,
+      "server_cents": 2.5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 30,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": -29,
+      "server_cents": -3.6,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 54,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -40,
+      "server_cents": 2.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 69,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": 36,
+      "server_cents": 0.7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 45,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 161,
+      "measure": 39,
+      "note": "A4",
+      "live_cents": -27,
+      "server_cents": 2.3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 162,
+      "measure": 39,
+      "note": "B4",
+      "live_cents": -23,
+      "server_cents": 21.8,
+      "live_grade": "yellow",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   }
+  }
+ },
+ {
+  "run": "minuet-headphones",
+  "server": "minuet-a442",
+  "label": "Minuet — headphones (mic hears only the violin)",
+  "a4": {
+   "live": 442,
+   "server": 442
+  },
+  "liveScores": {
+   "overall": 87.1,
+   "pitch": 80.1,
+   "rhythm": 94
+  },
+  "sections": {
+   "click": {
+    "serverScores": {
+     "overall": 90.3,
+     "pitch": 85.1,
+     "rhythm": 95.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 167
+    },
+    "heard": {
+     "live": 167,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": 0.18502994011976084,
+     "medianAbsDiff": 6.9,
+     "within5": 75,
+     "within10": 118,
+     "within15": 139,
+     "n": 167,
+     "correlation": 0.36536122947322336
+    },
+    "grades": {
+     "same": 122,
+     "opposite": 5,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 108,
+       "yellow": 12,
+       "red": 1,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 26,
+       "yellow": 13,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 4,
+       "yellow": 2,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 156,
+     "liveTimed": 161,
+     "serverTimed": 161,
+     "liveMean": -41.09615384615385,
+     "serverMean": -43.17115384615384,
+     "meanDiff": 2.0749999999999997,
+     "medianAbsDiff": 24.3,
+     "correlation": 0.47130362148526667,
+     "onBeat": {
+      "n": 104,
+      "live": -45.23076923076923,
+      "server": -43.125961538461524
+     },
+     "offBeat": {
+      "n": 52,
+      "live": -32.82692307692308,
+      "server": -43.26153846153846
+     }
+    },
+    "analysis": {
+     "tendency": [
+      7.7,
+      7.5
+     ],
+     "sharp": [
+      36,
+      28
+     ],
+     "flat": [
+      10,
+      0
+     ],
+     "timingTendency": [
+      -40.2,
+      -42.8
+     ],
+     "steadiness": [
+      4.5,
+      0.8
+     ],
+     "vibratoRate": [
+      4.9,
+      5.4
+     ],
+     "vibratoExtent": [
+      20.1,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.47,
+      0.44
+     ],
+     "dynamicRange": [
+      13.3,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       7,
+       14,
+       21
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -12,
+      "server_cents": 16.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 26,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": 180,
+      "server_cents": 2.5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 55,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -40,
+      "server_cents": 2.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 45,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 161,
+      "measure": 39,
+      "note": "A4",
+      "live_cents": -29,
+      "server_cents": 2.3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 162,
+      "measure": 39,
+      "note": "B4",
+      "live_cents": -23,
+      "server_cents": 21.8,
+      "live_grade": "yellow",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   },
+   "auto": {
+    "serverScores": {
+     "overall": 89.3,
+     "pitch": 85.1,
+     "rhythm": 93.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120.3
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 167
+    },
+    "heard": {
+     "live": 167,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": 0.18502994011976084,
+     "medianAbsDiff": 6.9,
+     "within5": 75,
+     "within10": 118,
+     "within15": 139,
+     "n": 167,
+     "correlation": 0.36536122947322336
+    },
+    "grades": {
+     "same": 122,
+     "opposite": 5,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 108,
+       "yellow": 12,
+       "red": 1,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 26,
+       "yellow": 13,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 4,
+       "yellow": 2,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 156,
+     "liveTimed": 161,
+     "serverTimed": 161,
+     "liveMean": -41.09615384615385,
+     "serverMean": 29.636538461538457,
+     "meanDiff": -70.73269230769232,
+     "medianAbsDiff": 63.8,
+     "correlation": 0.25624937172719653,
+     "onBeat": {
+      "n": 104,
+      "live": -45.23076923076923,
+      "server": 30.003846153846155
+     },
+     "offBeat": {
+      "n": 52,
+      "live": -32.82692307692308,
+      "server": 28.901923076923076
+     }
+    },
+    "analysis": {
+     "tendency": [
+      7.7,
+      7.5
+     ],
+     "sharp": [
+      36,
+      28
+     ],
+     "flat": [
+      10,
+      0
+     ],
+     "timingTendency": [
+      -40.2,
+      29.7
+     ],
+     "steadiness": [
+      4.5,
+      0.8
+     ],
+     "vibratoRate": [
+      4.9,
+      5.4
+     ],
+     "vibratoExtent": [
+      20.1,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.47,
+      0.44
+     ],
+     "dynamicRange": [
+      13.3,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       7,
+       14,
+       21
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -12,
+      "server_cents": 16.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 26,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": 180,
+      "server_cents": 2.5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 55,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -40,
+      "server_cents": 2.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 45,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 161,
+      "measure": 39,
+      "note": "A4",
+      "live_cents": -29,
+      "server_cents": 2.3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 162,
+      "measure": 39,
+      "note": "B4",
+      "live_cents": -23,
+      "server_cents": 21.8,
+      "live_grade": "yellow",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   }
+  }
+ },
+ {
+  "run": "minuet-offset-40",
+  "server": "minuet-a442",
+  "label": "Minuet — player enters 40 ms early",
+  "a4": {
+   "live": 442,
+   "server": 442
+  },
+  "liveScores": {
+   "overall": 75.8,
+   "pitch": 81.8,
+   "rhythm": 69.8
+  },
+  "sections": {
+   "click": {
+    "serverScores": {
+     "overall": 90.3,
+     "pitch": 85.1,
+     "rhythm": 95.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 167
+    },
+    "heard": {
+     "live": 167,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": 0.029341317365269473,
+     "medianAbsDiff": 4.9,
+     "within5": 88,
+     "within10": 132,
+     "within15": 149,
+     "n": 167,
+     "correlation": 0.35185353154779986
+    },
+    "grades": {
+     "same": 127,
+     "opposite": 3,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 111,
+       "yellow": 12,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 24,
+       "yellow": 15,
+       "red": 1,
+       "missing": 0
+      },
+      "red": {
+       "green": 3,
+       "yellow": 0,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 156,
+     "liveTimed": 161,
+     "serverTimed": 161,
+     "liveMean": -109.90384615384616,
+     "serverMean": -43.17115384615384,
+     "meanDiff": -66.7326923076923,
+     "medianAbsDiff": 65.85,
+     "correlation": 0.4465401603653752,
+     "onBeat": {
+      "n": 104,
+      "live": -115.14423076923077,
+      "server": -43.125961538461524
+     },
+     "offBeat": {
+      "n": 52,
+      "live": -99.42307692307692,
+      "server": -43.26153846153846
+     }
+    },
+    "analysis": {
+     "tendency": [
+      7.5,
+      7.5
+     ],
+     "sharp": [
+      34,
+      28
+     ],
+     "flat": [
+      6,
+      0
+     ],
+     "timingTendency": [
+      -109,
+      -42.8
+     ],
+     "steadiness": [
+      5.1,
+      0.8
+     ],
+     "vibratoRate": [
+      4.74,
+      5.4
+     ],
+     "vibratoExtent": [
+      19.4,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.4,
+      0.44
+     ],
+     "dynamicRange": [
+      15.9,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       7,
+       14,
+       19
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -12,
+      "server_cents": 16.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 26,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": 200,
+      "server_cents": 2.5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 62,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -26,
+      "server_cents": 2.8,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 40,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 162,
+      "measure": 39,
+      "note": "B4",
+      "live_cents": -23,
+      "server_cents": 21.8,
+      "live_grade": "yellow",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   },
+   "auto": {
+    "serverScores": {
+     "overall": 89.3,
+     "pitch": 85.1,
+     "rhythm": 93.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120.3
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 167
+    },
+    "heard": {
+     "live": 167,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": 0.029341317365269473,
+     "medianAbsDiff": 4.9,
+     "within5": 88,
+     "within10": 132,
+     "within15": 149,
+     "n": 167,
+     "correlation": 0.35185353154779986
+    },
+    "grades": {
+     "same": 127,
+     "opposite": 3,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 111,
+       "yellow": 12,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 24,
+       "yellow": 15,
+       "red": 1,
+       "missing": 0
+      },
+      "red": {
+       "green": 3,
+       "yellow": 0,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 156,
+     "liveTimed": 161,
+     "serverTimed": 161,
+     "liveMean": -109.90384615384616,
+     "serverMean": 29.636538461538457,
+     "meanDiff": -139.5403846153846,
+     "medianAbsDiff": 134.64999999999998,
+     "correlation": 0.1728758435166282,
+     "onBeat": {
+      "n": 104,
+      "live": -115.14423076923077,
+      "server": 30.003846153846155
+     },
+     "offBeat": {
+      "n": 52,
+      "live": -99.42307692307692,
+      "server": 28.901923076923076
+     }
+    },
+    "analysis": {
+     "tendency": [
+      7.5,
+      7.5
+     ],
+     "sharp": [
+      34,
+      28
+     ],
+     "flat": [
+      6,
+      0
+     ],
+     "timingTendency": [
+      -109,
+      29.7
+     ],
+     "steadiness": [
+      5.1,
+      0.8
+     ],
+     "vibratoRate": [
+      4.74,
+      5.4
+     ],
+     "vibratoExtent": [
+      19.4,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.4,
+      0.44
+     ],
+     "dynamicRange": [
+      15.9,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       7,
+       14,
+       19
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -12,
+      "server_cents": 16.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 26,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": 200,
+      "server_cents": 2.5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 62,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -26,
+      "server_cents": 2.8,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 40,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 162,
+      "measure": 39,
+      "note": "B4",
+      "live_cents": -23,
+      "server_cents": 21.8,
+      "live_grade": "yellow",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   }
+  }
+ },
+ {
+  "run": "minuet-offset40",
+  "server": "minuet-a442",
+  "label": "Minuet — player enters 40 ms late",
+  "a4": {
+   "live": 442,
+   "server": 442
+  },
+  "liveScores": {
+   "overall": 86.9,
+   "pitch": 77.7,
+   "rhythm": 97.2
+  },
+  "sections": {
+   "click": {
+    "serverScores": {
+     "overall": 90.3,
+     "pitch": 85.1,
+     "rhythm": 95.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 166
+    },
+    "heard": {
+     "live": 166,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": -0.21265060240963837,
+     "medianAbsDiff": 7.25,
+     "within5": 68,
+     "within10": 108,
+     "within15": 123,
+     "n": 166,
+     "correlation": 0.276096501646123
+    },
+    "grades": {
+     "same": 110,
+     "opposite": 10,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 97,
+       "yellow": 12,
+       "red": 1,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 32,
+       "yellow": 12,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 9,
+       "yellow": 2,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 1,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 154,
+     "liveTimed": 159,
+     "serverTimed": 161,
+     "liveMean": -18.5,
+     "serverMean": -43.541558441558436,
+     "meanDiff": 25.041558441558436,
+     "medianAbsDiff": 30.799999999999997,
+     "correlation": 0.4567499691891658,
+     "onBeat": {
+      "n": 103,
+      "live": -22.92233009708738,
+      "server": -43.29902912621358
+     },
+     "offBeat": {
+      "n": 51,
+      "live": -9.568627450980392,
+      "server": -44.03137254901961
+     }
+    },
+    "analysis": {
+     "tendency": [
+      7.2,
+      7.5
+     ],
+     "sharp": [
+      41,
+      28
+     ],
+     "flat": [
+      13,
+      0
+     ],
+     "timingTendency": [
+      -17.6,
+      -42.8
+     ],
+     "steadiness": [
+      4.5,
+      0.8
+     ],
+     "vibratoRate": [
+      5.39,
+      5.4
+     ],
+     "vibratoExtent": [
+      19.2,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.5,
+      0.44
+     ],
+     "dynamicRange": [
+      11,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       39,
+       7,
+       14
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -12,
+      "server_cents": 16.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 6,
+      "measure": 2,
+      "note": "G5",
+      "live_cents": -34,
+      "server_cents": -0.1,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 26,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": 220,
+      "server_cents": 2.5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 27,
+      "measure": 7,
+      "note": "D5",
+      "live_cents": -2,
+      "server_cents": 37.4,
+      "live_grade": "green",
+      "server_grade": "red",
+      "server_octave_off": 0
+     },
+     {
+      "index": 51,
+      "measure": 13,
+      "note": "D5",
+      "live_cents": 39,
+      "server_cents": 13.9,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 77,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -41,
+      "server_cents": 2.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 61,
+      "measure": 15,
+      "note": "B4",
+      "live_cents": -26,
+      "server_cents": 13.3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 69,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": 36,
+      "server_cents": 0.7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 45,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 94,
+      "measure": 23,
+      "note": "G5",
+      "live_cents": -9,
+      "server_cents": 17.9,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 95,
+      "measure": 23,
+      "note": "A5",
+      "live_cents": -9,
+      "server_cents": 23.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 161,
+      "measure": 39,
+      "note": "A4",
+      "live_cents": -43,
+      "server_cents": 2.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 163,
+      "measure": 39,
+      "note": "C5",
+      "live_cents": -91,
+      "server_cents": 10,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   },
+   "auto": {
+    "serverScores": {
+     "overall": 89.3,
+     "pitch": 85.1,
+     "rhythm": 93.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120.3
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 166
+    },
+    "heard": {
+     "live": 166,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": -0.21265060240963837,
+     "medianAbsDiff": 7.25,
+     "within5": 68,
+     "within10": 108,
+     "within15": 123,
+     "n": 166,
+     "correlation": 0.276096501646123
+    },
+    "grades": {
+     "same": 110,
+     "opposite": 10,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 97,
+       "yellow": 12,
+       "red": 1,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 32,
+       "yellow": 12,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 9,
+       "yellow": 2,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 1,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 154,
+     "liveTimed": 159,
+     "serverTimed": 161,
+     "liveMean": -18.5,
+     "serverMean": 28.85649350649351,
+     "meanDiff": -47.35649350649351,
+     "medianAbsDiff": 49.25,
+     "correlation": 0.19413983734222512,
+     "onBeat": {
+      "n": 103,
+      "live": -22.92233009708738,
+      "server": 29.899029126213595
+     },
+     "offBeat": {
+      "n": 51,
+      "live": -9.568627450980392,
+      "server": 26.750980392156862
+     }
+    },
+    "analysis": {
+     "tendency": [
+      7.2,
+      7.5
+     ],
+     "sharp": [
+      41,
+      28
+     ],
+     "flat": [
+      13,
+      0
+     ],
+     "timingTendency": [
+      -17.6,
+      29.7
+     ],
+     "steadiness": [
+      4.5,
+      0.8
+     ],
+     "vibratoRate": [
+      5.39,
+      5.4
+     ],
+     "vibratoExtent": [
+      19.2,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.5,
+      0.44
+     ],
+     "dynamicRange": [
+      11,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       39,
+       7,
+       14
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -12,
+      "server_cents": 16.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 6,
+      "measure": 2,
+      "note": "G5",
+      "live_cents": -34,
+      "server_cents": -0.1,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 26,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": 220,
+      "server_cents": 2.5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 27,
+      "measure": 7,
+      "note": "D5",
+      "live_cents": -2,
+      "server_cents": 37.4,
+      "live_grade": "green",
+      "server_grade": "red",
+      "server_octave_off": 0
+     },
+     {
+      "index": 51,
+      "measure": 13,
+      "note": "D5",
+      "live_cents": 39,
+      "server_cents": 13.9,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 77,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -41,
+      "server_cents": 2.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 61,
+      "measure": 15,
+      "note": "B4",
+      "live_cents": -26,
+      "server_cents": 13.3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 69,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": 36,
+      "server_cents": 0.7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 45,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 94,
+      "measure": 23,
+      "note": "G5",
+      "live_cents": -9,
+      "server_cents": 17.9,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 95,
+      "measure": 23,
+      "note": "A5",
+      "live_cents": -9,
+      "server_cents": 23.6,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 161,
+      "measure": 39,
+      "note": "A4",
+      "live_cents": -43,
+      "server_cents": 2.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 163,
+      "measure": 39,
+      "note": "C5",
+      "live_cents": -91,
+      "server_cents": 10,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   }
+  }
+ },
+ {
+  "run": "minuet-offset80",
+  "server": "minuet-a442",
+  "label": "Minuet — player enters 80 ms late",
+  "a4": {
+   "live": 442,
+   "server": 442
+  },
+  "liveScores": {
+   "overall": 84.5,
+   "pitch": 75,
+   "rhythm": 96.1
+  },
+  "sections": {
+   "click": {
+    "serverScores": {
+     "overall": 90.3,
+     "pitch": 85.1,
+     "rhythm": 95.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 165
+    },
+    "heard": {
+     "live": 165,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": -1.7799999999999996,
+     "medianAbsDiff": 8.3,
+     "within5": 59,
+     "within10": 98,
+     "within15": 116,
+     "n": 165,
+     "correlation": 0.296519286946028
+    },
+    "grades": {
+     "same": 101,
+     "opposite": 12,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 89,
+       "yellow": 11,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 37,
+       "yellow": 11,
+       "red": 1,
+       "missing": 0
+      },
+      "red": {
+       "green": 12,
+       "yellow": 3,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 2,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 154,
+     "liveTimed": 159,
+     "serverTimed": 161,
+     "liveMean": 10.577922077922079,
+     "serverMean": -43.70584415584415,
+     "meanDiff": 54.28376623376624,
+     "medianAbsDiff": 60.85,
+     "correlation": 0.4044712939944159,
+     "onBeat": {
+      "n": 104,
+      "live": 4.461538461538462,
+      "server": -43.125961538461524
+     },
+     "offBeat": {
+      "n": 50,
+      "live": 23.3,
+      "server": -44.912
+     }
+    },
+    "analysis": {
+     "tendency": [
+      5.5,
+      7.5
+     ],
+     "sharp": [
+      43,
+      28
+     ],
+     "flat": [
+      21,
+      0
+     ],
+     "timingTendency": [
+      11.5,
+      -42.8
+     ],
+     "steadiness": [
+      4.8,
+      0.8
+     ],
+     "vibratoRate": [
+      5.05,
+      5.4
+     ],
+     "vibratoExtent": [
+      18.8,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.44,
+      0.44
+     ],
+     "dynamicRange": [
+      9.9,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       39,
+       15,
+       21
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -16,
+      "server_cents": 16.6,
+      "live_grade": "yellow",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 14,
+      "measure": 3,
+      "note": "F#5",
+      "live_cents": -32,
+      "server_cents": 2.6,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 30,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": -31,
+      "server_cents": -3.6,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 36,
+      "measure": 9,
+      "note": "A4",
+      "live_cents": 50,
+      "server_cents": 0.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 51,
+      "measure": 13,
+      "note": "D5",
+      "live_cents": 60,
+      "server_cents": 13.9,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 88,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -68,
+      "server_cents": 2.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 61,
+      "measure": 15,
+      "note": "B4",
+      "live_cents": -80,
+      "server_cents": 13.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 67,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": -26,
+      "server_cents": 1.3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 69,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": 57,
+      "server_cents": 0.7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 72,
+      "measure": 18,
+      "note": "G4",
+      "live_cents": -16,
+      "server_cents": 10,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 85,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 41,
+      "server_cents": 7.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 86,
+      "measure": 21,
+      "note": "E5",
+      "live_cents": 32,
+      "server_cents": 4.8,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 87,
+      "measure": 21,
+      "note": "G5",
+      "live_cents": -22,
+      "server_cents": 9.4,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 45,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 94,
+      "measure": 23,
+      "note": "G5",
+      "live_cents": -33,
+      "server_cents": 17.9,
+      "live_grade": "yellow",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 119,
+      "measure": 28,
+      "note": "F#4",
+      "live_cents": -3,
+      "server_cents": 30,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 129,
+      "measure": 31,
+      "note": "C5",
+      "live_cents": 31,
+      "server_cents": 3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 134,
+      "measure": 33,
+      "note": "B4",
+      "live_cents": -33,
+      "server_cents": 11.4,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 161,
+      "measure": 39,
+      "note": "A4",
+      "live_cents": -47,
+      "server_cents": 2.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 163,
+      "measure": 39,
+      "note": "C5",
+      "live_cents": -122,
+      "server_cents": 10,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   },
+   "auto": {
+    "serverScores": {
+     "overall": 89.3,
+     "pitch": 85.1,
+     "rhythm": 93.5,
+     "tempo_bpm": 120.3,
+     "timing_bpm": 120.3
+    },
+    "notes": {
+     "live": 167,
+     "server": 167,
+     "paired": 167,
+     "bothHeard": 165
+    },
+    "heard": {
+     "live": 165,
+     "server": 167
+    },
+    "cents": {
+     "meanDiff": -1.7799999999999996,
+     "medianAbsDiff": 8.3,
+     "within5": 59,
+     "within10": 98,
+     "within15": 116,
+     "n": 165,
+     "correlation": 0.296519286946028
+    },
+    "grades": {
+     "same": 101,
+     "opposite": 12,
+     "paired": 167,
+     "matrix": {
+      "green": {
+       "green": 89,
+       "yellow": 11,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 37,
+       "yellow": 11,
+       "red": 1,
+       "missing": 0
+      },
+      "red": {
+       "green": 12,
+       "yellow": 3,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 2,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 154,
+     "liveTimed": 159,
+     "serverTimed": 161,
+     "liveMean": 10.577922077922079,
+     "serverMean": 28.581818181818186,
+     "meanDiff": -18.003896103896096,
+     "medianAbsDiff": 43.05,
+     "correlation": 0.2126597206807415,
+     "onBeat": {
+      "n": 104,
+      "live": 4.461538461538462,
+      "server": 30.003846153846155
+     },
+     "offBeat": {
+      "n": 50,
+      "live": 23.3,
+      "server": 25.623999999999995
+     }
+    },
+    "analysis": {
+     "tendency": [
+      5.5,
+      7.5
+     ],
+     "sharp": [
+      43,
+      28
+     ],
+     "flat": [
+      21,
+      0
+     ],
+     "timingTendency": [
+      11.5,
+      29.7
+     ],
+     "steadiness": [
+      4.8,
+      0.8
+     ],
+     "vibratoRate": [
+      5.05,
+      5.4
+     ],
+     "vibratoExtent": [
+      18.8,
+      19.5
+     ],
+     "vibratoCoverage": [
+      0.44,
+      0.44
+     ],
+     "dynamicRange": [
+      9.9,
+      20.2
+     ],
+     "weakestMeasures": [
+      [
+       39,
+       15,
+       21
+      ],
+      [
+       7,
+       39,
+       28
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 21,
+       "scoop_up": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 0,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -16,
+      "server_cents": 16.6,
+      "live_grade": "yellow",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 14,
+      "measure": 3,
+      "note": "F#5",
+      "live_cents": -32,
+      "server_cents": 2.6,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 30,
+      "measure": 7,
+      "note": "C5",
+      "live_cents": -31,
+      "server_cents": -3.6,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 36,
+      "measure": 9,
+      "note": "A4",
+      "live_cents": 50,
+      "server_cents": 0.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 51,
+      "measure": 13,
+      "note": "D5",
+      "live_cents": 60,
+      "server_cents": 13.9,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 56,
+      "measure": 14,
+      "note": "C5",
+      "live_cents": 88,
+      "server_cents": 5,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 60,
+      "measure": 15,
+      "note": "A4",
+      "live_cents": -68,
+      "server_cents": 2.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 61,
+      "measure": 15,
+      "note": "B4",
+      "live_cents": -80,
+      "server_cents": 13.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 67,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": -26,
+      "server_cents": 1.3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 69,
+      "measure": 17,
+      "note": "A4",
+      "live_cents": 57,
+      "server_cents": 0.7,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 72,
+      "measure": 18,
+      "note": "G4",
+      "live_cents": -16,
+      "server_cents": 10,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 85,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 41,
+      "server_cents": 7.8,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 86,
+      "measure": 21,
+      "note": "E5",
+      "live_cents": 32,
+      "server_cents": 4.8,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 87,
+      "measure": 21,
+      "note": "G5",
+      "live_cents": -22,
+      "server_cents": 9.4,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 88,
+      "measure": 21,
+      "note": "F#5",
+      "live_cents": 45,
+      "server_cents": 8.6,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 94,
+      "measure": 23,
+      "note": "G5",
+      "live_cents": -33,
+      "server_cents": 17.9,
+      "live_grade": "yellow",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 119,
+      "measure": 28,
+      "note": "F#4",
+      "live_cents": -3,
+      "server_cents": 30,
+      "live_grade": "green",
+      "server_grade": "yellow",
+      "server_octave_off": 0
+     },
+     {
+      "index": 129,
+      "measure": 31,
+      "note": "C5",
+      "live_cents": 31,
+      "server_cents": 3,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 134,
+      "measure": 33,
+      "note": "B4",
+      "live_cents": -33,
+      "server_cents": 11.4,
+      "live_grade": "yellow",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 161,
+      "measure": 39,
+      "note": "A4",
+      "live_cents": -47,
+      "server_cents": 2.3,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     },
+     {
+      "index": 163,
+      "measure": 39,
+      "note": "C5",
+      "live_cents": -122,
+      "server_cents": 10,
+      "live_grade": "red",
+      "server_grade": "green",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   }
+  }
+ },
+ {
+  "run": "fx-int-clean",
+  "server": "val_int_clean",
+  "label": "D major scale, in tune",
+  "intent": "Played as in tune as possible: both engines should read small deviations and no systematic lean.",
+  "a4": {
+   "live": 442,
+   "server": 442
+  },
+  "liveScores": {
+   "overall": 80,
+   "pitch": 92.8,
+   "rhythm": 67.2
+  },
+  "sections": {
+   "click": {
+    "serverScores": {
+     "overall": 80.9,
+     "pitch": 92.3,
+     "rhythm": 69.6,
+     "tempo_bpm": 60.1,
+     "timing_bpm": 60
+    },
+    "notes": {
+     "live": 16,
+     "server": 16,
+     "paired": 16,
+     "bothHeard": 15
+    },
+    "heard": {
+     "live": 15,
+     "server": 16
+    },
+    "cents": {
+     "meanDiff": -0.58,
+     "medianAbsDiff": 0.8000000000000007,
+     "within5": 15,
+     "within10": 15,
+     "within15": 15,
+     "n": 15,
+     "correlation": 0.9671115878841207
+    },
+    "grades": {
+     "same": 15,
+     "opposite": 0,
+     "paired": 16,
+     "matrix": {
+      "green": {
+       "green": 15,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "missing": {
+       "green": 1,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 14,
+     "liveTimed": 15,
+     "serverTimed": 14,
+     "liveMean": 112.64285714285714,
+     "serverMean": 104.00714285714285,
+     "meanDiff": 8.635714285714288,
+     "medianAbsDiff": 16,
+     "correlation": 0.8969595301604508,
+     "onBeat": {
+      "n": 14,
+      "live": 112.64285714285714,
+      "server": 104.00714285714285
+     },
+     "offBeat": {
+      "n": 0,
+      "live": null,
+      "server": null
+     }
+    },
+    "analysis": {
+     "tendency": [
+      1.2,
+      1.8
+     ],
+     "sharp": [
+      0,
+      0
+     ],
+     "flat": [
+      0,
+      0
+     ],
+     "timingTendency": [
+      113.8,
+      104
+     ],
+     "steadiness": [
+      1.9,
+      0.8
+     ],
+     "vibratoRate": [
+      null,
+      6.54
+     ],
+     "vibratoExtent": [
+      null,
+      9.1
+     ],
+     "vibratoCoverage": [
+      0.07,
+      0.07
+     ],
+     "dynamicRange": [
+      11.4,
+      11.4
+     ],
+     "weakestMeasures": [
+      [],
+      []
+     ],
+     "gestures": [
+      null,
+      null
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [],
+    "chordNotes": []
+   },
+   "auto": {
+    "serverScores": {
+     "overall": 78.4,
+     "pitch": 92.3,
+     "rhythm": 64.4,
+     "tempo_bpm": 60.1,
+     "timing_bpm": 60.1
+    },
+    "notes": {
+     "live": 16,
+     "server": 16,
+     "paired": 16,
+     "bothHeard": 15
+    },
+    "heard": {
+     "live": 15,
+     "server": 16
+    },
+    "cents": {
+     "meanDiff": -0.58,
+     "medianAbsDiff": 0.8000000000000007,
+     "within5": 15,
+     "within10": 15,
+     "within15": 15,
+     "n": 15,
+     "correlation": 0.9671115878841207
+    },
+    "grades": {
+     "same": 15,
+     "opposite": 0,
+     "paired": 16,
+     "matrix": {
+      "green": {
+       "green": 15,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "missing": {
+       "green": 1,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 14,
+     "liveTimed": 15,
+     "serverTimed": 14,
+     "liveMean": 112.64285714285714,
+     "serverMean": 115.15714285714283,
+     "meanDiff": -2.5142857142857165,
+     "medianAbsDiff": 14.950000000000003,
+     "correlation": 0.8937604027251016,
+     "onBeat": {
+      "n": 14,
+      "live": 112.64285714285714,
+      "server": 115.15714285714283
+     },
+     "offBeat": {
+      "n": 0,
+      "live": null,
+      "server": null
+     }
+    },
+    "analysis": {
+     "tendency": [
+      1.2,
+      1.8
+     ],
+     "sharp": [
+      0,
+      0
+     ],
+     "flat": [
+      0,
+      0
+     ],
+     "timingTendency": [
+      113.8,
+      115.2
+     ],
+     "steadiness": [
+      1.9,
+      0.8
+     ],
+     "vibratoRate": [
+      null,
+      6.54
+     ],
+     "vibratoExtent": [
+      null,
+      9.1
+     ],
+     "vibratoCoverage": [
+      0.07,
+      0.07
+     ],
+     "dynamicRange": [
+      11.4,
+      11.4
+     ],
+     "weakestMeasures": [
+      [],
+      []
+     ],
+     "gestures": [
+      null,
+      null
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [],
+    "chordNotes": []
+   }
+  }
+ },
+ {
+  "run": "fx-int-sharp3",
+  "server": "val_int_sharp3",
+  "label": "D major scale, F♯ sharp",
+  "intent": "Every F♯ deliberately ~50¢ sharp, everything else in tune: the F♯s should be the flagged notes.",
+  "a4": {
+   "live": 442,
+   "server": 442
+  },
+  "liveScores": {
+   "overall": 88.5,
+   "pitch": 79.4,
+   "rhythm": 97.5
+  },
+  "sections": {
+   "click": {
+    "serverScores": {
+     "overall": 86,
+     "pitch": 77.9,
+     "rhythm": 94.1,
+     "tempo_bpm": 60.1,
+     "timing_bpm": 60
+    },
+    "notes": {
+     "live": 16,
+     "server": 16,
+     "paired": 16,
+     "bothHeard": 15
+    },
+    "heard": {
+     "live": 15,
+     "server": 16
+    },
+    "cents": {
+     "meanDiff": 3.0533333333333337,
+     "medianAbsDiff": 1.2999999999999998,
+     "within5": 12,
+     "within10": 14,
+     "within15": 14,
+     "n": 15,
+     "correlation": 0.9197904673183669
+    },
+    "grades": {
+     "same": 14,
+     "opposite": 1,
+     "paired": 16,
+     "matrix": {
+      "green": {
+       "green": 9,
+       "yellow": 0,
+       "red": 1,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 0,
+       "yellow": 3,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 0,
+       "yellow": 0,
+       "red": 2,
+       "missing": 0
+      },
+      "missing": {
+       "green": 1,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 13,
+     "liveTimed": 15,
+     "serverTimed": 13,
+     "liveMean": 5.384615384615385,
+     "serverMean": -39.8,
+     "meanDiff": 45.184615384615384,
+     "medianAbsDiff": 38,
+     "correlation": 0.5883430612154972,
+     "onBeat": {
+      "n": 13,
+      "live": 5.384615384615385,
+      "server": -39.8
+     },
+     "offBeat": {
+      "n": 0,
+      "live": null,
+      "server": null
+     }
+    },
+    "analysis": {
+     "tendency": [
+      7.1,
+      4.1
+     ],
+     "sharp": [
+      4,
+      4
+     ],
+     "flat": [
+      1,
+      2
+     ],
+     "timingTendency": [
+      10.1,
+      -39.8
+     ],
+     "steadiness": [
+      1.7,
+      0.9
+     ],
+     "vibratoRate": [
+      null,
+      null
+     ],
+     "vibratoExtent": [
+      null,
+      null
+     ],
+     "vibratoCoverage": [
+      0,
+      0
+     ],
+     "dynamicRange": [
+      9.4,
+      8.5
+     ],
+     "weakestMeasures": [
+      [
+       4,
+       1
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 3,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -10,
+      "server_cents": -39,
+      "live_grade": "green",
+      "server_grade": "red",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   },
+   "auto": {
+    "serverScores": {
+     "overall": 87.1,
+     "pitch": 77.9,
+     "rhythm": 96.2,
+     "tempo_bpm": 60.1,
+     "timing_bpm": 60.1
+    },
+    "notes": {
+     "live": 16,
+     "server": 16,
+     "paired": 16,
+     "bothHeard": 15
+    },
+    "heard": {
+     "live": 15,
+     "server": 16
+    },
+    "cents": {
+     "meanDiff": 3.0533333333333337,
+     "medianAbsDiff": 1.2999999999999998,
+     "within5": 12,
+     "within10": 14,
+     "within15": 14,
+     "n": 15,
+     "correlation": 0.9197904673183669
+    },
+    "grades": {
+     "same": 14,
+     "opposite": 1,
+     "paired": 16,
+     "matrix": {
+      "green": {
+       "green": 9,
+       "yellow": 0,
+       "red": 1,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 0,
+       "yellow": 3,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 0,
+       "yellow": 0,
+       "red": 2,
+       "missing": 0
+      },
+      "missing": {
+       "green": 1,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 13,
+     "liveTimed": 15,
+     "serverTimed": 13,
+     "liveMean": 5.384615384615385,
+     "serverMean": -28.27692307692307,
+     "meanDiff": 33.661538461538456,
+     "medianAbsDiff": 29.4,
+     "correlation": 0.6222221669295892,
+     "onBeat": {
+      "n": 13,
+      "live": 5.384615384615385,
+      "server": -28.27692307692307
+     },
+     "offBeat": {
+      "n": 0,
+      "live": null,
+      "server": null
+     }
+    },
+    "analysis": {
+     "tendency": [
+      7.1,
+      4.1
+     ],
+     "sharp": [
+      4,
+      4
+     ],
+     "flat": [
+      1,
+      2
+     ],
+     "timingTendency": [
+      10.1,
+      -28.3
+     ],
+     "steadiness": [
+      1.7,
+      0.9
+     ],
+     "vibratoRate": [
+      null,
+      null
+     ],
+     "vibratoExtent": [
+      null,
+      null
+     ],
+     "vibratoCoverage": [
+      0,
+      0
+     ],
+     "dynamicRange": [
+      9.4,
+      8.5
+     ],
+     "weakestMeasures": [
+      [
+       4,
+       1
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     "gestures": [
+      null,
+      {
+       "scoop_down": 1
+      }
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [
+     {
+      "index": 3,
+      "measure": 1,
+      "note": "G4",
+      "live_cents": -10,
+      "server_cents": -39,
+      "live_grade": "green",
+      "server_grade": "red",
+      "server_octave_off": 0
+     }
+    ],
+    "chordNotes": []
+   }
+  }
+ },
+ {
+  "run": "fx-notes-wrong",
+  "server": "val_notes_wrong",
+  "label": "Twinkle, one wrong note",
+  "intent": "The 2nd note of bar 2 replaced by the note a whole step higher (≈ +200¢): that one note should be red or missing.",
+  "a4": {
+   "live": 442,
+   "server": 442
+  },
+  "liveScores": {
+   "overall": 81.9,
+   "pitch": 84.3,
+   "rhythm": 79.4
+  },
+  "sections": {
+   "click": {
+    "serverScores": {
+     "overall": 86.8,
+     "pitch": 83.8,
+     "rhythm": 89.8,
+     "tempo_bpm": 80.2,
+     "timing_bpm": 80
+    },
+    "notes": {
+     "live": 14,
+     "server": 14,
+     "paired": 14,
+     "bothHeard": 14
+    },
+    "heard": {
+     "live": 14,
+     "server": 14
+    },
+    "cents": {
+     "meanDiff": -0.02142857142857229,
+     "medianAbsDiff": 0.5499999999999998,
+     "within5": 14,
+     "within10": 14,
+     "within15": 14,
+     "n": 14,
+     "correlation": 0.9998749447266394
+    },
+    "grades": {
+     "same": 14,
+     "opposite": 0,
+     "paired": 14,
+     "matrix": {
+      "green": {
+       "green": 12,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 0,
+       "yellow": 1,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 0,
+       "yellow": 0,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 10,
+     "liveTimed": 10,
+     "serverTimed": 14,
+     "liveMean": 49.6,
+     "serverMean": -68.79,
+     "meanDiff": 118.39000000000001,
+     "medianAbsDiff": 94.80000000000001,
+     "correlation": 0.07238073610009153,
+     "onBeat": {
+      "n": 10,
+      "live": 49.6,
+      "server": -68.79
+     },
+     "offBeat": {
+      "n": 0,
+      "live": null,
+      "server": null
+     }
+    },
+    "analysis": {
+     "tendency": [
+      18.5,
+      18.5
+     ],
+     "sharp": [
+      2,
+      2
+     ],
+     "flat": [
+      0,
+      0
+     ],
+     "timingTendency": [
+      49.6,
+      -53.8
+     ],
+     "steadiness": [
+      0.9,
+      0.6
+     ],
+     "vibratoRate": [
+      null,
+      null
+     ],
+     "vibratoExtent": [
+      null,
+      null
+     ],
+     "vibratoCoverage": [
+      0,
+      0
+     ],
+     "dynamicRange": [
+      7.7,
+      8.5
+     ],
+     "weakestMeasures": [
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "gestures": [
+      null,
+      null
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [],
+    "chordNotes": []
+   },
+   "auto": {
+    "serverScores": {
+     "overall": 88.4,
+     "pitch": 83.8,
+     "rhythm": 92.9,
+     "tempo_bpm": 80.2,
+     "timing_bpm": 80.2
+    },
+    "notes": {
+     "live": 14,
+     "server": 14,
+     "paired": 14,
+     "bothHeard": 14
+    },
+    "heard": {
+     "live": 14,
+     "server": 14
+    },
+    "cents": {
+     "meanDiff": -0.02142857142857229,
+     "medianAbsDiff": 0.5499999999999998,
+     "within5": 14,
+     "within10": 14,
+     "within15": 14,
+     "n": 14,
+     "correlation": 0.9998749447266394
+    },
+    "grades": {
+     "same": 14,
+     "opposite": 0,
+     "paired": 14,
+     "matrix": {
+      "green": {
+       "green": 12,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 0,
+       "yellow": 1,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 0,
+       "yellow": 0,
+       "red": 1,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 10,
+     "liveTimed": 10,
+     "serverTimed": 14,
+     "liveMean": 49.6,
+     "serverMean": -55.33,
+     "meanDiff": 104.92999999999999,
+     "medianAbsDiff": 79.35,
+     "correlation": 0.1019815545083471,
+     "onBeat": {
+      "n": 10,
+      "live": 49.6,
+      "server": -55.33
+     },
+     "offBeat": {
+      "n": 0,
+      "live": null,
+      "server": null
+     }
+    },
+    "analysis": {
+     "tendency": [
+      18.5,
+      18.5
+     ],
+     "sharp": [
+      2,
+      2
+     ],
+     "flat": [
+      0,
+      0
+     ],
+     "timingTendency": [
+      49.6,
+      -40.7
+     ],
+     "steadiness": [
+      0.9,
+      0.6
+     ],
+     "vibratoRate": [
+      null,
+      null
+     ],
+     "vibratoExtent": [
+      null,
+      null
+     ],
+     "vibratoCoverage": [
+      0,
+      0
+     ],
+     "dynamicRange": [
+      7.7,
+      8.5
+     ],
+     "weakestMeasures": [
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "gestures": [
+      null,
+      null
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [],
+    "chordNotes": []
+   }
+  }
+ },
+ {
+  "run": "fx-notes-octaveslip",
+  "server": "val_notes_octaveslip",
+  "label": "Twinkle, one octave slip",
+  "intent": "One note played an octave out: the server has an octave flag; the live engine compares pitch class and is expected to read it as in tune.",
+  "a4": {
+   "live": 442,
+   "server": 442
+  },
+  "liveScores": {
+   "overall": 82.1,
+   "pitch": 90.5,
+   "rhythm": 73.6
+  },
+  "sections": {
+   "click": {
+    "serverScores": {
+     "overall": 90.1,
+     "pitch": 90.9,
+     "rhythm": 89.2,
+     "tempo_bpm": 80.7,
+     "timing_bpm": 80
+    },
+    "notes": {
+     "live": 14,
+     "server": 14,
+     "paired": 14,
+     "bothHeard": 14
+    },
+    "heard": {
+     "live": 14,
+     "server": 14
+    },
+    "cents": {
+     "meanDiff": 0.05000000000000003,
+     "medianAbsDiff": 0.6499999999999998,
+     "within5": 14,
+     "within10": 14,
+     "within15": 14,
+     "n": 14,
+     "correlation": 0.9768054251989113
+    },
+    "grades": {
+     "same": 14,
+     "opposite": 0,
+     "paired": 14,
+     "matrix": {
+      "green": {
+       "green": 14,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 10,
+     "liveTimed": 11,
+     "serverTimed": 13,
+     "liveMean": 64.8,
+     "serverMean": -32.739999999999995,
+     "meanDiff": 97.54,
+     "medianAbsDiff": 47.65,
+     "correlation": 0.21720476733940075,
+     "onBeat": {
+      "n": 10,
+      "live": 64.8,
+      "server": -32.739999999999995
+     },
+     "offBeat": {
+      "n": 0,
+      "live": null,
+      "server": null
+     }
+    },
+    "analysis": {
+     "tendency": [
+      -2,
+      -2
+     ],
+     "sharp": [
+      0,
+      0
+     ],
+     "flat": [
+      0,
+      0
+     ],
+     "timingTendency": [
+      79.8,
+      -38.6
+     ],
+     "steadiness": [
+      0.8,
+      0.5
+     ],
+     "vibratoRate": [
+      null,
+      null
+     ],
+     "vibratoExtent": [
+      null,
+      null
+     ],
+     "vibratoCoverage": [
+      0,
+      0
+     ],
+     "dynamicRange": [
+      8,
+      8.4
+     ],
+     "weakestMeasures": [
+      [
+       3
+      ],
+      []
+     ],
+     "gestures": [
+      null,
+      null
+     ],
+     "octaveErrors": [
+      null,
+      1
+     ]
+    },
+    "disagreements": [],
+    "chordNotes": []
+   },
+   "auto": {
+    "serverScores": {
+     "overall": 92.8,
+     "pitch": 90.9,
+     "rhythm": 94.7,
+     "tempo_bpm": 80.7,
+     "timing_bpm": 80.7
+    },
+    "notes": {
+     "live": 14,
+     "server": 14,
+     "paired": 14,
+     "bothHeard": 14
+    },
+    "heard": {
+     "live": 14,
+     "server": 14
+    },
+    "cents": {
+     "meanDiff": 0.05000000000000003,
+     "medianAbsDiff": 0.6499999999999998,
+     "within5": 14,
+     "within10": 14,
+     "within15": 14,
+     "n": 14,
+     "correlation": 0.9768054251989113
+    },
+    "grades": {
+     "same": 14,
+     "opposite": 0,
+     "paired": 14,
+     "matrix": {
+      "green": {
+       "green": 14,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 10,
+     "liveTimed": 11,
+     "serverTimed": 13,
+     "liveMean": 64.8,
+     "serverMean": 18.67,
+     "meanDiff": 46.129999999999995,
+     "medianAbsDiff": 32.8,
+     "correlation": 0.3037790400776432,
+     "onBeat": {
+      "n": 10,
+      "live": 64.8,
+      "server": 18.67
+     },
+     "offBeat": {
+      "n": 0,
+      "live": null,
+      "server": null
+     }
+    },
+    "analysis": {
+     "tendency": [
+      -2,
+      -2
+     ],
+     "sharp": [
+      0,
+      0
+     ],
+     "flat": [
+      0,
+      0
+     ],
+     "timingTendency": [
+      79.8,
+      9.5
+     ],
+     "steadiness": [
+      0.8,
+      0.5
+     ],
+     "vibratoRate": [
+      null,
+      null
+     ],
+     "vibratoExtent": [
+      null,
+      null
+     ],
+     "vibratoCoverage": [
+      0,
+      0
+     ],
+     "dynamicRange": [
+      8,
+      8.4
+     ],
+     "weakestMeasures": [
+      [
+       3
+      ],
+      []
+     ],
+     "gestures": [
+      null,
+      null
+     ],
+     "octaveErrors": [
+      null,
+      1
+     ]
+    },
+    "disagreements": [],
+    "chordNotes": []
+   }
+  }
+ },
+ {
+  "run": "fx-ds-open",
+  "server": "val_ds_open",
+  "label": "Open-string fifths",
+  "intent": "Open strings, in tune: both voices of each double stop should be green.",
+  "a4": {
+   "live": 442,
+   "server": 442
+  },
+  "liveScores": {
+   "overall": 68,
+   "pitch": 99,
+   "rhythm": 37
+  },
+  "sections": {
+   "click": {
+    "serverScores": {
+     "overall": 97,
+     "pitch": 97.4,
+     "rhythm": 96.5,
+     "tempo_bpm": 59.4,
+     "timing_bpm": 60
+    },
+    "notes": {
+     "live": 4,
+     "server": 4,
+     "paired": 4,
+     "bothHeard": 4
+    },
+    "heard": {
+     "live": 4,
+     "server": 4
+    },
+    "cents": {
+     "meanDiff": -0.09999999999999998,
+     "medianAbsDiff": 0.8,
+     "within5": 4,
+     "within10": 4,
+     "within15": 4,
+     "n": 4,
+     "correlation": 0.8893546188475789
+    },
+    "grades": {
+     "same": 4,
+     "opposite": 0,
+     "paired": 4,
+     "matrix": {
+      "green": {
+       "green": 4,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 2,
+     "liveTimed": 4,
+     "serverTimed": 2,
+     "liveMean": 90,
+     "serverMean": 32,
+     "meanDiff": 58,
+     "medianAbsDiff": 58,
+     "correlation": null,
+     "onBeat": {
+      "n": 2,
+      "live": 90,
+      "server": 32
+     },
+     "offBeat": {
+      "n": 0,
+      "live": null,
+      "server": null
+     }
+    },
+    "analysis": {
+     "tendency": [
+      0.6,
+      1.2
+     ],
+     "sharp": [
+      0,
+      0
+     ],
+     "flat": [
+      0,
+      0
+     ],
+     "timingTendency": [
+      337.3,
+      null
+     ],
+     "steadiness": [
+      1.7,
+      0.8
+     ],
+     "vibratoRate": [
+      null,
+      null
+     ],
+     "vibratoExtent": [
+      null,
+      null
+     ],
+     "vibratoCoverage": [
+      0,
+      0
+     ],
+     "dynamicRange": [
+      null,
+      2.9
+     ],
+     "weakestMeasures": [
+      [],
+      []
+     ],
+     "gestures": [
+      null,
+      null
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [],
+    "chordNotes": [
+     {
+      "beat": 0,
+      "live": [
+       {
+        "note": "D4",
+        "cents": 0,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "A4",
+        "cents": -1,
+        "grade": "green",
+        "assumed": false
+       }
+      ],
+      "server": [
+       {
+        "note": "D4",
+        "cents": 0.4,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "A4",
+        "cents": -0.4,
+        "grade": "green",
+        "assumed": false
+       }
+      ]
+     },
+     {
+      "beat": 4,
+      "live": [
+       {
+        "note": "A4",
+        "cents": 0,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "E5",
+        "cents": 4,
+        "grade": "green",
+        "assumed": false
+       }
+      ],
+      "server": [
+       {
+        "note": "A4",
+        "cents": -0.1,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "E5",
+        "cents": 5.2,
+        "grade": "green",
+        "assumed": false
+       }
+      ]
+     },
+     {
+      "beat": 8,
+      "live": [
+       {
+        "note": "D4",
+        "cents": 0,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "A4",
+        "cents": 0,
+        "grade": "green",
+        "assumed": false
+       }
+      ],
+      "server": [
+       {
+        "note": "D4",
+        "cents": -1.2,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "A4",
+        "cents": 0.3,
+        "grade": "green",
+        "assumed": false
+       }
+      ]
+     },
+     {
+      "beat": 12,
+      "live": [
+       {
+        "note": "A4",
+        "cents": 1,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "E5",
+        "cents": 1,
+        "grade": "green",
+        "assumed": false
+       }
+      ],
+      "server": [
+       {
+        "note": "A4",
+        "cents": 2.3,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "E5",
+        "cents": 2.8,
+        "grade": "green",
+        "assumed": false
+       }
+      ]
+     }
+    ]
+   },
+   "auto": {
+    "serverScores": {
+     "overall": 98.7,
+     "pitch": 97.4,
+     "rhythm": 100,
+     "tempo_bpm": 59.4,
+     "timing_bpm": 59.4
+    },
+    "notes": {
+     "live": 4,
+     "server": 4,
+     "paired": 4,
+     "bothHeard": 4
+    },
+    "heard": {
+     "live": 4,
+     "server": 4
+    },
+    "cents": {
+     "meanDiff": -0.09999999999999998,
+     "medianAbsDiff": 0.8,
+     "within5": 4,
+     "within10": 4,
+     "within15": 4,
+     "n": 4,
+     "correlation": 0.8893546188475789
+    },
+    "grades": {
+     "same": 4,
+     "opposite": 0,
+     "paired": 4,
+     "matrix": {
+      "green": {
+       "green": 4,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 2,
+     "liveTimed": 4,
+     "serverTimed": 2,
+     "liveMean": 90,
+     "serverMean": -8.4,
+     "meanDiff": 98.4,
+     "medianAbsDiff": 98.4,
+     "correlation": null,
+     "onBeat": {
+      "n": 2,
+      "live": 90,
+      "server": -8.4
+     },
+     "offBeat": {
+      "n": 0,
+      "live": null,
+      "server": null
+     }
+    },
+    "analysis": {
+     "tendency": [
+      0.6,
+      1.2
+     ],
+     "sharp": [
+      0,
+      0
+     ],
+     "flat": [
+      0,
+      0
+     ],
+     "timingTendency": [
+      337.3,
+      null
+     ],
+     "steadiness": [
+      1.7,
+      0.8
+     ],
+     "vibratoRate": [
+      null,
+      null
+     ],
+     "vibratoExtent": [
+      null,
+      null
+     ],
+     "vibratoCoverage": [
+      0,
+      0
+     ],
+     "dynamicRange": [
+      null,
+      2.9
+     ],
+     "weakestMeasures": [
+      [],
+      []
+     ],
+     "gestures": [
+      null,
+      null
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [],
+    "chordNotes": [
+     {
+      "beat": 0,
+      "live": [
+       {
+        "note": "D4",
+        "cents": 0,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "A4",
+        "cents": -1,
+        "grade": "green",
+        "assumed": false
+       }
+      ],
+      "server": [
+       {
+        "note": "D4",
+        "cents": 0.4,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "A4",
+        "cents": -0.4,
+        "grade": "green",
+        "assumed": false
+       }
+      ]
+     },
+     {
+      "beat": 4,
+      "live": [
+       {
+        "note": "A4",
+        "cents": 0,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "E5",
+        "cents": 4,
+        "grade": "green",
+        "assumed": false
+       }
+      ],
+      "server": [
+       {
+        "note": "A4",
+        "cents": -0.1,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "E5",
+        "cents": 5.2,
+        "grade": "green",
+        "assumed": false
+       }
+      ]
+     },
+     {
+      "beat": 8,
+      "live": [
+       {
+        "note": "D4",
+        "cents": 0,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "A4",
+        "cents": 0,
+        "grade": "green",
+        "assumed": false
+       }
+      ],
+      "server": [
+       {
+        "note": "D4",
+        "cents": -1.2,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "A4",
+        "cents": 0.3,
+        "grade": "green",
+        "assumed": false
+       }
+      ]
+     },
+     {
+      "beat": 12,
+      "live": [
+       {
+        "note": "A4",
+        "cents": 1,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "E5",
+        "cents": 1,
+        "grade": "green",
+        "assumed": false
+       }
+      ],
+      "server": [
+       {
+        "note": "A4",
+        "cents": 2.3,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "E5",
+        "cents": 2.8,
+        "grade": "green",
+        "assumed": false
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "run": "fx-ds-detune",
+  "server": "val_ds_detune",
+  "label": "Sixth with a sharp B",
+  "intent": "The upper B deliberately sharp against the open D: the B voice should be flagged sharp.",
+  "a4": {
+   "live": 442,
+   "server": 442
+  },
+  "liveScores": {
+   "overall": 99.2,
+   "pitch": 98.4,
+   "rhythm": 100
+  },
+  "sections": {
+   "click": {
+    "serverScores": {
+     "overall": 81.7,
+     "pitch": 64.1,
+     "rhythm": 99.2,
+     "tempo_bpm": 60,
+     "timing_bpm": 60
+    },
+    "notes": {
+     "live": 2,
+     "server": 2,
+     "paired": 2,
+     "bothHeard": 2
+    },
+    "heard": {
+     "live": 2,
+     "server": 2
+    },
+    "cents": {
+     "meanDiff": -0.30000000000000004,
+     "medianAbsDiff": 1.3,
+     "within5": 2,
+     "within10": 2,
+     "within15": 2,
+     "n": 2,
+     "correlation": null
+    },
+    "grades": {
+     "same": 2,
+     "opposite": 0,
+     "paired": 2,
+     "matrix": {
+      "green": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 0,
+       "yellow": 0,
+       "red": 2,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 1,
+     "liveTimed": 1,
+     "serverTimed": 2,
+     "liveMean": 29,
+     "serverMean": 0,
+     "meanDiff": 29,
+     "medianAbsDiff": 29,
+     "correlation": null,
+     "onBeat": {
+      "n": 1,
+      "live": 29,
+      "server": 0
+     },
+     "offBeat": {
+      "n": 0,
+      "live": null,
+      "server": null
+     }
+    },
+    "analysis": {
+     "tendency": [
+      19.8,
+      21
+     ],
+     "sharp": [
+      2,
+      2
+     ],
+     "flat": [
+      0,
+      0
+     ],
+     "timingTendency": [
+      null,
+      null
+     ],
+     "steadiness": [
+      1.3,
+      11.5
+     ],
+     "vibratoRate": [
+      null,
+      null
+     ],
+     "vibratoExtent": [
+      null,
+      null
+     ],
+     "vibratoCoverage": [
+      null,
+      0
+     ],
+     "dynamicRange": [
+      null,
+      3.6
+     ],
+     "weakestMeasures": [
+      [],
+      []
+     ],
+     "gestures": [
+      null,
+      null
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [],
+    "chordNotes": [
+     {
+      "beat": 0,
+      "live": [
+       {
+        "note": "D4",
+        "cents": 0,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "B4",
+        "cents": 40,
+        "grade": "red",
+        "assumed": false
+       }
+      ],
+      "server": [
+       {
+        "note": "D4",
+        "cents": -1,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "B4",
+        "cents": 44.8,
+        "grade": "red",
+        "assumed": false
+       }
+      ]
+     },
+     {
+      "beat": 4,
+      "live": [
+       {
+        "note": "D4",
+        "cents": -1,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "B4",
+        "cents": 40,
+        "grade": "red",
+        "assumed": false
+       }
+      ],
+      "server": [
+       {
+        "note": "D4",
+        "cents": 0.6,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "B4",
+        "cents": 39.7,
+        "grade": "red",
+        "assumed": false
+       }
+      ]
+     }
+    ]
+   },
+   "auto": {
+    "serverScores": {
+     "overall": 81.7,
+     "pitch": 64.1,
+     "rhythm": 99.2,
+     "tempo_bpm": 60,
+     "timing_bpm": 60
+    },
+    "notes": {
+     "live": 2,
+     "server": 2,
+     "paired": 2,
+     "bothHeard": 2
+    },
+    "heard": {
+     "live": 2,
+     "server": 2
+    },
+    "cents": {
+     "meanDiff": -0.30000000000000004,
+     "medianAbsDiff": 1.3,
+     "within5": 2,
+     "within10": 2,
+     "within15": 2,
+     "n": 2,
+     "correlation": null
+    },
+    "grades": {
+     "same": 2,
+     "opposite": 0,
+     "paired": 2,
+     "matrix": {
+      "green": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 0,
+       "yellow": 0,
+       "red": 2,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 1,
+     "liveTimed": 1,
+     "serverTimed": 2,
+     "liveMean": 29,
+     "serverMean": 0,
+     "meanDiff": 29,
+     "medianAbsDiff": 29,
+     "correlation": null,
+     "onBeat": {
+      "n": 1,
+      "live": 29,
+      "server": 0
+     },
+     "offBeat": {
+      "n": 0,
+      "live": null,
+      "server": null
+     }
+    },
+    "analysis": {
+     "tendency": [
+      19.8,
+      21
+     ],
+     "sharp": [
+      2,
+      2
+     ],
+     "flat": [
+      0,
+      0
+     ],
+     "timingTendency": [
+      null,
+      null
+     ],
+     "steadiness": [
+      1.3,
+      11.5
+     ],
+     "vibratoRate": [
+      null,
+      null
+     ],
+     "vibratoExtent": [
+      null,
+      null
+     ],
+     "vibratoCoverage": [
+      null,
+      0
+     ],
+     "dynamicRange": [
+      null,
+      3.6
+     ],
+     "weakestMeasures": [
+      [],
+      []
+     ],
+     "gestures": [
+      null,
+      null
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [],
+    "chordNotes": [
+     {
+      "beat": 0,
+      "live": [
+       {
+        "note": "D4",
+        "cents": 0,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "B4",
+        "cents": 40,
+        "grade": "red",
+        "assumed": false
+       }
+      ],
+      "server": [
+       {
+        "note": "D4",
+        "cents": -1,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "B4",
+        "cents": 44.8,
+        "grade": "red",
+        "assumed": false
+       }
+      ]
+     },
+     {
+      "beat": 4,
+      "live": [
+       {
+        "note": "D4",
+        "cents": -1,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "B4",
+        "cents": 40,
+        "grade": "red",
+        "assumed": false
+       }
+      ],
+      "server": [
+       {
+        "note": "D4",
+        "cents": 0.6,
+        "grade": "green",
+        "assumed": false
+       },
+       {
+        "note": "B4",
+        "cents": 39.7,
+        "grade": "red",
+        "assumed": false
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "run": "fx-vib-normal",
+  "server": "val_vib_normal",
+  "label": "Two long notes, normal vibrato",
+  "intent": "Ordinary vibrato on long notes: a rate around 5–7 Hz is expected.",
+  "a4": {
+   "live": 442,
+   "server": 442
+  },
+  "liveScores": {
+   "overall": 79.3,
+   "pitch": 81,
+   "rhythm": 77.5
+  },
+  "sections": {
+   "click": {
+    "serverScores": {
+     "overall": 73.8,
+     "pitch": 77.8,
+     "rhythm": 69.8,
+     "tempo_bpm": 60,
+     "timing_bpm": 60
+    },
+    "notes": {
+     "live": 2,
+     "server": 2,
+     "paired": 2,
+     "bothHeard": 2
+    },
+    "heard": {
+     "live": 2,
+     "server": 2
+    },
+    "cents": {
+     "meanDiff": -1.8499999999999996,
+     "medianAbsDiff": 2.1500000000000004,
+     "within5": 2,
+     "within10": 2,
+     "within15": 2,
+     "n": 2,
+     "correlation": null
+    },
+    "grades": {
+     "same": 2,
+     "opposite": 0,
+     "paired": 2,
+     "matrix": {
+      "green": {
+       "green": 2,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 2,
+     "liveTimed": 2,
+     "serverTimed": 2,
+     "liveMean": 84.5,
+     "serverMean": -63.99999999999999,
+     "meanDiff": 148.5,
+     "medianAbsDiff": 162.2,
+     "correlation": null,
+     "onBeat": {
+      "n": 2,
+      "live": 84.5,
+      "server": -63.99999999999999
+     },
+     "offBeat": {
+      "n": 0,
+      "live": null,
+      "server": null
+     }
+    },
+    "analysis": {
+     "tendency": [
+      11.5,
+      13.3
+     ],
+     "sharp": [
+      0,
+      0
+     ],
+     "flat": [
+      0,
+      0
+     ],
+     "timingTendency": [
+      null,
+      null
+     ],
+     "steadiness": [
+      8.3,
+      3.5
+     ],
+     "vibratoRate": [
+      null,
+      4.66
+     ],
+     "vibratoExtent": [
+      null,
+      33.5
+     ],
+     "vibratoCoverage": [
+      null,
+      1
+     ],
+     "dynamicRange": [
+      null,
+      0.2
+     ],
+     "weakestMeasures": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "gestures": [
+      null,
+      null
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [],
+    "chordNotes": []
+   },
+   "auto": {
+    "serverScores": {
+     "overall": 73.8,
+     "pitch": 77.8,
+     "rhythm": 69.8,
+     "tempo_bpm": 60,
+     "timing_bpm": 60
+    },
+    "notes": {
+     "live": 2,
+     "server": 2,
+     "paired": 2,
+     "bothHeard": 2
+    },
+    "heard": {
+     "live": 2,
+     "server": 2
+    },
+    "cents": {
+     "meanDiff": -1.8499999999999996,
+     "medianAbsDiff": 2.1500000000000004,
+     "within5": 2,
+     "within10": 2,
+     "within15": 2,
+     "n": 2,
+     "correlation": null
+    },
+    "grades": {
+     "same": 2,
+     "opposite": 0,
+     "paired": 2,
+     "matrix": {
+      "green": {
+       "green": 2,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "yellow": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "red": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      },
+      "missing": {
+       "green": 0,
+       "yellow": 0,
+       "red": 0,
+       "missing": 0
+      }
+     }
+    },
+    "timing": {
+     "n": 2,
+     "liveTimed": 2,
+     "serverTimed": 2,
+     "liveMean": 84.5,
+     "serverMean": -63.99999999999999,
+     "meanDiff": 148.5,
+     "medianAbsDiff": 162.2,
+     "correlation": null,
+     "onBeat": {
+      "n": 2,
+      "live": 84.5,
+      "server": -63.99999999999999
+     },
+     "offBeat": {
+      "n": 0,
+      "live": null,
+      "server": null
+     }
+    },
+    "analysis": {
+     "tendency": [
+      11.5,
+      13.3
+     ],
+     "sharp": [
+      0,
+      0
+     ],
+     "flat": [
+      0,
+      0
+     ],
+     "timingTendency": [
+      null,
+      null
+     ],
+     "steadiness": [
+      8.3,
+      3.5
+     ],
+     "vibratoRate": [
+      null,
+      4.66
+     ],
+     "vibratoExtent": [
+      null,
+      33.5
+     ],
+     "vibratoCoverage": [
+      null,
+      1
+     ],
+     "dynamicRange": [
+      null,
+      0.2
+     ],
+     "weakestMeasures": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "gestures": [
+      null,
+      null
+     ],
+     "octaveErrors": [
+      null,
+      0
+     ]
+    },
+    "disagreements": [],
+    "chordNotes": []
+   }
+  }
+ }
+]

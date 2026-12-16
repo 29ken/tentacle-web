@@ -1,0 +1,331 @@
+{
+ "name": "val_ds_detune",
+ "score": "val_ds_detune.musicxml",
+ "take": "val_ds_detune.wav",
+ "a4": 442.0,
+ "auto": {
+  "overall_score": 81.7,
+  "pitch_score": 64.1,
+  "rhythm_score": 99.2,
+  "notes": [
+   {
+    "index": 0,
+    "pitch_name": "D4 + B4",
+    "target_hz": 295.0,
+    "detected_hz": 294.83,
+    "cents_off": -1.0,
+    "grade": "red",
+    "timing_ms_off": 0.0,
+    "confidence": null,
+    "chord_notes": [
+     {
+      "pitch_name": "D4",
+      "target_hz": 295.0,
+      "detected_hz": 294.83,
+      "cents_off": -1.0,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     },
+     {
+      "pitch_name": "B4",
+      "target_hz": 496.13,
+      "detected_hz": 504.27,
+      "cents_off": 44.8,
+      "grade": "red",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     }
+    ],
+    "metrics": {
+     "vibrato_rate_hz": null,
+     "vibrato_extent_cents": null,
+     "vibrato_eligible": true,
+     "steadiness_cents": 21.3,
+     "drift_cents": -12.5,
+     "duration_ms": 4053.3,
+     "loudness_db": -16.289745330810547,
+     "intonation_gesture": null,
+     "gesture_magnitude_cents": null,
+     "onset_cents": null,
+     "body_cents": null
+    },
+    "expressive_bonus": 0.0,
+    "expressive_role": "",
+    "beat_start": 0.0,
+    "duration_beats": 4.0,
+    "measure": 1,
+    "octave_off": 0
+   },
+   {
+    "index": 1,
+    "pitch_name": "D4 + B4",
+    "target_hz": 295.0,
+    "detected_hz": 295.1,
+    "cents_off": 0.6,
+    "grade": "red",
+    "timing_ms_off": 53.3,
+    "confidence": null,
+    "chord_notes": [
+     {
+      "pitch_name": "D4",
+      "target_hz": 295.0,
+      "detected_hz": 295.1,
+      "cents_off": 0.6,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     },
+     {
+      "pitch_name": "B4",
+      "target_hz": 496.13,
+      "detected_hz": 503.25,
+      "cents_off": 39.7,
+      "grade": "red",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     }
+    ],
+    "metrics": {
+     "vibrato_rate_hz": null,
+     "vibrato_extent_cents": null,
+     "vibrato_eligible": true,
+     "steadiness_cents": 1.7,
+     "drift_cents": 7.2,
+     "duration_ms": 4000.0,
+     "loudness_db": -19.89877700805664,
+     "intonation_gesture": null,
+     "gesture_magnitude_cents": null,
+     "onset_cents": null,
+     "body_cents": null
+    },
+    "expressive_bonus": 0.0,
+    "expressive_role": "",
+    "beat_start": 4.0,
+    "duration_beats": 4.0,
+    "measure": 2,
+    "octave_off": 0
+   }
+  ],
+  "analysis": {
+   "detector_engine": "yin",
+   "confidence_calibrated": true,
+   "pitch_tendency_cents": 21.0,
+   "sharp_note_count": 2,
+   "flat_note_count": 0,
+   "timing_tendency_ms": null,
+   "steadiness_cents": 11.5,
+   "vibrato_rate_hz": null,
+   "vibrato_extent_cents": null,
+   "vibrato_coverage": 0.0,
+   "dynamic_range_db": 3.6,
+   "weakest_notes": [
+    {
+     "index": 0,
+     "pitch_name": "D4 + B4",
+     "grade": "red",
+     "cents_off": -1.0
+    },
+    {
+     "index": 1,
+     "pitch_name": "D4 + B4",
+     "grade": "red",
+     "cents_off": 0.6
+    }
+   ],
+   "weakest_measures": [],
+   "gesture_counts": null,
+   "recommendations": [
+    "You tend to play sharp (~+21\u00a2 on average). Practise against a drone and aim a touch lower, especially on rising lines.",
+    "Most sustained notes had little or no vibrato \u2014 add a gentle, even vibrato on held notes for a warmer tone."
+   ]
+  },
+  "timing_bpm": 60.0,
+  "warnings": [],
+  "tempo_bpm": 60.0,
+  "audio_offset_ms": 3786.7,
+  "score_bpm": null,
+  "_score_bpm": 60.0,
+  "_onsets_ms": [
+   0.0,
+   85.3,
+   1546.7,
+   3861.3,
+   4053.3,
+   4234.7,
+   4426.7,
+   4810.7
+  ]
+ },
+ "click": {
+  "overall_score": 81.7,
+  "pitch_score": 64.1,
+  "rhythm_score": 99.2,
+  "notes": [
+   {
+    "index": 0,
+    "pitch_name": "D4 + B4",
+    "target_hz": 295.0,
+    "detected_hz": 294.83,
+    "cents_off": -1.0,
+    "grade": "red",
+    "timing_ms_off": 0.0,
+    "confidence": null,
+    "chord_notes": [
+     {
+      "pitch_name": "D4",
+      "target_hz": 295.0,
+      "detected_hz": 294.83,
+      "cents_off": -1.0,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     },
+     {
+      "pitch_name": "B4",
+      "target_hz": 496.13,
+      "detected_hz": 504.27,
+      "cents_off": 44.8,
+      "grade": "red",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     }
+    ],
+    "metrics": {
+     "vibrato_rate_hz": null,
+     "vibrato_extent_cents": null,
+     "vibrato_eligible": true,
+     "steadiness_cents": 21.3,
+     "drift_cents": -12.5,
+     "duration_ms": 4053.3,
+     "loudness_db": -16.289745330810547,
+     "intonation_gesture": null,
+     "gesture_magnitude_cents": null,
+     "onset_cents": null,
+     "body_cents": null
+    },
+    "expressive_bonus": 0.0,
+    "expressive_role": "",
+    "beat_start": 0.0,
+    "duration_beats": 4.0,
+    "measure": 1,
+    "octave_off": 0
+   },
+   {
+    "index": 1,
+    "pitch_name": "D4 + B4",
+    "target_hz": 295.0,
+    "detected_hz": 295.1,
+    "cents_off": 0.6,
+    "grade": "red",
+    "timing_ms_off": 53.3,
+    "confidence": null,
+    "chord_notes": [
+     {
+      "pitch_name": "D4",
+      "target_hz": 295.0,
+      "detected_hz": 295.1,
+      "cents_off": 0.6,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     },
+     {
+      "pitch_name": "B4",
+      "target_hz": 496.13,
+      "detected_hz": 503.25,
+      "cents_off": 39.7,
+      "grade": "red",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     }
+    ],
+    "metrics": {
+     "vibrato_rate_hz": null,
+     "vibrato_extent_cents": null,
+     "vibrato_eligible": true,
+     "steadiness_cents": 1.7,
+     "drift_cents": 7.2,
+     "duration_ms": 4000.0,
+     "loudness_db": -19.89877700805664,
+     "intonation_gesture": null,
+     "gesture_magnitude_cents": null,
+     "onset_cents": null,
+     "body_cents": null
+    },
+    "expressive_bonus": 0.0,
+    "expressive_role": "",
+    "beat_start": 4.0,
+    "duration_beats": 4.0,
+    "measure": 2,
+    "octave_off": 0
+   }
+  ],
+  "analysis": {
+   "detector_engine": "yin",
+   "confidence_calibrated": true,
+   "pitch_tendency_cents": 21.0,
+   "sharp_note_count": 2,
+   "flat_note_count": 0,
+   "timing_tendency_ms": null,
+   "steadiness_cents": 11.5,
+   "vibrato_rate_hz": null,
+   "vibrato_extent_cents": null,
+   "vibrato_coverage": 0.0,
+   "dynamic_range_db": 3.6,
+   "weakest_notes": [
+    {
+     "index": 0,
+     "pitch_name": "D4 + B4",
+     "grade": "red",
+     "cents_off": -1.0
+    },
+    {
+     "index": 1,
+     "pitch_name": "D4 + B4",
+     "grade": "red",
+     "cents_off": 0.6
+    }
+   ],
+   "weakest_measures": [],
+   "gesture_counts": null,
+   "recommendations": [
+    "You tend to play sharp (~+21\u00a2 on average). Practise against a drone and aim a touch lower, especially on rising lines.",
+    "Most sustained notes had little or no vibrato \u2014 add a gentle, even vibrato on held notes for a warmer tone."
+   ]
+  },
+  "timing_bpm": 60.0,
+  "warnings": [],
+  "tempo_bpm": 60.0,
+  "audio_offset_ms": 3786.7,
+  "score_bpm": null,
+  "_score_bpm": 60.0,
+  "_onsets_ms": [
+   0.0,
+   85.3,
+   1546.7,
+   3861.3,
+   4053.3,
+   4234.7,
+   4426.7,
+   4810.7
+  ]
+ },
+ "first_onset_ms_in_file": 3786.7
+}

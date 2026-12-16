@@ -1,0 +1,1153 @@
+/* ============================================================================
+   SKINS — shared chrome for the identity UIs
+   ----------------------------------------------------------------------------
+   Active whenever <html> carries data-skin (deep —
+   classic sets NO attribute, so nothing here can touch the shipped UI). Each
+   identity's skins/<id>.css declares the design tokens (light + dark) and its
+   atmosphere; THIS file is the shared structure they all wear:
+
+     · re-registered type (working sans + ceremonial serif) and rounder shapes
+     · glow instead of shadow — depth comes from light, not lift
+     · an icon-only tab bar, a glassy floating session pill
+     · the hero home (.sk-home) and the full-screen overlay shell
+       (.sk-collection, worn by "Your Inky")
+
+   Loaded on demand (skins/deepStyles.ts) once the Deep is chosen, after
+   styles.css, so equal-specificity overrides win by source order. Because it
+   arrives only for the Deep, nothing the classic skin needs may live here — the
+   Settings picker that chooses a skin is in styles.css for exactly that reason.
+   Everything colors through tokens; the --sk-* hooks used by the hero art get
+   safe fallbacks here so a skin can't render holes.
+   ========================================================================== */
+
+/* ---- 1. Re-registers: the new UI reads as a different app ---------------- */
+
+html[data-skin] {
+  /* Text is the app-wide face (styles.css --font-text); only the wordmark
+     differs — the skin's serif. */
+  --font-brand: "Instrument Serif", Georgia, serif;
+
+  /* Softer, larger shape scale. */
+  --shape-xs: 8px;
+  --shape-s: 12px;
+  --shape-m: 16px;
+  --shape-l: 24px;
+  --shape-xl: 28px;
+
+  /* Depth = glow. Skins tint --glow-hero; these stay structural. */
+  --elev-1: 0 0 0 1px color-mix(in srgb, var(--md-outline-variant) 55%, transparent),
+    0 8px 30px -18px var(--glow-hero);
+  --elev-2: 0 0 0 1px color-mix(in srgb, var(--md-outline-variant) 70%, transparent),
+    0 14px 44px -18px var(--glow-hero);
+
+  /* --sk-* fallbacks (each skin overrides with its own hues). */
+  --sk-hero-hi: color-mix(in srgb, #ffffff 85%, var(--accent));
+  --sk-hero-core: color-mix(in srgb, var(--accent) 45%, var(--md-surface-container-highest));
+  --sk-hero-lo: color-mix(in srgb, var(--accent) 25%, var(--md-surface));
+  --sk-hero-glow: var(--accent);
+  --sk-iris-a: var(--accent);
+  --sk-iris-b: color-mix(in srgb, var(--accent) 50%, #ffffff);
+  --sk-iris-c: var(--md-on-surface-variant);
+}
+
+/* The classic parchment grain and the light-mode white page tabs are classic's
+   air — the identities bring their own. */
+html[data-skin] body::before {
+  display: none;
+}
+html[data-skin] .app-shell.shell-community,
+html[data-skin] .app-shell.shell-library,
+html[data-skin] .app-shell.shell-account {
+  background: var(--md-surface);
+}
+
+/* ---- 2. Tab bar → icon-only ----------------------------------------------
+   THE DEEP OPTS OUT (`:not([data-skin="deep"])` on every rule here): Ken's call
+   is that the Deep wears the *shipped* tab bar — labels, the M3 pill, the raised
+   Karaoke disc, classic's spacing — and changes nothing but the palette, which
+   its tokens already do. Excluding it beats re-stating classic's values in
+   deep.css: there's nothing to keep in sync when the shipped bar changes.
+   ------------------------------------------------------------------------- */
+
+html[data-skin]:not([data-skin="deep"]) .bottom-nav {
+  gap: 6px;
+  padding-top: 10px;
+  background: color-mix(in srgb, var(--md-surface) 82%, transparent);
+  /* Color only (not border-top): the ≥700px floating dock draws a FULL border,
+     and recoloring one side would leave a seam at the pill's rounded corners. */
+  border-color: color-mix(in srgb, var(--md-outline-variant) 40%, transparent);
+  box-shadow: none;
+}
+
+/* Labels leave the eye but stay in the accessibility tree. */
+html[data-skin]:not([data-skin="deep"]) .bottom-nav-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+html[data-skin]:not([data-skin="deep"]) .bottom-nav-item {
+  color: color-mix(in srgb, var(--md-on-surface) 42%, transparent);
+}
+html[data-skin]:not([data-skin="deep"]) .bottom-nav-item .bottom-nav-icon {
+  background: none;
+  width: 40px;
+  height: 40px;
+}
+html[data-skin]:not([data-skin="deep"]) .bottom-nav-item.active {
+  color: var(--md-on-surface);
+}
+html[data-skin]:not([data-skin="deep"]) .bottom-nav-item.active .bottom-nav-icon {
+  background: none;
+  color: var(--md-on-surface);
+  filter: drop-shadow(0 0 10px var(--glow-hero));
+}
+
+/* The raised center tab flattens — every destination is equal in this world. */
+html[data-skin]:not([data-skin="deep"]) .bottom-nav-primary .bottom-nav-icon {
+  width: 40px;
+  height: 40px;
+  margin-top: 0;
+  margin-bottom: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  box-shadow: none;
+}
+html[data-skin]:not([data-skin="deep"]) .bottom-nav-primary .bottom-nav-icon svg {
+  width: 26px;
+  height: 26px;
+}
+html[data-skin]:not([data-skin="deep"]) .bottom-nav-primary.active .bottom-nav-icon {
+  background: none;
+  color: var(--md-on-surface);
+}
+
+/* ---- 3. Studio session → floating glass pill ----------------------------- */
+
+html[data-skin] .studio-minibar {
+  width: auto;
+  min-width: 230px;
+  max-width: calc(100% - 32px);
+  margin: 0 auto 12px;
+  padding: 12px 20px;
+  border-radius: var(--shape-full);
+  background: color-mix(in srgb, var(--md-surface-container-high) 72%, transparent);
+  color: var(--md-on-surface);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--md-outline-variant) 60%, transparent),
+    0 12px 36px -14px var(--glow-hero);
+}
+
+/* ---- 4. Panels, pills, segments ------------------------------------------ */
+
+html[data-skin] .panel {
+  border: 1px solid color-mix(in srgb, var(--md-outline-variant) 55%, transparent);
+  box-shadow: none;
+}
+
+html[data-skin] .segmented {
+  border-radius: var(--shape-full);
+}
+
+/* ---- 5. The hero home ---------------------------------------------------- */
+
+.sk-home {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 100dvh;
+  padding: calc(16px + env(safe-area-inset-top, 0px)) 20px 0;
+  isolation: isolate;
+}
+
+/* Atmosphere canvas — each skin paints its world onto this fixed layer. */
+.sk-atmo {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--md-surface);
+}
+
+.sk-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px; /* the corner holds five pills; the greeting beside them gets every spare px */
+}
+
+.sk-wordmark {
+  font-family: var(--font-brand);
+  font-size: var(--text-title2);
+  letter-spacing: 0.01em;
+  color: var(--md-on-surface);
+}
+
+.sk-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none; /* the tools keep their size; the identity beside them shrinks */
+}
+
+.sk-iconbtn {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--md-surface-container-high) 70%, transparent);
+  color: var(--md-on-surface);
+  cursor: pointer;
+}
+.sk-iconbtn svg {
+  width: 20px;
+  height: 20px;
+}
+.sk-iconbtn:active {
+  transform: scale(0.94);
+}
+/* Four tools in the corner (tuner · metronome · bell · gear) plus the
+   wordmark just overrun a 320px screen at full size — tighten there. */
+@media (max-width: 360px) {
+  .sk-top-actions {
+    gap: 8px;
+  }
+  .sk-iconbtn {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+.sk-dot {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--md-error);
+}
+
+/* The banner groups the wordmark row with the hero so an identity can paint
+   one edge-to-edge block behind both (see The Deep). Neutral by default: it
+   only reproduces the column gap it replaced. */
+.sk-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* The stage — one lit object, room to breathe. */
+.sk-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.sk-hero {
+  width: min(100%, 340px);
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.sk-hero svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+/* (the hero is a stage, not a button — see .sk-rank for the way in) */
+
+/* …except when there is nobody on it. The Deep's creature belongs to the
+   player, so signed out the water is empty and the whole stage becomes the way
+   in — it fills the hero's own box so the fold doesn't move when he arrives. */
+.sk-empty-sea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  height: 100%;
+  padding: 20px 20px;
+  border: none;
+  background: none;
+  color: inherit;
+  text-align: center;
+  cursor: pointer;
+}
+.sk-empty-sea:active {
+  transform: scale(0.99);
+}
+.sk-empty-sea-title {
+  font-family: var(--font-display);
+  font-size: var(--text-title2);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--md-on-surface);
+}
+.sk-empty-sea-sub {
+  max-width: 28ch;
+  font-family: var(--font-body);
+  font-size: var(--text-footnote);
+  line-height: 1.45;
+  color: var(--md-on-surface-variant);
+}
+
+/* The honorific doubles as the door to the collection — the one thing on the
+   stage you can press, so playing with the creature never navigates. */
+.sk-rank {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px 8px;
+  border: none;
+  background: none;
+  color: inherit;
+  text-align: center;
+  cursor: pointer;
+}
+.sk-rank:active {
+  transform: scale(0.98);
+}
+
+/* Small-caps register — the quiet instrument labels. */
+.sk-label {
+  font-family: var(--font-body);
+  font-size: var(--text-footnote);
+  font-weight: 600;
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--md-on-surface-variant);
+}
+
+/* Ceremonial register — the serif speaks only to confer. */
+.sk-rank-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-title1);
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--md-on-surface);
+}
+.sk-rank-name svg {
+  width: 20px;
+  height: 20px;
+  opacity: 0.55;
+}
+
+/* something Inky brought back is waiting inside */
+.sk-den-waiting {
+  position: absolute;
+  top: 2px;
+  right: -2px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.sk-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  /* Bottom-aligned: a two-line label ("Today's quests") must not push its
+     numeral below the other two — the figures share one baseline. */
+  align-items: end;
+  gap: 8px;
+  padding: 4px 0 0;
+}
+
+.sk-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+}
+/* The stat labels are a caption, not a headline: tighter here than the
+   section labels so three of them fit a 320px screen. */
+.sk-stat .sk-label {
+  letter-spacing: normal;
+  text-align: center;
+}
+
+/* Ambient numerals: big, light, slightly translucent — etched, not shouted. */
+.sk-stat-num {
+  font-family: var(--font-body);
+  font-size: var(--text-title2);
+  font-weight: 400;
+  letter-spacing: normal;
+  color: color-mix(in srgb, var(--md-on-surface) 78%, transparent);
+}
+.sk-stat-num em {
+  font-style: normal;
+  font-size: var(--text-callout);
+  margin-left: 1px;
+  color: var(--md-on-surface-variant);
+}
+
+/* The one loud pill. */
+.sk-cta {
+  height: 54px;
+  border: none;
+  border-radius: var(--shape-full);
+  background: var(--md-on-surface);
+  color: var(--md-surface);
+  font-family: var(--font-body);
+  font-size: var(--text-callout);
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 10px 30px -12px var(--glow-hero);
+}
+.sk-cta:active {
+  transform: scale(0.98);
+}
+
+/* The cards are <button>s, and a button is not a plain box: WebKit's UA
+   stylesheet gives it `align-items: flex-start`, so unlike every other flex
+   container in the app it does NOT stretch its children across its width.
+   The progress track is an empty div whose only content is a percentage-width
+   span, so under flex-start it shrink-wraps to ZERO and the bar vanishes
+   outright — measured on an iPhone XS Max (iOS 18): the card is 378px and its
+   track is 0px. Newer WebKit (iPadOS 26) stretches instead, which is why the
+   same build drew a bar on the tablet and nothing on the phone. Say it out
+   loud rather than inherit it. */
+.sk-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid color-mix(in srgb, var(--md-outline-variant) 55%, transparent);
+  border-radius: var(--shape-xl);
+  background: color-mix(in srgb, var(--md-surface-container) 88%, transparent);
+  color: var(--md-on-surface);
+  text-align: left;
+  cursor: pointer;
+}
+
+.sk-next-text {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+.sk-next-frac {
+  font-size: var(--text-footnote);
+  color: var(--md-on-surface-variant);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Progress bar — the rationed iridescence lives here.
+   It went 3px → 6px on the theory that the phone's bar was too fine to read.
+   That was a misreading: the bar was not thin on a phone, it was ZERO pixels
+   wide (see .sk-card — a button never stretched it), so no height would have
+   helped. 6px is what the tablet has always drawn and it is a bar rather than
+   a slab; the channel stays dark enough to be seen when it is empty, because
+   a goal at 0 should still show what it is 0 of. */
+.sk-track {
+  /* Own its width outright: a bar that measures its length from whatever
+     container it lands in is one alignment default away from being 0px wide
+     and invisible, which is exactly what happened inside .sk-card's button. */
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--md-outline-variant) 70%, transparent);
+}
+.sk-track > span {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--sk-iris-a), var(--sk-iris-b), var(--sk-iris-c));
+}
+
+.sk-tail {
+  height: calc(var(--nav-h) + 26px + env(safe-area-inset-bottom, 0px));
+}
+
+/* Greeting over the wordmark. The identity is the one member of the top row
+   allowed to give ground: the corner tools are fixed-size, so when a narrow
+   screen runs out of width (The Deep adds a purse to that row) the greeting
+   ellipsises rather than the row overflowing — same trick as classic's
+   .hb-brand. */
+.sk-id {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+.sk-hello,
+.sk-wordmark {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sk-hello {
+  font-size: var(--text-caption);
+  color: var(--md-on-surface-variant);
+}
+
+/* Bell badge with a count (classic parity). */
+.sk-badge {
+  position: absolute;
+  top: 2px;
+  right: 0;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: var(--shape-s);
+  display: grid;
+  place-items: center;
+  background: var(--md-error);
+  color: var(--md-on-error);
+  font-size: var(--text-micro);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* The stat row doubles as the door to the account (quests/badges live there). */
+.sk-stats {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* Sign-in invite (classic HomeWidgets CTA, in this world's voice). */
+.sk-signin {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 1px solid color-mix(in srgb, var(--md-outline-variant) 55%, transparent);
+  border-radius: var(--shape-l);
+  background: color-mix(in srgb, var(--md-surface-container) 88%, transparent);
+  color: var(--md-on-surface);
+  cursor: pointer;
+  text-align: left;
+}
+.sk-signin-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: var(--accent);
+}
+.sk-signin-icon svg {
+  width: 18px;
+  height: 18px;
+}
+.sk-signin-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  flex: 1;
+  min-width: 0;
+}
+.sk-signin-text strong {
+  font-size: var(--text-body);
+}
+.sk-signin-text span {
+  font-size: var(--text-footnote);
+  color: var(--md-on-surface-variant);
+}
+.sk-signin > svg {
+  width: 16px;
+  height: 16px;
+  color: var(--md-on-surface-variant);
+}
+
+/* Section heads shared by Today / recent / community cards. */
+.sk-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+.sk-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  border: none;
+  background: none;
+  padding: 0;
+  color: var(--accent-text);
+  font-size: var(--text-footnote);
+  font-weight: 600;
+  cursor: pointer;
+}
+.sk-more svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* Today — the classic home's own shape: a progress ring in the head, then ONE
+   box holding the suggested-focus plan over the numbered practice set.
+   Geometry copied from styles.css; the colors and type stay this skin's. */
+.sk-today-sec {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.sk-today-side {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+.sk-ring {
+  --p: 0;
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: conic-gradient(
+    var(--accent) calc(var(--p) * 1%),
+    color-mix(in srgb, var(--md-outline-variant) 60%, transparent) 0
+  );
+}
+.sk-ring::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  background: var(--md-surface);
+}
+.sk-ring-label {
+  position: relative;
+  font-size: var(--text-micro);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--md-on-surface);
+}
+
+.sk-today-box {
+  border: 1px solid color-mix(in srgb, var(--md-outline-variant) 55%, transparent);
+  border-radius: var(--shape-xl);
+  background: color-mix(in srgb, var(--md-surface-container) 88%, transparent);
+  overflow: hidden;
+}
+/* Upper half: the suggested-focus plan, its label sharing the box's padding. */
+.sk-today-plan {
+  padding: 12px 16px 16px;
+}
+.sk-today-plan-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.sk-today-plan-label {
+  font-size: var(--text-footnote);
+  font-weight: 600;
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--md-on-surface-variant);
+}
+.sk-today-plan-min {
+  font-size: var(--text-caption);
+  color: var(--md-on-surface-variant);
+  font-variant-numeric: tabular-nums;
+}
+/* Lower half: the routine. The reminder is the divider's caption. */
+.sk-practice-reminder {
+  margin: 0;
+  padding: 12px 16px 2px;
+  font-size: var(--text-footnote);
+  color: var(--md-on-surface-variant);
+}
+.sk-practice-reminder.all-done {
+  color: var(--grade-green);
+  font-weight: 600;
+}
+.sk-today-plan + .sk-practice-reminder {
+  border-top: 1px solid color-mix(in srgb, var(--md-outline-variant) 55%, transparent);
+}
+.sk-practice-box {
+  display: block;
+  width: 100%;
+  padding: 2px 0 8px;
+  border: none;
+  background: none;
+  color: var(--md-on-surface);
+  cursor: pointer;
+  text-align: left;
+}
+.sk-practice-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.sk-practice-list li + li {
+  border-top: 1px solid color-mix(in srgb, var(--md-outline-variant) 55%, transparent);
+}
+.sk-practice-row {
+  display: grid;
+  grid-template-columns: 20px 40px 1fr 22px;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 16px 16px;
+}
+.sk-practice-row-no {
+  text-align: center;
+  font-size: var(--text-caption);
+  font-variant-numeric: tabular-nums;
+  color: var(--md-on-surface-variant);
+}
+.sk-practice-row-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--shape-s);
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: var(--accent);
+}
+.sk-practice-row-icon svg {
+  width: 20px;
+  height: 20px;
+}
+.sk-practice-row-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.sk-practice-row-title {
+  font-size: var(--text-body);
+  font-weight: 600;
+}
+.sk-practice-row-sub {
+  font-size: var(--text-caption);
+  color: var(--md-on-surface-variant);
+}
+.sk-practice-row-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--grade-green);
+}
+.sk-practice-row-check svg {
+  width: 18px;
+  height: 18px;
+}
+.sk-practice-list li.done .sk-practice-row-title {
+  text-decoration: line-through;
+  color: var(--md-on-surface-variant);
+}
+.sk-practice-list li.done .sk-practice-row-icon {
+  opacity: 0.55;
+}
+.sk-upnext {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: var(--shape-full);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: var(--text-micro);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  vertical-align: 2px;
+}
+
+.sk-plan {
+  display: flex;
+  gap: 3px;
+  height: 46px;
+}
+.sk-plan-seg {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1px;
+  min-width: 0;
+  padding: 0 8px;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  border-radius: var(--shape-s);
+  background: color-mix(in srgb, var(--accent) 12%, var(--md-surface-container-high));
+  color: var(--md-on-surface);
+  overflow: hidden;
+  text-align: left;
+}
+button.sk-plan-seg {
+  cursor: pointer;
+}
+.sk-plan-title {
+  font-size: var(--text-micro);
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sk-plan-min {
+  font-size: var(--text-micro);
+  color: var(--md-on-surface-variant);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The foot of the page in the classic home's "Spotlight" shape: one big
+   Continue card, then a 2-up grid (your pieces · community). Geometry copied
+   from styles.css §20; the colors and type stay this skin's. */
+.sk-spot-sec {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.sk-spot {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 16px;
+  border: 1px solid color-mix(in srgb, var(--accent) 32%, transparent);
+  border-radius: var(--shape-xl);
+  background: color-mix(in srgb, var(--md-surface-container) 90%, transparent);
+  color: var(--md-on-surface);
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 10px 30px -18px var(--glow-hero);
+  transition: transform 260ms var(--spring);
+}
+.sk-spot:active {
+  transform: scale(0.98);
+}
+.sk-spot-art {
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  border-radius: var(--shape-m);
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  color: var(--accent);
+  font-family: var(--font-display); font-weight: 600;
+  font-size: var(--text-title1);
+  overflow: hidden;
+}
+/* a little equalizer dancing at the foot of the album square */
+.sk-spot-eq {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 24px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 3px;
+  padding-bottom: 8px;
+}
+.sk-spot-eq i {
+  width: 4px;
+  border-radius: 2px;
+  background: currentColor;
+  opacity: 0.85;
+  transform-origin: bottom;
+  animation: sk-eq 900ms ease-in-out infinite;
+}
+.sk-spot-eq i:nth-child(1) {
+  height: 9px;
+  animation-delay: 0ms;
+}
+.sk-spot-eq i:nth-child(2) {
+  height: 17px;
+  animation-delay: 150ms;
+}
+.sk-spot-eq i:nth-child(3) {
+  height: 12px;
+  animation-delay: 300ms;
+}
+.sk-spot-eq i:nth-child(4) {
+  height: 19px;
+  animation-delay: 450ms;
+}
+@keyframes sk-eq {
+  0%,
+  100% {
+    transform: scaleY(0.4);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sk-spot-eq i {
+    animation: none;
+  }
+}
+.sk-spot-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.sk-spot-kicker {
+  font-size: var(--text-footnote);
+  font-weight: 600;
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--accent-text);
+}
+.sk-spot-title {
+  font-family: var(--font-display); font-weight: 600;
+  font-size: var(--text-title3);
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sk-spot-meta {
+  font-size: var(--text-footnote);
+  color: var(--md-on-surface-variant);
+}
+.sk-spot-play {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--md-primary);
+  color: var(--md-on-primary);
+}
+.sk-spot-play svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* the 2-up grid below the spotlight — minmax(0,…) lets the tracks shrink so
+   the nowrap titles ellipsis instead of forcing horizontal overflow */
+.sk-lower-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+}
+.sk-lower-grid .span-2 {
+  grid-column: 1 / -1;
+}
+.sk-mini-pieces,
+.sk-community-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  border: 1px solid color-mix(in srgb, var(--md-outline-variant) 50%, transparent);
+  border-radius: var(--shape-l);
+  background: color-mix(in srgb, var(--md-surface-container) 80%, transparent);
+  color: var(--md-on-surface);
+  text-align: left;
+}
+.sk-community-tile {
+  cursor: pointer;
+  transition: transform 240ms var(--spring);
+}
+.sk-community-tile:active {
+  transform: scale(0.97);
+}
+.sk-tile-label {
+  font-size: var(--text-footnote);
+  font-weight: 600;
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--md-on-surface-variant);
+}
+
+/* mini pieces list inside the tile */
+.sk-mini-piece {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 8px;
+  border: none;
+  background: none;
+  border-radius: var(--shape-s);
+  cursor: pointer;
+  color: var(--md-on-surface);
+  text-align: left;
+}
+.sk-mini-title {
+  flex: 1;
+  min-width: 0;
+  font-size: var(--text-footnote);
+  line-height: 1.2;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* community tile: overlapping avatar stack + a peek line */
+.sk-community-peek {
+  font-size: var(--text-footnote);
+  color: var(--md-on-surface-variant);
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.sk-community-peek strong {
+  color: var(--md-on-surface);
+  font-weight: 600;
+}
+.sk-tile-go {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: var(--text-footnote);
+  font-weight: 600;
+  color: var(--accent-text);
+}
+.sk-tile-go svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* Grade chip on resume rows — the grade tokens stay semantic across skins. */
+.sk-grade {
+  min-width: 30px;
+  padding: 2px 8px;
+  border-radius: var(--shape-full);
+  text-align: center;
+  font-size: var(--text-caption);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.sk-grade-green {
+  background: var(--grade-green-container);
+  color: var(--grade-green-on);
+}
+.sk-grade-yellow {
+  background: var(--grade-yellow-container);
+  color: var(--grade-yellow-on);
+}
+.sk-grade-red {
+  background: var(--grade-red-container);
+  color: var(--grade-red-on);
+}
+
+/* Community peek. */
+.sk-avatars {
+  display: flex;
+}
+.sk-avatar {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid var(--md-surface-container-high);
+  background: color-mix(in srgb, var(--accent) 20%, var(--md-surface-container-high));
+  color: var(--md-on-surface);
+  font-size: var(--text-footnote);
+  font-weight: 700;
+  overflow: hidden;
+}
+.sk-avatar + .sk-avatar {
+  margin-left: -12px;
+}
+.sk-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---- 6. The full-screen overlay shell ("Your Inky") ---------------------- */
+
+.sk-collection {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  flex-direction: column;
+  background: var(--md-surface);
+  overflow-y: auto;
+  /* THE DRAG STOPS HERE. This is a full-screen sheet over a document that is
+     still scrolled and still scrollable (the skin home is `min-height: 100dvh`
+     in the page flow), so a flick that hits either end of the sheet used to
+     hand the rest of itself to the document underneath — and on iOS a
+     rubber-banding document carries `position: fixed` layers with it, so the
+     sheet slid off its own edges and the home screen showed through behind it.
+     Containing the overscroll keeps the sheet a sheet at both ends. */
+  overscroll-behavior: contain;
+  animation: sk-rise 260ms var(--emph-decel);
+}
+
+@keyframes sk-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.sk-collection-top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: calc(16px + env(safe-area-inset-top, 0px)) 20px 12px;
+}
+
+.sk-collection-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sk-collection-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-title1);
+  font-weight: 600;
+  color: var(--md-on-surface);
+}
+
+.sk-ladder {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sk-ladder-sub {
+  font-size: var(--text-caption);
+  color: var(--md-on-surface-variant);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- 7. Calm under reduced motion ---------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .sk-collection {
+    animation: none;
+  }
+}

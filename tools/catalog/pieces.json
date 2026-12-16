@@ -1,0 +1,61 @@
+{
+  "_comment": "Source manifest for the curated library. tools/build_catalog.py reads this, runs the Python MusicXML parser once per piece, and writes static assets to public/catalog/ plus src/catalog/index.json. Only pieces whose composition AND encoding are cleared for redistribution belong here.",
+  "pieces": [
+    {
+      "id": "minuet-g-bwv-anh-116",
+      "title": "Minuet in G major, BWV Anh. 116",
+      "composer": "Anonymous — Notebook for Anna Magdalena Bach (1725)",
+      "instrument": "violin",
+      "source_file": "sources/minuet-g-bwv-anh-116.musicxml",
+      "tempo_bpm": 120,
+      "license": "Public domain (composition, 1725)",
+      "encoding": "Melody line encoded with music21 for Tentacle (2026-06-10); no editorial markings.",
+      "provenance_status": "NEEDS OWNER CONFIRMATION: identified from the notes and the 16+24-bar form; the original file was titled only 'Music21 Fragment'. Confirm the transcription was not copied from a copyrighted edition before public release."
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "fx-int-clean",
+      "title": "Fixture — D major scale, in tune",
+      "composer": "Tentacle test material",
+      "instrument": "violin",
+      "source_file": "../../poc/fixtures/sheets/val_int_clean.musicxml"
+    },
+    {
+      "id": "fx-int-sharp3",
+      "title": "Fixture — D major scale, F sharps played sharp",
+      "composer": "Tentacle test material",
+      "instrument": "violin",
+      "source_file": "../../poc/fixtures/sheets/val_int_sharp3.musicxml"
+    },
+    {
+      "id": "fx-notes-ref",
+      "title": "Fixture — Twinkle reference phrase",
+      "composer": "Tentacle test material",
+      "instrument": "violin",
+      "source_file": "../../poc/fixtures/sheets/val_notes_ref.musicxml"
+    },
+    {
+      "id": "fx-ds-open",
+      "title": "Fixture — open-string fifths",
+      "composer": "Tentacle test material",
+      "instrument": "violin",
+      "source_file": "../../poc/fixtures/sheets/val_ds_open.musicxml"
+    },
+    {
+      "id": "fx-ds-detune",
+      "title": "Fixture — sixth with a sharp B",
+      "composer": "Tentacle test material",
+      "instrument": "violin",
+      "source_file": "../../poc/fixtures/sheets/val_ds_detune.musicxml"
+    },
+    {
+      "id": "fx-vib-normal",
+      "title": "Fixture — two long notes with vibrato",
+      "composer": "Tentacle test material",
+      "instrument": "violin",
+      "source_file": "../../poc/fixtures/sheets/val_vib_normal.musicxml"
+    }
+  ],
+  "_fixtures_comment": "Test-only exercise sheets (never shipped): built only with --with-fixtures into a separate dist, so the acceptance harness can grade existing recorded takes in the browser. Paths are relative to tools/catalog/."
+}

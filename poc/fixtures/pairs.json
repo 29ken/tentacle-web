@@ -1,0 +1,69 @@
+[
+  {
+    "run": "minuet",
+    "server": "minuet-a442",
+    "label": "Minuet — speakers (click audible to the mic)"
+  },
+  {
+    "run": "minuet-headphones",
+    "server": "minuet-a442",
+    "label": "Minuet — headphones (mic hears only the violin)"
+  },
+  {
+    "run": "minuet-offset-40",
+    "server": "minuet-a442",
+    "label": "Minuet — player enters 40 ms early"
+  },
+  {
+    "run": "minuet-offset40",
+    "server": "minuet-a442",
+    "label": "Minuet — player enters 40 ms late"
+  },
+  {
+    "run": "minuet-offset80",
+    "server": "minuet-a442",
+    "label": "Minuet — player enters 80 ms late"
+  },
+  {
+    "run": "fx-int-clean",
+    "server": "val_int_clean",
+    "label": "D major scale, in tune",
+    "intent": "Played as in tune as possible: both engines should read small deviations and no systematic lean."
+  },
+  {
+    "run": "fx-int-sharp3",
+    "server": "val_int_sharp3",
+    "label": "D major scale, F♯ sharp",
+    "intent": "Every F♯ deliberately ~50¢ sharp, everything else in tune: the F♯s should be the flagged notes."
+  },
+  {
+    "run": "fx-notes-wrong",
+    "server": "val_notes_wrong",
+    "label": "Twinkle, one wrong note",
+    "intent": "The 2nd note of bar 2 replaced by the note a whole step higher (≈ +200¢): that one note should be red or missing."
+  },
+  {
+    "run": "fx-notes-octaveslip",
+    "server": "val_notes_octaveslip",
+    "label": "Twinkle, one octave slip",
+    "intent": "One note played an octave out: the server has an octave flag; the live engine compares pitch class and is expected to read it as in tune."
+  },
+  {
+    "run": "fx-ds-open",
+    "server": "val_ds_open",
+    "label": "Open-string fifths",
+    "intent": "Open strings, in tune: both voices of each double stop should be green."
+  },
+  {
+    "run": "fx-ds-detune",
+    "server": "val_ds_detune",
+    "label": "Sixth with a sharp B",
+    "intent": "The upper B deliberately sharp against the open D: the B voice should be flagged sharp."
+  },
+  {
+    "run": "fx-vib-normal",
+    "server": "val_vib_normal",
+    "label": "Two long notes, normal vibrato",
+    "intent": "Ordinary vibrato on long notes: a rate around 5–7 Hz is expected."
+  }
+]

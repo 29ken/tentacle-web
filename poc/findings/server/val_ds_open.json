@@ -1,0 +1,513 @@
+{
+ "name": "val_ds_open",
+ "score": "val_ds_open.musicxml",
+ "take": "val_ds_open.wav",
+ "a4": 442.0,
+ "auto": {
+  "overall_score": 98.7,
+  "pitch_score": 97.4,
+  "rhythm_score": 100.0,
+  "notes": [
+   {
+    "index": 0,
+    "pitch_name": "D4 + A4",
+    "target_hz": 295.0,
+    "detected_hz": 295.06,
+    "cents_off": 0.4,
+    "grade": "green",
+    "timing_ms_off": 0.0,
+    "confidence": null,
+    "chord_notes": [
+     {
+      "pitch_name": "D4",
+      "target_hz": 295.0,
+      "detected_hz": 295.06,
+      "cents_off": 0.4,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     },
+     {
+      "pitch_name": "A4",
+      "target_hz": 442.0,
+      "detected_hz": 442.49,
+      "cents_off": -0.4,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     }
+    ],
+    "metrics": {
+     "vibrato_rate_hz": null,
+     "vibrato_extent_cents": null,
+     "vibrato_eligible": true,
+     "steadiness_cents": 0.9,
+     "drift_cents": -0.2,
+     "duration_ms": 4440.0,
+     "loudness_db": -18.40118408203125,
+     "intonation_gesture": null,
+     "gesture_magnitude_cents": null,
+     "onset_cents": null,
+     "body_cents": null
+    },
+    "expressive_bonus": 0.0,
+    "expressive_role": "",
+    "beat_start": 0.0,
+    "duration_beats": 4.0,
+    "measure": 1,
+    "octave_off": 0
+   },
+   {
+    "index": 1,
+    "pitch_name": "A4 + E5",
+    "target_hz": 442.0,
+    "detected_hz": 441.98,
+    "cents_off": -0.1,
+    "grade": "green",
+    "timing_ms_off": null,
+    "confidence": null,
+    "chord_notes": [
+     {
+      "pitch_name": "A4",
+      "target_hz": 442.0,
+      "detected_hz": 441.98,
+      "cents_off": -0.1,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     },
+     {
+      "pitch_name": "E5",
+      "target_hz": 662.25,
+      "detected_hz": 664.97,
+      "cents_off": 5.2,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     }
+    ],
+    "metrics": {
+     "vibrato_rate_hz": null,
+     "vibrato_extent_cents": null,
+     "vibrato_eligible": true,
+     "steadiness_cents": 0.7,
+     "drift_cents": -2.3,
+     "duration_ms": 3739.0,
+     "loudness_db": -21.305721282958984,
+     "intonation_gesture": null,
+     "gesture_magnitude_cents": null,
+     "onset_cents": null,
+     "body_cents": null
+    },
+    "expressive_bonus": 0.0,
+    "expressive_role": "",
+    "beat_start": 4.0,
+    "duration_beats": 4.0,
+    "measure": 2,
+    "octave_off": 0
+   },
+   {
+    "index": 2,
+    "pitch_name": "D4 + A4",
+    "target_hz": 295.0,
+    "detected_hz": 294.8,
+    "cents_off": -1.2,
+    "grade": "green",
+    "timing_ms_off": -16.8,
+    "confidence": null,
+    "chord_notes": [
+     {
+      "pitch_name": "D4",
+      "target_hz": 295.0,
+      "detected_hz": 294.8,
+      "cents_off": -1.2,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     },
+     {
+      "pitch_name": "A4",
+      "target_hz": 442.0,
+      "detected_hz": 442.27,
+      "cents_off": 0.3,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     }
+    ],
+    "metrics": {
+     "vibrato_rate_hz": null,
+     "vibrato_extent_cents": null,
+     "vibrato_eligible": true,
+     "steadiness_cents": 0.4,
+     "drift_cents": -0.3,
+     "duration_ms": 4441.0,
+     "loudness_db": -19.245119094848633,
+     "intonation_gesture": null,
+     "gesture_magnitude_cents": null,
+     "onset_cents": null,
+     "body_cents": null
+    },
+    "expressive_bonus": 0.0,
+    "expressive_role": "",
+    "beat_start": 8.0,
+    "duration_beats": 4.0,
+    "measure": 3,
+    "octave_off": 0
+   },
+   {
+    "index": 3,
+    "pitch_name": "A4 + E5",
+    "target_hz": 442.0,
+    "detected_hz": 442.59,
+    "cents_off": 2.3,
+    "grade": "green",
+    "timing_ms_off": null,
+    "confidence": null,
+    "chord_notes": [
+     {
+      "pitch_name": "A4",
+      "target_hz": 442.0,
+      "detected_hz": 442.59,
+      "cents_off": 2.3,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     },
+     {
+      "pitch_name": "E5",
+      "target_hz": 662.25,
+      "detected_hz": 664.94,
+      "cents_off": 2.8,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     }
+    ],
+    "metrics": {
+     "vibrato_rate_hz": null,
+     "vibrato_extent_cents": null,
+     "vibrato_eligible": true,
+     "steadiness_cents": 1.8,
+     "drift_cents": 0.9,
+     "duration_ms": 4040.4,
+     "loudness_db": -20.376279830932617,
+     "intonation_gesture": null,
+     "gesture_magnitude_cents": null,
+     "onset_cents": null,
+     "body_cents": null
+    },
+    "expressive_bonus": 0.0,
+    "expressive_role": "",
+    "beat_start": 12.0,
+    "duration_beats": 4.0,
+    "measure": 4,
+    "octave_off": 0
+   }
+  ],
+  "analysis": {
+   "detector_engine": "yin",
+   "confidence_calibrated": true,
+   "pitch_tendency_cents": 1.2,
+   "sharp_note_count": 0,
+   "flat_note_count": 0,
+   "timing_tendency_ms": null,
+   "steadiness_cents": 0.8,
+   "vibrato_rate_hz": null,
+   "vibrato_extent_cents": null,
+   "vibrato_coverage": 0.0,
+   "dynamic_range_db": 2.9,
+   "weakest_notes": [],
+   "weakest_measures": [],
+   "gesture_counts": null,
+   "recommendations": [
+    "Most sustained notes had little or no vibrato \u2014 add a gentle, even vibrato on held notes for a warmer tone."
+   ]
+  },
+  "timing_bpm": 59.4,
+  "warnings": [],
+  "tempo_bpm": 59.4,
+  "audio_offset_ms": 2016.0,
+  "score_bpm": null,
+  "_score_bpm": 60.0,
+  "_onsets_ms": [
+   0.0,
+   4064.0,
+   8064.0,
+   8149.3,
+   12042.7,
+   12160.0,
+   13770.7
+  ]
+ },
+ "click": {
+  "overall_score": 97.0,
+  "pitch_score": 97.4,
+  "rhythm_score": 96.5,
+  "notes": [
+   {
+    "index": 0,
+    "pitch_name": "D4 + A4",
+    "target_hz": 295.0,
+    "detected_hz": 295.06,
+    "cents_off": 0.4,
+    "grade": "green",
+    "timing_ms_off": 0.0,
+    "confidence": null,
+    "chord_notes": [
+     {
+      "pitch_name": "D4",
+      "target_hz": 295.0,
+      "detected_hz": 295.06,
+      "cents_off": 0.4,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     },
+     {
+      "pitch_name": "A4",
+      "target_hz": 442.0,
+      "detected_hz": 442.49,
+      "cents_off": -0.4,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     }
+    ],
+    "metrics": {
+     "vibrato_rate_hz": null,
+     "vibrato_extent_cents": null,
+     "vibrato_eligible": true,
+     "steadiness_cents": 0.9,
+     "drift_cents": -0.2,
+     "duration_ms": 4440.0,
+     "loudness_db": -18.40118408203125,
+     "intonation_gesture": null,
+     "gesture_magnitude_cents": null,
+     "onset_cents": null,
+     "body_cents": null
+    },
+    "expressive_bonus": 0.0,
+    "expressive_role": "",
+    "beat_start": 0.0,
+    "duration_beats": 4.0,
+    "measure": 1,
+    "octave_off": 0
+   },
+   {
+    "index": 1,
+    "pitch_name": "A4 + E5",
+    "target_hz": 442.0,
+    "detected_hz": 441.98,
+    "cents_off": -0.1,
+    "grade": "green",
+    "timing_ms_off": null,
+    "confidence": null,
+    "chord_notes": [
+     {
+      "pitch_name": "A4",
+      "target_hz": 442.0,
+      "detected_hz": 441.98,
+      "cents_off": -0.1,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     },
+     {
+      "pitch_name": "E5",
+      "target_hz": 662.25,
+      "detected_hz": 664.97,
+      "cents_off": 5.2,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     }
+    ],
+    "metrics": {
+     "vibrato_rate_hz": null,
+     "vibrato_extent_cents": null,
+     "vibrato_eligible": true,
+     "steadiness_cents": 0.7,
+     "drift_cents": -2.3,
+     "duration_ms": 3739.0,
+     "loudness_db": -21.305721282958984,
+     "intonation_gesture": null,
+     "gesture_magnitude_cents": null,
+     "onset_cents": null,
+     "body_cents": null
+    },
+    "expressive_bonus": 0.0,
+    "expressive_role": "",
+    "beat_start": 4.0,
+    "duration_beats": 4.0,
+    "measure": 2,
+    "octave_off": 0
+   },
+   {
+    "index": 2,
+    "pitch_name": "D4 + A4",
+    "target_hz": 295.0,
+    "detected_hz": 294.8,
+    "cents_off": -1.2,
+    "grade": "green",
+    "timing_ms_off": 64.0,
+    "confidence": null,
+    "chord_notes": [
+     {
+      "pitch_name": "D4",
+      "target_hz": 295.0,
+      "detected_hz": 294.8,
+      "cents_off": -1.2,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     },
+     {
+      "pitch_name": "A4",
+      "target_hz": 442.0,
+      "detected_hz": 442.27,
+      "cents_off": 0.3,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     }
+    ],
+    "metrics": {
+     "vibrato_rate_hz": null,
+     "vibrato_extent_cents": null,
+     "vibrato_eligible": true,
+     "steadiness_cents": 0.4,
+     "drift_cents": -0.3,
+     "duration_ms": 4441.0,
+     "loudness_db": -19.245119094848633,
+     "intonation_gesture": null,
+     "gesture_magnitude_cents": null,
+     "onset_cents": null,
+     "body_cents": null
+    },
+    "expressive_bonus": 0.0,
+    "expressive_role": "",
+    "beat_start": 8.0,
+    "duration_beats": 4.0,
+    "measure": 3,
+    "octave_off": 0
+   },
+   {
+    "index": 3,
+    "pitch_name": "A4 + E5",
+    "target_hz": 442.0,
+    "detected_hz": 442.59,
+    "cents_off": 2.3,
+    "grade": "green",
+    "timing_ms_off": null,
+    "confidence": null,
+    "chord_notes": [
+     {
+      "pitch_name": "A4",
+      "target_hz": 442.0,
+      "detected_hz": 442.59,
+      "cents_off": 2.3,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     },
+     {
+      "pitch_name": "E5",
+      "target_hz": 662.25,
+      "detected_hz": 664.94,
+      "cents_off": 2.8,
+      "grade": "green",
+      "played_name": null,
+      "played_hz": null,
+      "played_cents": null,
+      "assumed": false
+     }
+    ],
+    "metrics": {
+     "vibrato_rate_hz": null,
+     "vibrato_extent_cents": null,
+     "vibrato_eligible": true,
+     "steadiness_cents": 1.8,
+     "drift_cents": 0.9,
+     "duration_ms": 4040.4,
+     "loudness_db": -20.376279830932617,
+     "intonation_gesture": null,
+     "gesture_magnitude_cents": null,
+     "onset_cents": null,
+     "body_cents": null
+    },
+    "expressive_bonus": 0.0,
+    "expressive_role": "",
+    "beat_start": 12.0,
+    "duration_beats": 4.0,
+    "measure": 4,
+    "octave_off": 0
+   }
+  ],
+  "analysis": {
+   "detector_engine": "yin",
+   "confidence_calibrated": true,
+   "pitch_tendency_cents": 1.2,
+   "sharp_note_count": 0,
+   "flat_note_count": 0,
+   "timing_tendency_ms": null,
+   "steadiness_cents": 0.8,
+   "vibrato_rate_hz": null,
+   "vibrato_extent_cents": null,
+   "vibrato_coverage": 0.0,
+   "dynamic_range_db": 2.9,
+   "weakest_notes": [],
+   "weakest_measures": [],
+   "gesture_counts": null,
+   "recommendations": [
+    "Most sustained notes had little or no vibrato \u2014 add a gentle, even vibrato on held notes for a warmer tone."
+   ]
+  },
+  "timing_bpm": 60.0,
+  "warnings": [],
+  "tempo_bpm": 59.4,
+  "audio_offset_ms": 2016.0,
+  "score_bpm": null,
+  "_score_bpm": 60.0,
+  "_onsets_ms": [
+   0.0,
+   4064.0,
+   8064.0,
+   8149.3,
+   12042.7,
+   12160.0,
+   13770.7
+  ]
+ },
+ "first_onset_ms_in_file": 2016.0
+}

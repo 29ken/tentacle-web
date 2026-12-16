@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+__pycache__/
+*.pyc
+public/pdfjs/wasm/
+poc/audio/
+tools/.venv/
+poc/dist-fixtures/

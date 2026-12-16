@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "pieces": [
+    {
+      "id": "minuet-g-bwv-anh-116",
+      "title": "Minuet in G major, BWV Anh. 116",
+      "composer": "Anonymous \u2014 Notebook for Anna Magdalena Bach (1725)",
+      "instrument": "violin",
+      "license": "Public domain (composition, 1725)",
+      "tempo_bpm": 120.0,
+      "beats_per_measure": 3.0,
+      "pickup_beats": 0.0,
+      "n_notes": 167,
+      "n_measures": 40,
+      "has_double_stops": false,
+      "rev": "f235e0fc41f0"
+    }
+  ]
+}
